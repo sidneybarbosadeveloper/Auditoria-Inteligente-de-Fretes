@@ -1,0 +1,49 @@
+rota_id,origem_cidade,origem_uf,destino_cidade,destino_uf,distancia_km,regiao_destino,prazo_contratado_dias,veiculo_tipo,frete_peso_base,pedagio_tabelado,gris_pct
+1,Camaçari,BA,Salvador,BA,52,Nordeste,1,Toco,450.0,4.77,0.0025
+1,Camaçari,BA,Salvador,BA,52,Nordeste,1,Truck,450.0,4.77,0.0025
+1,Camaçari,BA,Salvador,BA,52,Nordeste,1,Carreta 5 Eixos,462.8,8.02,0.003
+1,Camaçari,BA,Salvador,BA,52,Nordeste,1,Carreta LS,530.4,8.02,0.003
+2,Camaçari,BA,Feira de Santana,BA,115,Nordeste,1,Toco,552.0,10.54,0.0025
+2,Camaçari,BA,Feira de Santana,BA,115,Nordeste,1,Truck,736.0,10.54,0.0025
+2,Camaçari,BA,Feira de Santana,BA,115,Nordeste,1,Carreta 5 Eixos,1023.5,17.73,0.003
+2,Camaçari,BA,Feira de Santana,BA,115,Nordeste,1,Carreta LS,1173.0,17.73,0.003
+3,Camaçari,BA,Aracaju,SE,310,Nordeste,2,Toco,1488.0,28.42,0.0025
+3,Camaçari,BA,Aracaju,SE,310,Nordeste,2,Truck,1984.0,28.42,0.0025
+3,Camaçari,BA,Aracaju,SE,310,Nordeste,2,Carreta 5 Eixos,2759.0,47.79,0.003
+3,Camaçari,BA,Aracaju,SE,310,Nordeste,2,Carreta LS,3162.0,47.79,0.003
+4,Camaçari,BA,Recife,PE,785,Nordeste,3,Toco,3768.0,71.96,0.0025
+4,Camaçari,BA,Recife,PE,785,Nordeste,3,Truck,5024.0,71.96,0.0025
+4,Camaçari,BA,Recife,PE,785,Nordeste,3,Carreta 5 Eixos,6986.5,121.02,0.003
+4,Camaçari,BA,Recife,PE,785,Nordeste,3,Carreta LS,8007.0,121.02,0.003
+5,Camaçari,BA,Fortaleza,CE,1180,Nordeste,4,Toco,5664.0,108.17,0.0025
+5,Camaçari,BA,Fortaleza,CE,1180,Nordeste,4,Truck,7552.0,108.17,0.0025
+5,Camaçari,BA,Fortaleza,CE,1180,Nordeste,4,Carreta 5 Eixos,10502.0,181.92,0.003
+5,Camaçari,BA,Fortaleza,CE,1180,Nordeste,4,Carreta LS,12036.0,181.92,0.003
+6,Camaçari,BA,Belo Horizonte,MG,1380,Sudeste,5,Toco,6624.0,126.5,0.0025
+6,Camaçari,BA,Belo Horizonte,MG,1380,Sudeste,5,Truck,8832.0,126.5,0.0025
+6,Camaçari,BA,Belo Horizonte,MG,1380,Sudeste,5,Carreta 5 Eixos,12282.0,212.75,0.003
+6,Camaçari,BA,Belo Horizonte,MG,1380,Sudeste,5,Carreta LS,14076.0,212.75,0.003
+7,Camaçari,BA,São Paulo,SP,1960,Sudeste,6,Toco,9408.0,179.67,0.0025
+7,Camaçari,BA,São Paulo,SP,1960,Sudeste,6,Truck,12544.0,179.67,0.0025
+7,Camaçari,BA,São Paulo,SP,1960,Sudeste,6,Carreta 5 Eixos,17444.0,302.17,0.003
+7,Camaçari,BA,São Paulo,SP,1960,Sudeste,6,Carreta LS,19992.0,302.17,0.003
+8,Camaçari,BA,Curitiba,PR,2380,Sul,7,Toco,11424.0,218.17,0.0025
+8,Camaçari,BA,Curitiba,PR,2380,Sul,7,Truck,15232.0,218.17,0.0025
+8,Camaçari,BA,Curitiba,PR,2380,Sul,7,Carreta 5 Eixos,21182.0,366.92,0.003
+8,Camaçari,BA,Curitiba,PR,2380,Sul,7,Carreta LS,24276.0,366.92,0.003
+9,São Paulo,SP,Rio de Janeiro,RJ,435,Sudeste,2,Toco,2088.0,39.88,0.0025
+9,São Paulo,SP,Rio de Janeiro,RJ,435,Sudeste,2,Truck,2784.0,39.88,0.0025
+9,São Paulo,SP,Rio de Janeiro,RJ,435,Sudeste,2,Carreta 5 Eixos,3871.5,67.06,0.003
+9,São Paulo,SP,Rio de Janeiro,RJ,435,Sudeste,2,Carreta LS,4437.0,67.06,0.003
+10,São Paulo,SP,Goiânia,GO,925,Centro-Oeste,3,Toco,4440.0,84.79,0.0025
+10,São Paulo,SP,Goiânia,GO,925,Centro-Oeste,3,Truck,5920.0,84.79,0.0025
+10,São Paulo,SP,Goiânia,GO,925,Centro-Oeste,3,Carreta 5 Eixos,8232.5,142.6,0.003
+10,São Paulo,SP,Goiânia,GO,925,Centro-Oeste,3,Carreta LS,9435.0,142.6,0.003
+11,Belo Horizonte,MG,Vitória,ES,525,Sudeste,2,Toco,2520.0,48.12,0.0025
+11,Belo Horizonte,MG,Vitória,ES,525,Sudeste,2,Truck,3360.0,48.12,0.0025
+11,Belo Horizonte,MG,Vitória,ES,525,Sudeste,2,Carreta 5 Eixos,4672.5,80.94,0.003
+11,Belo Horizonte,MG,Vitória,ES,525,Sudeste,2,Carreta LS,5355.0,80.94,0.003
+12,Curitiba,PR,Porto Alegre,RS,710,Sul,3,Toco,3408.0,65.08,0.0025
+12,Curitiba,PR,Porto Alegre,RS,710,Sul,3,Truck,4544.0,65.08,0.0025
+12,Curitiba,PR,Porto Alegre,RS,710,Sul,3,Carreta 5 Eixos,6319.0,109.46,0.003
+12,Curitiba,PR,Porto Alegre,RS,710,Sul,3,Carreta LS,7242.0,109.46,0.003

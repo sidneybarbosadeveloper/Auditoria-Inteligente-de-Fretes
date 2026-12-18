@@ -1,0 +1,1501 @@
+cte_numero,nf_numero,transportadora_id,nome_transportadora,modalidade,uf_matriz,peso_cte_kg,frete_cobrado_cte
+CTE-500001,NF-100001,5,ViaLeste Transportes,Fracionado,RJ,31120.4,16682.75
+CTE-500002,NF-100002,6,Expresso São Francisco,Lotação,PE,18495.3,22054.58
+CTE-500003,NF-100003,5,ViaLeste Transportes,Fracionado,RJ,29547.3,13587.56
+CTE-500004,NF-100004,5,ViaLeste Transportes,Fracionado,RJ,19926.0,5147.29
+CTE-500005,NF-100005,2,Rodoviário Atlântico,Lotação,SP,12478.5,3277.88
+CTE-500006,NF-100006,2,Rodoviário Atlântico,Lotação,SP,3335.7,2574.98
+CTE-500007,NF-100007,4,SulBrasil Logística,Lotação,PR,4825.5,706.31
+CTE-500008,NF-100008,4,SulBrasil Logística,Lotação,PR,4088.8,3931.63
+CTE-500009,NF-100009,2,Rodoviário Atlântico,Lotação,SP,20121.1,8044.05
+CTE-500010,NF-100010,1,TransNordeste Express,Lotação,BA,18759.5,1511.42
+CTE-500011,NF-100011,3,Rápido Cerrado Cargas,Fracionado,MG,17327.5,7497.8
+CTE-500012,NF-100012,2,Rodoviário Atlântico,Lotação,SP,22408.7,7212.83
+CTE-500013,NF-100013,2,Rodoviário Atlântico,Lotação,SP,14679.6,9310.96
+CTE-500014,NF-100014,4,SulBrasil Logística,Lotação,PR,6608.8,947.79
+CTE-500015,NF-100015,2,Rodoviário Atlântico,Lotação,SP,17113.7,7111.07
+CTE-500016,NF-100016,1,TransNordeste Express,Lotação,BA,13258.7,9391.89
+CTE-500017,NF-100017,3,Rápido Cerrado Cargas,Fracionado,MG,24974.1,1078.65
+CTE-500018,NF-100018,4,SulBrasil Logística,Lotação,PR,13691.8,4638.24
+CTE-500019,NF-100019,5,ViaLeste Transportes,Fracionado,RJ,13370.5,6333.89
+CTE-500020,NF-100020,1,TransNordeste Express,Lotação,BA,29522.8,14868.64
+CTE-500021,NF-100021,4,SulBrasil Logística,Lotação,PR,5074.8,5299.38
+CTE-500022,NF-100022,2,Rodoviário Atlântico,Lotação,SP,17731.5,31093.68
+CTE-500023,NF-100023,2,Rodoviário Atlântico,Lotação,SP,13893.4,1554.85
+CTE-500024,NF-100024,5,ViaLeste Transportes,Fracionado,RJ,3093.5,2260.65
+CTE-500025,NF-100025,6,Expresso São Francisco,Lotação,PE,14821.6,8700.94
+CTE-500026,NF-100026,6,Expresso São Francisco,Lotação,PE,28042.0,26717.9
+CTE-500027,NF-100027,2,Rodoviário Atlântico,Lotação,SP,24567.3,18736.41
+CTE-500028,NF-100028,6,Expresso São Francisco,Lotação,PE,8056.0,9739.94
+CTE-500029,NF-100029,5,ViaLeste Transportes,Fracionado,RJ,5628.7,3958.21
+CTE-500030,NF-100030,1,TransNordeste Express,Lotação,BA,4579.8,1680.47
+CTE-500031,NF-100031,6,Expresso São Francisco,Lotação,PE,3452.8,535.63
+CTE-500032,NF-100032,4,SulBrasil Logística,Lotação,PR,12893.6,1704.05
+CTE-500033,NF-100033,5,ViaLeste Transportes,Fracionado,RJ,23297.4,8937.55
+CTE-500034,NF-100034,3,Rápido Cerrado Cargas,Fracionado,MG,7337.1,15670.2
+CTE-500035,NF-100035,2,Rodoviário Atlântico,Lotação,SP,16398.3,10599.64
+CTE-500036,NF-100036,4,SulBrasil Logística,Lotação,PR,10996.2,6274.58
+CTE-500037,NF-100037,1,TransNordeste Express,Lotação,BA,5007.8,10456.43
+CTE-500038,NF-100038,5,ViaLeste Transportes,Fracionado,RJ,18697.4,10322.83
+CTE-500039,NF-100039,4,SulBrasil Logística,Lotação,PR,11968.3,9428.0
+CTE-500040,NF-100040,1,TransNordeste Express,Lotação,BA,18140.3,1879.57
+CTE-500041,NF-100041,2,Rodoviário Atlântico,Lotação,SP,7469.5,7149.41
+CTE-500042,NF-100042,6,Expresso São Francisco,Lotação,PE,9092.6,6410.46
+CTE-500043,NF-100043,4,SulBrasil Logística,Lotação,PR,21968.0,1478.93
+CTE-500044,NF-100044,3,Rápido Cerrado Cargas,Fracionado,MG,33266.2,9435.49
+CTE-500045,NF-100045,4,SulBrasil Logística,Lotação,PR,5552.6,11737.03
+CTE-500046,NF-100046,6,Expresso São Francisco,Lotação,PE,2717.3,11690.36
+CTE-500047,NF-100047,1,TransNordeste Express,Lotação,BA,27495.0,11254.6
+CTE-500048,NF-100048,5,ViaLeste Transportes,Fracionado,RJ,17032.4,25406.73
+CTE-500049,NF-100049,4,SulBrasil Logística,Lotação,PR,12756.0,1108.66
+CTE-500050,NF-100050,6,Expresso São Francisco,Lotação,PE,21257.0,13329.05
+CTE-500051,NF-100051,5,ViaLeste Transportes,Fracionado,RJ,16917.5,25269.51
+CTE-500052,NF-100052,2,Rodoviário Atlântico,Lotação,SP,10833.5,5469.67
+CTE-500053,NF-100053,2,Rodoviário Atlântico,Lotação,SP,9818.1,677.99
+CTE-500054,NF-100054,4,SulBrasil Logística,Lotação,PR,20008.3,7795.48
+CTE-500055,NF-100055,6,Expresso São Francisco,Lotação,PE,10160.4,5007.84
+CTE-500056,NF-100056,1,TransNordeste Express,Lotação,BA,3592.3,2661.0
+CTE-500057,NF-100057,5,ViaLeste Transportes,Fracionado,RJ,7439.8,3657.53
+CTE-500058,NF-100058,5,ViaLeste Transportes,Fracionado,RJ,22244.4,7838.93
+CTE-500059,NF-100059,1,TransNordeste Express,Lotação,BA,26304.5,2365.32
+CTE-500060,NF-100060,1,TransNordeste Express,Lotação,BA,9782.4,6206.13
+CTE-500061,NF-100061,2,Rodoviário Atlântico,Lotação,SP,19209.0,12925.07
+CTE-500062,NF-100062,5,ViaLeste Transportes,Fracionado,RJ,3865.8,4647.57
+CTE-500063,NF-100063,6,Expresso São Francisco,Lotação,PE,24357.6,21483.66
+CTE-500064,NF-100064,3,Rápido Cerrado Cargas,Fracionado,MG,14690.1,6886.65
+CTE-500065,NF-100065,2,Rodoviário Atlântico,Lotação,SP,3584.1,11772.85
+CTE-500066,NF-100066,5,ViaLeste Transportes,Fracionado,RJ,25933.6,6438.73
+CTE-500067,NF-100067,4,SulBrasil Logística,Lotação,PR,19288.4,8857.64
+CTE-500068,NF-100068,3,Rápido Cerrado Cargas,Fracionado,MG,13556.1,5235.92
+CTE-500069,NF-100069,5,ViaLeste Transportes,Fracionado,RJ,6661.3,583.95
+CTE-500070,NF-100070,5,ViaLeste Transportes,Fracionado,RJ,3445.8,4924.69
+CTE-500071,NF-100071,3,Rápido Cerrado Cargas,Fracionado,MG,15550.9,5514.2
+CTE-500072,NF-100072,3,Rápido Cerrado Cargas,Fracionado,MG,17581.6,8522.3
+CTE-500073,NF-100073,2,Rodoviário Atlântico,Lotação,SP,4528.1,5975.62
+CTE-500074,NF-100074,3,Rápido Cerrado Cargas,Fracionado,MG,6798.4,896.49
+CTE-500075,NF-100075,3,Rápido Cerrado Cargas,Fracionado,MG,19889.7,6302.04
+CTE-500076,NF-100076,5,ViaLeste Transportes,Fracionado,RJ,16434.2,22006.24
+CTE-500077,NF-100077,4,SulBrasil Logística,Lotação,PR,21637.1,10151.5
+CTE-500078,NF-100078,4,SulBrasil Logística,Lotação,PR,25821.1,2001.5
+CTE-500079,NF-100079,1,TransNordeste Express,Lotação,BA,4147.3,1645.35
+CTE-500080,NF-100080,1,TransNordeste Express,Lotação,BA,8541.4,3059.46
+CTE-500081,NF-100081,1,TransNordeste Express,Lotação,BA,8771.6,14694.59
+CTE-500082,NF-100082,3,Rápido Cerrado Cargas,Fracionado,MG,8754.1,3200.29
+CTE-500083,NF-100083,1,TransNordeste Express,Lotação,BA,14557.0,1569.17
+CTE-500084,NF-100084,4,SulBrasil Logística,Lotação,PR,12217.8,22146.87
+CTE-500085,NF-100085,2,Rodoviário Atlântico,Lotação,SP,10777.4,5089.31
+CTE-500086,NF-100086,4,SulBrasil Logística,Lotação,PR,8656.9,2172.53
+CTE-500087,NF-100087,5,ViaLeste Transportes,Fracionado,RJ,16688.5,4776.42
+CTE-500088,NF-100088,2,Rodoviário Atlântico,Lotação,SP,16809.6,21848.91
+CTE-500089,NF-100089,4,SulBrasil Logística,Lotação,PR,4590.7,3953.46
+CTE-500090,NF-100090,2,Rodoviário Atlântico,Lotação,SP,10831.9,3756.52
+CTE-500091,NF-100091,5,ViaLeste Transportes,Fracionado,RJ,10118.2,5511.09
+CTE-500092,NF-100092,3,Rápido Cerrado Cargas,Fracionado,MG,5757.7,2250.98
+CTE-500093,NF-100093,3,Rápido Cerrado Cargas,Fracionado,MG,20828.7,5917.79
+CTE-500094,NF-100094,6,Expresso São Francisco,Lotação,PE,13579.0,5331.57
+CTE-500095,NF-100095,6,Expresso São Francisco,Lotação,PE,10816.9,8016.62
+CTE-500096,NF-100096,2,Rodoviário Atlântico,Lotação,SP,7272.8,7812.41
+CTE-500097,NF-100097,1,TransNordeste Express,Lotação,BA,19116.8,10083.66
+CTE-500098,NF-100098,1,TransNordeste Express,Lotação,BA,25466.7,15220.7
+CTE-500099,NF-100099,6,Expresso São Francisco,Lotação,PE,31060.9,7062.86
+CTE-500100,NF-100100,1,TransNordeste Express,Lotação,BA,19911.2,5255.27
+CTE-500101,NF-100101,5,ViaLeste Transportes,Fracionado,RJ,9304.0,5980.38
+CTE-500102,NF-100102,1,TransNordeste Express,Lotação,BA,14718.5,7604.54
+CTE-500103,NF-100103,6,Expresso São Francisco,Lotação,PE,8143.2,7849.81
+CTE-500104,NF-100104,4,SulBrasil Logística,Lotação,PR,10281.3,9254.02
+CTE-500105,NF-100105,6,Expresso São Francisco,Lotação,PE,15122.4,1468.21
+CTE-500106,NF-100106,4,SulBrasil Logística,Lotação,PR,12240.2,10251.91
+CTE-500107,NF-100107,3,Rápido Cerrado Cargas,Fracionado,MG,12194.9,982.17
+CTE-500108,NF-100108,4,SulBrasil Logística,Lotação,PR,19164.0,953.15
+CTE-500109,NF-100109,3,Rápido Cerrado Cargas,Fracionado,MG,11688.3,4953.96
+CTE-500110,NF-100110,3,Rápido Cerrado Cargas,Fracionado,MG,24256.4,3313.48
+CTE-500111,NF-100111,4,SulBrasil Logística,Lotação,PR,13330.7,15807.19
+CTE-500112,NF-100112,4,SulBrasil Logística,Lotação,PR,11101.3,3697.79
+CTE-500113,NF-100113,5,ViaLeste Transportes,Fracionado,RJ,12432.9,21931.43
+CTE-500114,NF-100114,5,ViaLeste Transportes,Fracionado,RJ,7328.8,925.37
+CTE-500115,NF-100115,5,ViaLeste Transportes,Fracionado,RJ,15800.6,7077.53
+CTE-500116,NF-100116,1,TransNordeste Express,Lotação,BA,24749.5,12403.63
+CTE-500117,NF-100117,4,SulBrasil Logística,Lotação,PR,13072.0,9433.06
+CTE-500118,NF-100118,3,Rápido Cerrado Cargas,Fracionado,MG,11084.6,9230.83
+CTE-500119,NF-100119,5,ViaLeste Transportes,Fracionado,RJ,2723.9,3195.61
+CTE-500120,NF-100120,3,Rápido Cerrado Cargas,Fracionado,MG,3189.6,3563.68
+CTE-500121,NF-100121,1,TransNordeste Express,Lotação,BA,12865.6,6459.26
+CTE-500122,NF-100122,4,SulBrasil Logística,Lotação,PR,24762.9,20007.7
+CTE-500123,NF-100123,3,Rápido Cerrado Cargas,Fracionado,MG,4837.8,7782.98
+CTE-500124,NF-100124,5,ViaLeste Transportes,Fracionado,RJ,12926.3,6752.84
+CTE-500125,NF-100125,1,TransNordeste Express,Lotação,BA,12047.7,662.61
+CTE-500126,NF-100126,6,Expresso São Francisco,Lotação,PE,12378.5,6238.95
+CTE-500127,NF-100127,4,SulBrasil Logística,Lotação,PR,9029.9,6208.43
+CTE-500128,NF-100128,2,Rodoviário Atlântico,Lotação,SP,17852.6,3764.91
+CTE-500129,NF-100129,6,Expresso São Francisco,Lotação,PE,17661.4,7830.39
+CTE-500130,NF-100130,4,SulBrasil Logística,Lotação,PR,12530.3,8640.82
+CTE-500131,NF-100131,5,ViaLeste Transportes,Fracionado,RJ,17664.6,8884.53
+CTE-500132,NF-100132,1,TransNordeste Express,Lotação,BA,12937.3,905.39
+CTE-500133,NF-100133,6,Expresso São Francisco,Lotação,PE,10646.4,687.61
+CTE-500134,NF-100134,3,Rápido Cerrado Cargas,Fracionado,MG,5435.7,1654.82
+CTE-500135,NF-100135,4,SulBrasil Logística,Lotação,PR,30167.1,3901.95
+CTE-500136,NF-100136,6,Expresso São Francisco,Lotação,PE,19677.9,9435.45
+CTE-500137,NF-100137,4,SulBrasil Logística,Lotação,PR,5812.1,4702.56
+CTE-500138,NF-100138,4,SulBrasil Logística,Lotação,PR,7733.6,989.02
+CTE-500139,NF-100139,4,SulBrasil Logística,Lotação,PR,21039.7,8000.74
+CTE-500140,NF-100140,4,SulBrasil Logística,Lotação,PR,9109.2,5268.77
+CTE-500141,NF-100141,4,SulBrasil Logística,Lotação,PR,12434.8,6538.44
+CTE-500142,NF-100142,3,Rápido Cerrado Cargas,Fracionado,MG,12216.1,6682.92
+CTE-500143,NF-100143,6,Expresso São Francisco,Lotação,PE,6340.6,9204.93
+CTE-500144,NF-100144,2,Rodoviário Atlântico,Lotação,SP,23394.4,1998.34
+CTE-500145,NF-100145,3,Rápido Cerrado Cargas,Fracionado,MG,22186.4,1940.78
+CTE-500146,NF-100146,5,ViaLeste Transportes,Fracionado,RJ,8554.2,3762.15
+CTE-500147,NF-100147,1,TransNordeste Express,Lotação,BA,10890.9,3013.41
+CTE-500148,NF-100148,2,Rodoviário Atlântico,Lotação,SP,5712.5,7327.76
+CTE-500149,NF-100149,4,SulBrasil Logística,Lotação,PR,7973.0,9657.76
+CTE-500150,NF-100150,1,TransNordeste Express,Lotação,BA,13831.5,7111.04
+CTE-500151,NF-100151,3,Rápido Cerrado Cargas,Fracionado,MG,5780.6,6896.06
+CTE-500152,NF-100152,6,Expresso São Francisco,Lotação,PE,28668.4,5839.79
+CTE-500153,NF-100153,6,Expresso São Francisco,Lotação,PE,9686.5,3088.88
+CTE-500154,NF-100154,5,ViaLeste Transportes,Fracionado,RJ,24783.3,14802.1
+CTE-500155,NF-100155,4,SulBrasil Logística,Lotação,PR,18408.7,7741.62
+CTE-500156,NF-100156,6,Expresso São Francisco,Lotação,PE,15038.7,18454.8
+CTE-500157,NF-100157,1,TransNordeste Express,Lotação,BA,13317.0,2609.73
+CTE-500158,NF-100158,5,ViaLeste Transportes,Fracionado,RJ,11656.5,8238.33
+CTE-500159,NF-100159,4,SulBrasil Logística,Lotação,PR,22647.3,15103.81
+CTE-500160,NF-100160,4,SulBrasil Logística,Lotação,PR,22354.3,1665.93
+CTE-500161,NF-100161,5,ViaLeste Transportes,Fracionado,RJ,24402.6,13501.89
+CTE-500162,NF-100162,3,Rápido Cerrado Cargas,Fracionado,MG,19387.5,13365.48
+CTE-500163,NF-100163,2,Rodoviário Atlântico,Lotação,SP,24953.0,22270.17
+CTE-500164,NF-100164,2,Rodoviário Atlântico,Lotação,SP,27298.9,21493.45
+CTE-500165,NF-100165,2,Rodoviário Atlântico,Lotação,SP,4449.8,4002.46
+CTE-500166,NF-100166,5,ViaLeste Transportes,Fracionado,RJ,15595.2,12992.98
+CTE-500167,NF-100167,5,ViaLeste Transportes,Fracionado,RJ,7271.2,5305.85
+CTE-500168,NF-100168,6,Expresso São Francisco,Lotação,PE,24559.2,13819.96
+CTE-500169,NF-100169,3,Rápido Cerrado Cargas,Fracionado,MG,4217.5,583.24
+CTE-500170,NF-100170,1,TransNordeste Express,Lotação,BA,24282.5,4680.94
+CTE-500171,NF-100171,4,SulBrasil Logística,Lotação,PR,10433.0,4867.49
+CTE-500172,NF-100172,3,Rápido Cerrado Cargas,Fracionado,MG,14896.4,5488.95
+CTE-500173,NF-100173,5,ViaLeste Transportes,Fracionado,RJ,13456.7,2333.46
+CTE-500174,NF-100174,5,ViaLeste Transportes,Fracionado,RJ,15199.1,10982.56
+CTE-500175,NF-100175,4,SulBrasil Logística,Lotação,PR,3956.8,4674.07
+CTE-500176,NF-100176,3,Rápido Cerrado Cargas,Fracionado,MG,22029.7,5930.11
+CTE-500177,NF-100177,5,ViaLeste Transportes,Fracionado,RJ,4189.0,4617.02
+CTE-500178,NF-100178,6,Expresso São Francisco,Lotação,PE,8334.1,6201.25
+CTE-500179,NF-100179,6,Expresso São Francisco,Lotação,PE,3215.0,6255.35
+CTE-500180,NF-100180,2,Rodoviário Atlântico,Lotação,SP,19586.4,1449.81
+CTE-500181,NF-100181,3,Rápido Cerrado Cargas,Fracionado,MG,11826.2,4157.27
+CTE-500182,NF-100182,4,SulBrasil Logística,Lotação,PR,12138.7,13239.6
+CTE-500183,NF-100183,2,Rodoviário Atlântico,Lotação,SP,30086.8,12116.26
+CTE-500184,NF-100184,3,Rápido Cerrado Cargas,Fracionado,MG,14619.3,4027.5
+CTE-500185,NF-100185,4,SulBrasil Logística,Lotação,PR,3400.1,4649.63
+CTE-500186,NF-100186,6,Expresso São Francisco,Lotação,PE,13313.0,737.77
+CTE-500187,NF-100187,2,Rodoviário Atlântico,Lotação,SP,15666.0,18176.37
+CTE-500188,NF-100188,5,ViaLeste Transportes,Fracionado,RJ,9635.5,13057.66
+CTE-500189,NF-100189,4,SulBrasil Logística,Lotação,PR,29713.1,2715.17
+CTE-500190,NF-100190,1,TransNordeste Express,Lotação,BA,15656.0,1010.33
+CTE-500191,NF-100191,4,SulBrasil Logística,Lotação,PR,18552.2,18329.44
+CTE-500192,NF-100192,1,TransNordeste Express,Lotação,BA,16875.2,3706.91
+CTE-500193,NF-100193,5,ViaLeste Transportes,Fracionado,RJ,10520.7,3666.75
+CTE-500194,NF-100194,1,TransNordeste Express,Lotação,BA,21917.8,4421.97
+CTE-500195,NF-100195,3,Rápido Cerrado Cargas,Fracionado,MG,12456.7,3518.11
+CTE-500196,NF-100196,3,Rápido Cerrado Cargas,Fracionado,MG,22703.8,18245.17
+CTE-500197,NF-100197,3,Rápido Cerrado Cargas,Fracionado,MG,7642.2,4780.93
+CTE-500198,NF-100198,5,ViaLeste Transportes,Fracionado,RJ,14357.8,1216.95
+CTE-500199,NF-100199,3,Rápido Cerrado Cargas,Fracionado,MG,13021.0,7258.34
+CTE-500200,NF-100200,2,Rodoviário Atlântico,Lotação,SP,26367.3,8522.51
+CTE-500201,NF-100201,2,Rodoviário Atlântico,Lotação,SP,20081.8,20727.6
+CTE-500202,NF-100202,4,SulBrasil Logística,Lotação,PR,11024.1,14031.68
+CTE-500203,NF-100203,6,Expresso São Francisco,Lotação,PE,11934.3,9342.51
+CTE-500204,NF-100204,2,Rodoviário Atlântico,Lotação,SP,4549.9,578.31
+CTE-500205,NF-100205,1,TransNordeste Express,Lotação,BA,14586.8,9195.17
+CTE-500206,NF-100206,5,ViaLeste Transportes,Fracionado,RJ,22779.3,25323.1
+CTE-500207,NF-100207,3,Rápido Cerrado Cargas,Fracionado,MG,4096.6,2270.3
+CTE-500208,NF-100208,1,TransNordeste Express,Lotação,BA,15664.1,12823.2
+CTE-500209,NF-100209,5,ViaLeste Transportes,Fracionado,RJ,13197.4,4618.52
+CTE-500210,NF-100210,6,Expresso São Francisco,Lotação,PE,13268.4,7076.19
+CTE-500211,NF-100211,1,TransNordeste Express,Lotação,BA,5020.7,2332.01
+CTE-500212,NF-100212,5,ViaLeste Transportes,Fracionado,RJ,4019.4,6280.12
+CTE-500213,NF-100213,2,Rodoviário Atlântico,Lotação,SP,20671.6,26933.26
+CTE-500214,NF-100214,3,Rápido Cerrado Cargas,Fracionado,MG,8786.0,6361.18
+CTE-500215,NF-100215,4,SulBrasil Logística,Lotação,PR,22697.9,1744.25
+CTE-500216,NF-100216,1,TransNordeste Express,Lotação,BA,10172.3,9205.58
+CTE-500217,NF-100217,1,TransNordeste Express,Lotação,BA,9687.6,780.83
+CTE-500218,NF-100218,4,SulBrasil Logística,Lotação,PR,7629.6,8759.2
+CTE-500219,NF-100219,4,SulBrasil Logística,Lotação,PR,15118.2,7878.33
+CTE-500220,NF-100220,1,TransNordeste Express,Lotação,BA,19243.7,13909.25
+CTE-500221,NF-100221,4,SulBrasil Logística,Lotação,PR,14735.9,1261.64
+CTE-500222,NF-100222,6,Expresso São Francisco,Lotação,PE,13545.8,7952.91
+CTE-500223,NF-100223,5,ViaLeste Transportes,Fracionado,RJ,15920.3,3312.34
+CTE-500224,NF-100224,6,Expresso São Francisco,Lotação,PE,12978.7,13062.43
+CTE-500225,NF-100225,5,ViaLeste Transportes,Fracionado,RJ,25557.1,2074.38
+CTE-500226,NF-100226,1,TransNordeste Express,Lotação,BA,7620.1,12981.82
+CTE-500227,NF-100227,1,TransNordeste Express,Lotação,BA,6543.5,2171.31
+CTE-500228,NF-100228,2,Rodoviário Atlântico,Lotação,SP,4044.6,755.34
+CTE-500229,NF-100229,5,ViaLeste Transportes,Fracionado,RJ,21766.6,7179.81
+CTE-500230,NF-100230,5,ViaLeste Transportes,Fracionado,RJ,12639.1,1896.99
+CTE-500231,NF-100231,3,Rápido Cerrado Cargas,Fracionado,MG,8267.9,682.48
+CTE-500232,NF-100232,3,Rápido Cerrado Cargas,Fracionado,MG,9399.7,5318.26
+CTE-500233,NF-100233,3,Rápido Cerrado Cargas,Fracionado,MG,16158.9,6938.49
+CTE-500234,NF-100234,4,SulBrasil Logística,Lotação,PR,16353.6,8765.05
+CTE-500235,NF-100235,1,TransNordeste Express,Lotação,BA,11218.9,12317.48
+CTE-500236,NF-100236,5,ViaLeste Transportes,Fracionado,RJ,3031.2,6886.88
+CTE-500237,NF-100237,1,TransNordeste Express,Lotação,BA,30469.5,2115.72
+CTE-500238,NF-100238,6,Expresso São Francisco,Lotação,PE,13111.0,7380.71
+CTE-500239,NF-100239,6,Expresso São Francisco,Lotação,PE,16714.5,5014.61
+CTE-500240,NF-100240,3,Rápido Cerrado Cargas,Fracionado,MG,7761.4,5280.52
+CTE-500241,NF-100241,5,ViaLeste Transportes,Fracionado,RJ,25976.4,10999.49
+CTE-500242,NF-100242,6,Expresso São Francisco,Lotação,PE,4487.2,7495.29
+CTE-500243,NF-100243,4,SulBrasil Logística,Lotação,PR,24586.2,8885.43
+CTE-500244,NF-100244,3,Rápido Cerrado Cargas,Fracionado,MG,11522.0,2267.35
+CTE-500245,NF-100245,2,Rodoviário Atlântico,Lotação,SP,20886.6,7057.42
+CTE-500246,NF-100246,1,TransNordeste Express,Lotação,BA,27230.3,5478.13
+CTE-500247,NF-100247,3,Rápido Cerrado Cargas,Fracionado,MG,31275.4,25337.75
+CTE-500248,NF-100248,2,Rodoviário Atlântico,Lotação,SP,13120.8,6230.3
+CTE-500249,NF-100249,6,Expresso São Francisco,Lotação,PE,4524.2,1654.71
+CTE-500250,NF-100250,3,Rápido Cerrado Cargas,Fracionado,MG,20667.9,5311.91
+CTE-500251,NF-100251,2,Rodoviário Atlântico,Lotação,SP,5442.9,2347.07
+CTE-500252,NF-100252,2,Rodoviário Atlântico,Lotação,SP,12202.8,13093.49
+CTE-500253,NF-100253,1,TransNordeste Express,Lotação,BA,25682.0,15396.67
+CTE-500254,NF-100254,3,Rápido Cerrado Cargas,Fracionado,MG,8161.3,5314.23
+CTE-500255,NF-100255,5,ViaLeste Transportes,Fracionado,RJ,7417.5,3530.49
+CTE-500256,NF-100256,5,ViaLeste Transportes,Fracionado,RJ,22969.4,1203.37
+CTE-500257,NF-100257,2,Rodoviário Atlântico,Lotação,SP,20685.1,2453.5
+CTE-500258,NF-100258,2,Rodoviário Atlântico,Lotação,SP,25965.0,9507.37
+CTE-500259,NF-100259,2,Rodoviário Atlântico,Lotação,SP,5662.0,9699.84
+CTE-500260,NF-100260,5,ViaLeste Transportes,Fracionado,RJ,21188.6,1709.78
+CTE-500261,NF-100261,6,Expresso São Francisco,Lotação,PE,20291.0,23915.18
+CTE-500262,NF-100262,1,TransNordeste Express,Lotação,BA,20524.1,11549.59
+CTE-500263,NF-100263,4,SulBrasil Logística,Lotação,PR,3568.6,13102.43
+CTE-500264,NF-100264,5,ViaLeste Transportes,Fracionado,RJ,20612.4,9017.82
+CTE-500265,NF-100265,3,Rápido Cerrado Cargas,Fracionado,MG,3813.3,582.9
+CTE-500266,NF-100266,3,Rápido Cerrado Cargas,Fracionado,MG,15608.0,9418.9
+CTE-500267,NF-100267,4,SulBrasil Logística,Lotação,PR,19285.0,3205.39
+CTE-500268,NF-100268,1,TransNordeste Express,Lotação,BA,23429.8,8327.54
+CTE-500269,NF-100269,2,Rodoviário Atlântico,Lotação,SP,3420.9,2677.67
+CTE-500270,NF-100270,4,SulBrasil Logística,Lotação,PR,5604.7,3111.56
+CTE-500271,NF-100271,1,TransNordeste Express,Lotação,BA,23332.8,7187.15
+CTE-500272,NF-100272,3,Rápido Cerrado Cargas,Fracionado,MG,9084.6,2413.37
+CTE-500273,NF-100273,3,Rápido Cerrado Cargas,Fracionado,MG,19237.3,25477.83
+CTE-500274,NF-100274,4,SulBrasil Logística,Lotação,PR,19542.2,4726.82
+CTE-500275,NF-100275,6,Expresso São Francisco,Lotação,PE,22896.9,1570.41
+CTE-500276,NF-100276,1,TransNordeste Express,Lotação,BA,5359.1,3571.99
+CTE-500277,NF-100277,1,TransNordeste Express,Lotação,BA,11996.0,9461.46
+CTE-500278,NF-100278,1,TransNordeste Express,Lotação,BA,30523.3,13246.14
+CTE-500279,NF-100279,1,TransNordeste Express,Lotação,BA,11242.1,17795.26
+CTE-500280,NF-100280,3,Rápido Cerrado Cargas,Fracionado,MG,28359.2,5321.62
+CTE-500281,NF-100281,3,Rápido Cerrado Cargas,Fracionado,MG,8441.1,12919.4
+CTE-500282,NF-100282,4,SulBrasil Logística,Lotação,PR,7852.8,9271.9
+CTE-500283,NF-100283,6,Expresso São Francisco,Lotação,PE,26770.8,9387.77
+CTE-500284,NF-100284,5,ViaLeste Transportes,Fracionado,RJ,13178.0,3187.46
+CTE-500285,NF-100285,3,Rápido Cerrado Cargas,Fracionado,MG,9947.7,7131.17
+CTE-500286,NF-100286,3,Rápido Cerrado Cargas,Fracionado,MG,10618.4,7985.66
+CTE-500287,NF-100287,5,ViaLeste Transportes,Fracionado,RJ,4552.9,2679.45
+CTE-500288,NF-100288,4,SulBrasil Logística,Lotação,PR,12798.0,5481.91
+CTE-500289,NF-100289,6,Expresso São Francisco,Lotação,PE,9178.0,3187.36
+CTE-500290,NF-100290,2,Rodoviário Atlântico,Lotação,SP,18593.5,25165.65
+CTE-500291,NF-100291,6,Expresso São Francisco,Lotação,PE,19480.9,1393.38
+CTE-500292,NF-100292,5,ViaLeste Transportes,Fracionado,RJ,12925.4,957.58
+CTE-500293,NF-100293,3,Rápido Cerrado Cargas,Fracionado,MG,11543.7,2390.93
+CTE-500294,NF-100294,3,Rápido Cerrado Cargas,Fracionado,MG,7685.0,6239.49
+CTE-500295,NF-100295,1,TransNordeste Express,Lotação,BA,24595.2,5825.69
+CTE-500296,NF-100296,1,TransNordeste Express,Lotação,BA,5704.5,4005.68
+CTE-500297,NF-100297,5,ViaLeste Transportes,Fracionado,RJ,5098.0,2702.95
+CTE-500298,NF-100298,1,TransNordeste Express,Lotação,BA,17178.7,1504.61
+CTE-500299,NF-100299,3,Rápido Cerrado Cargas,Fracionado,MG,5052.7,3083.7
+CTE-500300,NF-100300,5,ViaLeste Transportes,Fracionado,RJ,6754.9,4834.56
+CTE-500301,NF-100301,2,Rodoviário Atlântico,Lotação,SP,5476.9,760.74
+CTE-500302,NF-100302,4,SulBrasil Logística,Lotação,PR,19281.2,15116.5
+CTE-500303,NF-100303,3,Rápido Cerrado Cargas,Fracionado,MG,22687.2,3422.92
+CTE-500304,NF-100304,4,SulBrasil Logística,Lotação,PR,9058.1,16977.1
+CTE-500305,NF-100305,4,SulBrasil Logística,Lotação,PR,5140.7,1655.6
+CTE-500306,NF-100306,5,ViaLeste Transportes,Fracionado,RJ,18327.4,7258.67
+CTE-500307,NF-100307,1,TransNordeste Express,Lotação,BA,4005.2,5210.32
+CTE-500308,NF-100308,2,Rodoviário Atlântico,Lotação,SP,8337.3,978.21
+CTE-500309,NF-100309,4,SulBrasil Logística,Lotação,PR,8702.1,5551.87
+CTE-500310,NF-100310,4,SulBrasil Logística,Lotação,PR,5798.9,3601.32
+CTE-500311,NF-100311,1,TransNordeste Express,Lotação,BA,11113.9,5098.95
+CTE-500312,NF-100312,1,TransNordeste Express,Lotação,BA,18678.9,18210.28
+CTE-500313,NF-100313,6,Expresso São Francisco,Lotação,PE,4843.8,541.84
+CTE-500314,NF-100314,5,ViaLeste Transportes,Fracionado,RJ,10478.5,15886.13
+CTE-500315,NF-100315,2,Rodoviário Atlântico,Lotação,SP,18173.3,1403.71
+CTE-500316,NF-100316,5,ViaLeste Transportes,Fracionado,RJ,17004.7,8138.71
+CTE-500317,NF-100317,1,TransNordeste Express,Lotação,BA,14313.1,1067.12
+CTE-500318,NF-100318,2,Rodoviário Atlântico,Lotação,SP,4191.8,9734.22
+CTE-500319,NF-100319,4,SulBrasil Logística,Lotação,PR,24672.7,4941.98
+CTE-500320,NF-100320,2,Rodoviário Atlântico,Lotação,SP,7489.7,855.12
+CTE-500321,NF-100321,3,Rápido Cerrado Cargas,Fracionado,MG,13566.0,17363.81
+CTE-500322,NF-100322,5,ViaLeste Transportes,Fracionado,RJ,2952.8,11753.89
+CTE-500323,NF-100323,2,Rodoviário Atlântico,Lotação,SP,15952.9,4994.65
+CTE-500324,NF-100324,4,SulBrasil Logística,Lotação,PR,3548.8,3985.34
+CTE-500325,NF-100325,2,Rodoviário Atlântico,Lotação,SP,26375.4,4286.27
+CTE-500326,NF-100326,6,Expresso São Francisco,Lotação,PE,11861.4,6530.17
+CTE-500327,NF-100327,6,Expresso São Francisco,Lotação,PE,23352.4,1991.76
+CTE-500328,NF-100328,2,Rodoviário Atlântico,Lotação,SP,8114.0,15787.96
+CTE-500329,NF-100329,5,ViaLeste Transportes,Fracionado,RJ,5765.6,6979.41
+CTE-500330,NF-100330,4,SulBrasil Logística,Lotação,PR,7946.9,15605.33
+CTE-500331,NF-100331,2,Rodoviário Atlântico,Lotação,SP,13119.6,9007.78
+CTE-500332,NF-100332,1,TransNordeste Express,Lotação,BA,7561.0,7990.24
+CTE-500333,NF-100333,5,ViaLeste Transportes,Fracionado,RJ,14821.6,7876.03
+CTE-500334,NF-100334,3,Rápido Cerrado Cargas,Fracionado,MG,4841.2,11758.5
+CTE-500335,NF-100335,3,Rápido Cerrado Cargas,Fracionado,MG,4422.7,1604.68
+CTE-500336,NF-100336,1,TransNordeste Express,Lotação,BA,23040.2,1590.24
+CTE-500337,NF-100337,2,Rodoviário Atlântico,Lotação,SP,5329.9,3657.68
+CTE-500338,NF-100338,1,TransNordeste Express,Lotação,BA,7218.5,15606.1
+CTE-500339,NF-100339,2,Rodoviário Atlântico,Lotação,SP,16818.0,8094.23
+CTE-500340,NF-100340,1,TransNordeste Express,Lotação,BA,30309.3,27160.68
+CTE-500341,NF-100341,4,SulBrasil Logística,Lotação,PR,9947.0,4820.41
+CTE-500342,NF-100342,1,TransNordeste Express,Lotação,BA,2785.4,3929.54
+CTE-500343,NF-100343,1,TransNordeste Express,Lotação,BA,27315.2,2416.49
+CTE-500344,NF-100344,1,TransNordeste Express,Lotação,BA,3818.4,775.18
+CTE-500345,NF-100345,1,TransNordeste Express,Lotação,BA,8334.9,6058.13
+CTE-500346,NF-100346,2,Rodoviário Atlântico,Lotação,SP,9560.0,15636.34
+CTE-500347,NF-100347,6,Expresso São Francisco,Lotação,PE,8689.8,5461.58
+CTE-500348,NF-100348,4,SulBrasil Logística,Lotação,PR,28628.3,12430.08
+CTE-500349,NF-100349,1,TransNordeste Express,Lotação,BA,12765.0,7391.37
+CTE-500350,NF-100350,2,Rodoviário Atlântico,Lotação,SP,29973.4,3803.85
+CTE-500351,NF-100351,3,Rápido Cerrado Cargas,Fracionado,MG,7081.0,12974.04
+CTE-500352,NF-100352,4,SulBrasil Logística,Lotação,PR,6969.1,15650.25
+CTE-500353,NF-100353,3,Rápido Cerrado Cargas,Fracionado,MG,19261.8,7122.52
+CTE-500354,NF-100354,6,Expresso São Francisco,Lotação,PE,2896.8,2177.08
+CTE-500355,NF-100355,4,SulBrasil Logística,Lotação,PR,6774.7,15703.9
+CTE-500356,NF-100356,3,Rápido Cerrado Cargas,Fracionado,MG,20797.6,4951.76
+CTE-500357,NF-100357,6,Expresso São Francisco,Lotação,PE,3471.7,3932.97
+CTE-500358,NF-100358,4,SulBrasil Logística,Lotação,PR,14405.3,11016.27
+CTE-500359,NF-100359,5,ViaLeste Transportes,Fracionado,RJ,3069.2,5825.46
+CTE-500360,NF-100360,3,Rápido Cerrado Cargas,Fracionado,MG,16701.5,4463.73
+CTE-500361,NF-100361,5,ViaLeste Transportes,Fracionado,RJ,4102.5,11814.13
+CTE-500362,NF-100362,3,Rápido Cerrado Cargas,Fracionado,MG,22115.5,1697.76
+CTE-500363,NF-100363,2,Rodoviário Atlântico,Lotação,SP,13308.4,3208.21
+CTE-500364,NF-100364,1,TransNordeste Express,Lotação,BA,15668.3,4869.14
+CTE-500365,NF-100365,4,SulBrasil Logística,Lotação,PR,28180.1,6487.02
+CTE-500366,NF-100366,1,TransNordeste Express,Lotação,BA,3652.4,9671.39
+CTE-500367,NF-100367,6,Expresso São Francisco,Lotação,PE,17911.4,11128.47
+CTE-500368,NF-100368,5,ViaLeste Transportes,Fracionado,RJ,26239.7,18482.26
+CTE-500369,NF-100369,1,TransNordeste Express,Lotação,BA,7693.9,15584.14
+CTE-500370,NF-100370,5,ViaLeste Transportes,Fracionado,RJ,22050.8,7962.96
+CTE-500371,NF-100371,6,Expresso São Francisco,Lotação,PE,5218.1,2831.43
+CTE-500372,NF-100372,4,SulBrasil Logística,Lotação,PR,13473.4,5485.04
+CTE-500373,NF-100373,3,Rápido Cerrado Cargas,Fracionado,MG,30208.6,10754.78
+CTE-500374,NF-100374,5,ViaLeste Transportes,Fracionado,RJ,22827.2,4548.01
+CTE-500375,NF-100375,4,SulBrasil Logística,Lotação,PR,22411.1,2064.55
+CTE-500376,NF-100376,1,TransNordeste Express,Lotação,BA,20265.3,24853.66
+CTE-500377,NF-100377,6,Expresso São Francisco,Lotação,PE,27211.1,8454.2
+CTE-500378,NF-100378,6,Expresso São Francisco,Lotação,PE,10054.3,1034.89
+CTE-500379,NF-100379,1,TransNordeste Express,Lotação,BA,7519.7,776.9
+CTE-500380,NF-100380,6,Expresso São Francisco,Lotação,PE,18220.2,20856.92
+CTE-500381,NF-100381,6,Expresso São Francisco,Lotação,PE,17073.2,5392.2
+CTE-500382,NF-100382,4,SulBrasil Logística,Lotação,PR,19361.3,18727.89
+CTE-500383,NF-100383,3,Rápido Cerrado Cargas,Fracionado,MG,11953.7,3650.64
+CTE-500384,NF-100384,5,ViaLeste Transportes,Fracionado,RJ,13204.8,8734.45
+CTE-500385,NF-100385,3,Rápido Cerrado Cargas,Fracionado,MG,16337.0,13266.41
+CTE-500386,NF-100386,6,Expresso São Francisco,Lotação,PE,30533.7,6493.08
+CTE-500387,NF-100387,6,Expresso São Francisco,Lotação,PE,3483.8,531.31
+CTE-500388,NF-100388,6,Expresso São Francisco,Lotação,PE,17380.4,21983.62
+CTE-500389,NF-100389,3,Rápido Cerrado Cargas,Fracionado,MG,20172.9,5762.85
+CTE-500390,NF-100390,6,Expresso São Francisco,Lotação,PE,10670.5,16641.01
+CTE-500391,NF-100391,1,TransNordeste Express,Lotação,BA,2864.7,4633.6
+CTE-500392,NF-100392,2,Rodoviário Atlântico,Lotação,SP,7807.4,2210.59
+CTE-500393,NF-100393,1,TransNordeste Express,Lotação,BA,29494.6,4476.32
+CTE-500394,NF-100394,3,Rápido Cerrado Cargas,Fracionado,MG,10832.3,12991.96
+CTE-500395,NF-100395,4,SulBrasil Logística,Lotação,PR,5046.4,3946.77
+CTE-500396,NF-100396,3,Rápido Cerrado Cargas,Fracionado,MG,17608.0,6795.45
+CTE-500397,NF-100397,3,Rápido Cerrado Cargas,Fracionado,MG,2778.8,4181.47
+CTE-500398,NF-100398,1,TransNordeste Express,Lotação,BA,18432.6,8913.05
+CTE-500399,NF-100399,5,ViaLeste Transportes,Fracionado,RJ,25525.3,4854.78
+CTE-500400,NF-100400,5,ViaLeste Transportes,Fracionado,RJ,18621.7,12772.56
+CTE-500401,NF-100401,2,Rodoviário Atlântico,Lotação,SP,11677.5,5066.01
+CTE-500402,NF-100402,4,SulBrasil Logística,Lotação,PR,15729.9,1823.57
+CTE-500403,NF-100403,3,Rápido Cerrado Cargas,Fracionado,MG,8851.1,6215.2
+CTE-500404,NF-100404,2,Rodoviário Atlântico,Lotação,SP,6733.4,1008.9
+CTE-500405,NF-100405,6,Expresso São Francisco,Lotação,PE,23852.9,7545.7
+CTE-500406,NF-100406,6,Expresso São Francisco,Lotação,PE,25500.9,1737.49
+CTE-500407,NF-100407,3,Rápido Cerrado Cargas,Fracionado,MG,8709.8,2971.25
+CTE-500408,NF-100408,5,ViaLeste Transportes,Fracionado,RJ,6415.6,7802.54
+CTE-500409,NF-100409,4,SulBrasil Logística,Lotação,PR,27936.9,25734.91
+CTE-500410,NF-100410,3,Rápido Cerrado Cargas,Fracionado,MG,11388.9,10446.08
+CTE-500411,NF-100411,4,SulBrasil Logística,Lotação,PR,13242.2,5548.85
+CTE-500412,NF-100412,2,Rodoviário Atlântico,Lotação,SP,12721.6,13091.75
+CTE-500413,NF-100413,4,SulBrasil Logística,Lotação,PR,11733.8,5037.74
+CTE-500414,NF-100414,3,Rápido Cerrado Cargas,Fracionado,MG,15296.6,11406.65
+CTE-500415,NF-100415,1,TransNordeste Express,Lotação,BA,13343.5,3165.05
+CTE-500416,NF-100416,3,Rápido Cerrado Cargas,Fracionado,MG,3081.2,1654.99
+CTE-500417,NF-100417,3,Rápido Cerrado Cargas,Fracionado,MG,28755.7,6200.14
+CTE-500418,NF-100418,1,TransNordeste Express,Lotação,BA,10181.9,15886.29
+CTE-500419,NF-100419,2,Rodoviário Atlântico,Lotação,SP,22236.7,1881.71
+CTE-500420,NF-100420,4,SulBrasil Logística,Lotação,PR,9821.0,6408.74
+CTE-500421,NF-100421,4,SulBrasil Logística,Lotação,PR,7916.4,15776.1
+CTE-500422,NF-100422,4,SulBrasil Logística,Lotação,PR,5593.6,4701.15
+CTE-500423,NF-100423,2,Rodoviário Atlântico,Lotação,SP,19272.0,11121.7
+CTE-500424,NF-100424,2,Rodoviário Atlântico,Lotação,SP,6976.2,3697.13
+CTE-500425,NF-100425,5,ViaLeste Transportes,Fracionado,RJ,26303.7,1843.05
+CTE-500426,NF-100426,5,ViaLeste Transportes,Fracionado,RJ,6970.5,5309.02
+CTE-500427,NF-100427,1,TransNordeste Express,Lotação,BA,2942.8,9652.61
+CTE-500428,NF-100428,1,TransNordeste Express,Lotação,BA,15501.8,12996.03
+CTE-500429,NF-100429,6,Expresso São Francisco,Lotação,PE,6898.6,4785.36
+CTE-500430,NF-100430,3,Rápido Cerrado Cargas,Fracionado,MG,17260.3,3650.64
+CTE-500431,NF-100431,1,TransNordeste Express,Lotação,BA,15924.8,1277.86
+CTE-500432,NF-100432,3,Rápido Cerrado Cargas,Fracionado,MG,15322.5,1442.25
+CTE-500433,NF-100433,4,SulBrasil Logística,Lotação,PR,13016.5,15852.87
+CTE-500434,NF-100434,3,Rápido Cerrado Cargas,Fracionado,MG,17571.2,7948.19
+CTE-500435,NF-100435,3,Rápido Cerrado Cargas,Fracionado,MG,8266.9,5317.46
+CTE-500436,NF-100436,3,Rápido Cerrado Cargas,Fracionado,MG,16343.4,9231.38
+CTE-500437,NF-100437,1,TransNordeste Express,Lotação,BA,5209.5,11768.96
+CTE-500438,NF-100438,4,SulBrasil Logística,Lotação,PR,2792.4,6828.52
+CTE-500439,NF-100439,3,Rápido Cerrado Cargas,Fracionado,MG,16581.1,7144.97
+CTE-500440,NF-100440,1,TransNordeste Express,Lotação,BA,14818.2,8776.15
+CTE-500441,NF-100441,6,Expresso São Francisco,Lotação,PE,20159.6,6846.66
+CTE-500442,NF-100442,4,SulBrasil Logística,Lotação,PR,23180.3,8512.58
+CTE-500443,NF-100443,3,Rápido Cerrado Cargas,Fracionado,MG,27361.6,7943.43
+CTE-500444,NF-100444,5,ViaLeste Transportes,Fracionado,RJ,10086.6,15761.77
+CTE-500445,NF-100445,5,ViaLeste Transportes,Fracionado,RJ,6548.4,7838.69
+CTE-500446,NF-100446,3,Rápido Cerrado Cargas,Fracionado,MG,10290.7,7956.99
+CTE-500447,NF-100447,1,TransNordeste Express,Lotação,BA,10186.5,9975.73
+CTE-500448,NF-100448,3,Rápido Cerrado Cargas,Fracionado,MG,15068.3,14814.35
+CTE-500449,NF-100449,4,SulBrasil Logística,Lotação,PR,13972.9,5363.08
+CTE-500450,NF-100450,1,TransNordeste Express,Lotação,BA,6899.3,710.43
+CTE-500451,NF-100451,1,TransNordeste Express,Lotação,BA,3025.5,2771.2
+CTE-500452,NF-100452,2,Rodoviário Atlântico,Lotação,SP,7802.4,738.42
+CTE-500453,NF-100453,2,Rodoviário Atlântico,Lotação,SP,5803.3,2336.39
+CTE-500454,NF-100454,2,Rodoviário Atlântico,Lotação,SP,14675.1,5321.44
+CTE-500455,NF-100455,5,ViaLeste Transportes,Fracionado,RJ,3922.1,616.4
+CTE-500456,NF-100456,3,Rápido Cerrado Cargas,Fracionado,MG,15918.4,18525.85
+CTE-500457,NF-100457,1,TransNordeste Express,Lotação,BA,12578.7,2242.37
+CTE-500458,NF-100458,6,Expresso São Francisco,Lotação,PE,12361.8,3852.76
+CTE-500459,NF-100459,5,ViaLeste Transportes,Fracionado,RJ,12287.4,5113.43
+CTE-500460,NF-100460,2,Rodoviário Atlântico,Lotação,SP,3830.1,2257.9
+CTE-500461,NF-100461,2,Rodoviário Atlântico,Lotação,SP,13357.0,6719.0
+CTE-500462,NF-100462,3,Rápido Cerrado Cargas,Fracionado,MG,11405.4,15790.21
+CTE-500463,NF-100463,1,TransNordeste Express,Lotação,BA,13274.7,13178.85
+CTE-500464,NF-100464,1,TransNordeste Express,Lotação,BA,27762.1,26001.89
+CTE-500465,NF-100465,1,TransNordeste Express,Lotação,BA,12991.4,3871.59
+CTE-500466,NF-100466,3,Rápido Cerrado Cargas,Fracionado,MG,2758.0,2614.92
+CTE-500467,NF-100467,4,SulBrasil Logística,Lotação,PR,25739.3,4376.49
+CTE-500468,NF-100468,4,SulBrasil Logística,Lotação,PR,26128.8,1906.29
+CTE-500469,NF-100469,4,SulBrasil Logística,Lotação,PR,27030.2,25280.17
+CTE-500470,NF-100470,2,Rodoviário Atlântico,Lotação,SP,7529.0,996.71
+CTE-500471,NF-100471,1,TransNordeste Express,Lotação,BA,7970.1,14784.65
+CTE-500472,NF-100472,4,SulBrasil Logística,Lotação,PR,19575.9,3629.8
+CTE-500473,NF-100473,1,TransNordeste Express,Lotação,BA,22833.9,8835.66
+CTE-500474,NF-100474,3,Rápido Cerrado Cargas,Fracionado,MG,3880.7,2786.19
+CTE-500475,NF-100475,1,TransNordeste Express,Lotação,BA,8562.8,638.3
+CTE-500476,NF-100476,2,Rodoviário Atlântico,Lotação,SP,6521.4,861.59
+CTE-500477,NF-100477,5,ViaLeste Transportes,Fracionado,RJ,8539.2,2161.22
+CTE-500478,NF-100478,3,Rápido Cerrado Cargas,Fracionado,MG,10416.0,8988.13
+CTE-500479,NF-100479,3,Rápido Cerrado Cargas,Fracionado,MG,12793.1,1654.6
+CTE-500480,NF-100480,2,Rodoviário Atlântico,Lotação,SP,4794.1,777.16
+CTE-500481,NF-100481,1,TransNordeste Express,Lotação,BA,19824.7,14957.75
+CTE-500482,NF-100482,2,Rodoviário Atlântico,Lotação,SP,12056.7,3642.9
+CTE-500483,NF-100483,6,Expresso São Francisco,Lotação,PE,8953.4,1015.31
+CTE-500484,NF-100484,3,Rápido Cerrado Cargas,Fracionado,MG,7269.4,15651.37
+CTE-500485,NF-100485,4,SulBrasil Logística,Lotação,PR,16469.4,20680.25
+CTE-500486,NF-100486,2,Rodoviário Atlântico,Lotação,SP,12038.5,1236.55
+CTE-500487,NF-100487,2,Rodoviário Atlântico,Lotação,SP,16688.0,18448.1
+CTE-500488,NF-100488,6,Expresso São Francisco,Lotação,PE,7654.2,931.01
+CTE-500489,NF-100489,5,ViaLeste Transportes,Fracionado,RJ,4872.8,3919.37
+CTE-500490,NF-100490,5,ViaLeste Transportes,Fracionado,RJ,26319.0,1204.35
+CTE-500491,NF-100491,5,ViaLeste Transportes,Fracionado,RJ,20390.8,1178.52
+CTE-500492,NF-100492,5,ViaLeste Transportes,Fracionado,RJ,6859.0,848.97
+CTE-500493,NF-100493,4,SulBrasil Logística,Lotação,PR,24793.6,5438.32
+CTE-500494,NF-100494,6,Expresso São Francisco,Lotação,PE,3754.1,6854.39
+CTE-500495,NF-100495,5,ViaLeste Transportes,Fracionado,RJ,21730.4,9208.2
+CTE-500496,NF-100496,2,Rodoviário Atlântico,Lotação,SP,9613.7,1044.33
+CTE-500497,NF-100497,1,TransNordeste Express,Lotação,BA,16885.5,21991.87
+CTE-500498,NF-100498,2,Rodoviário Atlântico,Lotação,SP,3782.4,11778.64
+CTE-500499,NF-100499,3,Rápido Cerrado Cargas,Fracionado,MG,13681.4,1038.33
+CTE-500500,NF-100500,5,ViaLeste Transportes,Fracionado,RJ,4025.2,786.44
+CTE-500501,NF-100501,6,Expresso São Francisco,Lotação,PE,4542.0,7410.24
+CTE-500502,NF-100502,2,Rodoviário Atlântico,Lotação,SP,11198.1,682.55
+CTE-500503,NF-100503,6,Expresso São Francisco,Lotação,PE,22698.6,1694.12
+CTE-500504,NF-100504,5,ViaLeste Transportes,Fracionado,RJ,11694.5,9435.84
+CTE-500505,NF-100505,4,SulBrasil Logística,Lotação,PR,21936.5,10264.43
+CTE-500506,NF-100506,3,Rápido Cerrado Cargas,Fracionado,MG,12188.3,2296.66
+CTE-500507,NF-100507,3,Rápido Cerrado Cargas,Fracionado,MG,7402.8,15665.56
+CTE-500508,NF-100508,3,Rápido Cerrado Cargas,Fracionado,MG,10790.4,6307.34
+CTE-500509,NF-100509,6,Expresso São Francisco,Lotação,PE,12858.8,4247.51
+CTE-500510,NF-100510,2,Rodoviário Atlântico,Lotação,SP,4109.3,641.98
+CTE-500511,NF-100511,3,Rápido Cerrado Cargas,Fracionado,MG,9380.2,5028.34
+CTE-500512,NF-100512,6,Expresso São Francisco,Lotação,PE,8321.9,13016.53
+CTE-500513,NF-100513,3,Rápido Cerrado Cargas,Fracionado,MG,6345.0,571.56
+CTE-500514,NF-100514,2,Rodoviário Atlântico,Lotação,SP,24326.9,9651.41
+CTE-500515,NF-100515,3,Rápido Cerrado Cargas,Fracionado,MG,13388.9,793.91
+CTE-500516,NF-100516,5,ViaLeste Transportes,Fracionado,RJ,6641.8,10906.47
+CTE-500517,NF-100517,4,SulBrasil Logística,Lotação,PR,19415.3,18754.82
+CTE-500518,NF-100518,4,SulBrasil Logística,Lotação,PR,16080.2,18428.6
+CTE-500519,NF-100519,3,Rápido Cerrado Cargas,Fracionado,MG,24467.7,10307.43
+CTE-500520,NF-100520,1,TransNordeste Express,Lotação,BA,3196.1,587.47
+CTE-500521,NF-100521,2,Rodoviário Atlântico,Lotação,SP,14104.8,1693.61
+CTE-500522,NF-100522,1,TransNordeste Express,Lotação,BA,10976.3,4794.79
+CTE-500523,NF-100523,5,ViaLeste Transportes,Fracionado,RJ,3632.9,11726.05
+CTE-500524,NF-100524,5,ViaLeste Transportes,Fracionado,RJ,10413.8,15685.83
+CTE-500525,NF-100525,4,SulBrasil Logística,Lotação,PR,12680.1,15964.44
+CTE-500526,NF-100526,2,Rodoviário Atlântico,Lotação,SP,8293.9,5395.74
+CTE-500527,NF-100527,5,ViaLeste Transportes,Fracionado,RJ,7634.8,9275.37
+CTE-500528,NF-100528,5,ViaLeste Transportes,Fracionado,RJ,4704.7,1832.08
+CTE-500529,NF-100529,3,Rápido Cerrado Cargas,Fracionado,MG,3576.9,5920.77
+CTE-500530,NF-100530,5,ViaLeste Transportes,Fracionado,RJ,21162.3,8095.18
+CTE-500531,NF-100531,5,ViaLeste Transportes,Fracionado,RJ,5429.5,11738.73
+CTE-500532,NF-100532,4,SulBrasil Logística,Lotação,PR,22040.1,9572.19
+CTE-500533,NF-100533,6,Expresso São Francisco,Lotação,PE,11602.6,2253.92
+CTE-500534,NF-100534,1,TransNordeste Express,Lotação,BA,6531.2,7882.95
+CTE-500535,NF-100535,4,SulBrasil Logística,Lotação,PR,7845.4,7594.98
+CTE-500536,NF-100536,2,Rodoviário Atlântico,Lotação,SP,14863.8,7868.83
+CTE-500537,NF-100537,3,Rápido Cerrado Cargas,Fracionado,MG,7549.5,15675.11
+CTE-500538,NF-100538,5,ViaLeste Transportes,Fracionado,RJ,4097.9,720.32
+CTE-500539,NF-100539,4,SulBrasil Logística,Lotação,PR,14968.6,3249.09
+CTE-500540,NF-100540,6,Expresso São Francisco,Lotação,PE,25076.6,6474.31
+CTE-500541,NF-100541,1,TransNordeste Express,Lotação,BA,15187.4,1109.55
+CTE-500542,NF-100542,6,Expresso São Francisco,Lotação,PE,7418.5,6192.79
+CTE-500543,NF-100543,5,ViaLeste Transportes,Fracionado,RJ,18224.9,1811.26
+CTE-500544,NF-100544,4,SulBrasil Logística,Lotação,PR,12944.0,18073.88
+CTE-500545,NF-100545,4,SulBrasil Logística,Lotação,PR,8349.7,15706.64
+CTE-500546,NF-100546,6,Expresso São Francisco,Lotação,PE,7409.4,2207.38
+CTE-500547,NF-100547,1,TransNordeste Express,Lotação,BA,12116.7,4471.93
+CTE-500548,NF-100548,3,Rápido Cerrado Cargas,Fracionado,MG,22015.0,8336.78
+CTE-500549,NF-100549,4,SulBrasil Logística,Lotação,PR,7522.1,6189.32
+CTE-500550,NF-100550,5,ViaLeste Transportes,Fracionado,RJ,5645.9,3917.66
+CTE-500551,NF-100551,3,Rápido Cerrado Cargas,Fracionado,MG,12749.0,18188.08
+CTE-500552,NF-100552,2,Rodoviário Atlântico,Lotação,SP,12788.8,2404.09
+CTE-500553,NF-100553,4,SulBrasil Logística,Lotação,PR,13196.3,14873.74
+CTE-500554,NF-100554,4,SulBrasil Logística,Lotação,PR,7912.6,889.4
+CTE-500555,NF-100555,2,Rodoviário Atlântico,Lotação,SP,16531.1,7910.56
+CTE-500556,NF-100556,1,TransNordeste Express,Lotação,BA,21103.5,8128.59
+CTE-500557,NF-100557,1,TransNordeste Express,Lotação,BA,11181.6,13029.11
+CTE-500558,NF-100558,1,TransNordeste Express,Lotação,BA,24109.4,21270.37
+CTE-500559,NF-100559,6,Expresso São Francisco,Lotação,PE,11889.6,9337.27
+CTE-500560,NF-100560,2,Rodoviário Atlântico,Lotação,SP,5657.0,558.56
+CTE-500561,NF-100561,6,Expresso São Francisco,Lotação,PE,9083.3,7817.66
+CTE-500562,NF-100562,1,TransNordeste Express,Lotação,BA,9581.7,940.16
+CTE-500563,NF-100563,6,Expresso São Francisco,Lotação,PE,11586.6,8057.29
+CTE-500564,NF-100564,1,TransNordeste Express,Lotação,BA,8238.8,5338.98
+CTE-500565,NF-100565,5,ViaLeste Transportes,Fracionado,RJ,3520.8,8388.49
+CTE-500566,NF-100566,2,Rodoviário Atlântico,Lotação,SP,14366.1,22268.02
+CTE-500567,NF-100567,6,Expresso São Francisco,Lotação,PE,29244.1,16978.41
+CTE-500568,NF-100568,2,Rodoviário Atlântico,Lotação,SP,19533.2,5549.53
+CTE-500569,NF-100569,4,SulBrasil Logística,Lotação,PR,16902.4,8572.34
+CTE-500570,NF-100570,2,Rodoviário Atlântico,Lotação,SP,4461.8,3991.14
+CTE-500571,NF-100571,6,Expresso São Francisco,Lotação,PE,3596.0,3942.38
+CTE-500572,NF-100572,3,Rápido Cerrado Cargas,Fracionado,MG,21300.8,1194.93
+CTE-500573,NF-100573,1,TransNordeste Express,Lotação,BA,25332.8,1917.82
+CTE-500574,NF-100574,1,TransNordeste Express,Lotação,BA,22096.4,12441.6
+CTE-500575,NF-100575,4,SulBrasil Logística,Lotação,PR,5000.4,4028.86
+CTE-500576,NF-100576,4,SulBrasil Logística,Lotação,PR,30144.1,25850.18
+CTE-500577,NF-100577,1,TransNordeste Express,Lotação,BA,29401.1,2729.53
+CTE-500578,NF-100578,1,TransNordeste Express,Lotação,BA,4599.5,3633.8
+CTE-500579,NF-100579,5,ViaLeste Transportes,Fracionado,RJ,23360.6,3414.6
+CTE-500580,NF-100580,3,Rápido Cerrado Cargas,Fracionado,MG,17697.7,7370.93
+CTE-500581,NF-100581,2,Rodoviário Atlântico,Lotação,SP,4868.2,2235.15
+CTE-500582,NF-100582,3,Rápido Cerrado Cargas,Fracionado,MG,12370.4,1122.45
+CTE-500583,NF-100583,1,TransNordeste Express,Lotação,BA,3823.8,3577.52
+CTE-500584,NF-100584,4,SulBrasil Logística,Lotação,PR,25427.4,7451.52
+CTE-500585,NF-100585,5,ViaLeste Transportes,Fracionado,RJ,15071.9,1825.97
+CTE-500586,NF-100586,5,ViaLeste Transportes,Fracionado,RJ,12433.7,4936.97
+CTE-500587,NF-100587,5,ViaLeste Transportes,Fracionado,RJ,23395.6,3809.88
+CTE-500588,NF-100588,1,TransNordeste Express,Lotação,BA,12939.9,1747.0
+CTE-500589,NF-100589,1,TransNordeste Express,Lotação,BA,11367.1,4835.72
+CTE-500590,NF-100590,1,TransNordeste Express,Lotação,BA,9016.9,789.27
+CTE-500591,NF-100591,2,Rodoviário Atlântico,Lotação,SP,8699.8,15806.75
+CTE-500592,NF-100592,2,Rodoviário Atlântico,Lotação,SP,7136.4,2539.51
+CTE-500593,NF-100593,4,SulBrasil Logística,Lotação,PR,9773.2,997.27
+CTE-500594,NF-100594,1,TransNordeste Express,Lotação,BA,8151.7,12956.78
+CTE-500595,NF-100595,2,Rodoviário Atlântico,Lotação,SP,17060.3,7256.39
+CTE-500596,NF-100596,2,Rodoviário Atlântico,Lotação,SP,6307.8,15727.1
+CTE-500597,NF-100597,2,Rodoviário Atlântico,Lotação,SP,21750.9,7193.88
+CTE-500598,NF-100598,4,SulBrasil Logística,Lotação,PR,8770.0,3719.66
+CTE-500599,NF-100599,2,Rodoviário Atlântico,Lotação,SP,11214.0,4841.66
+CTE-500600,NF-100600,4,SulBrasil Logística,Lotação,PR,7251.0,3730.71
+CTE-500601,NF-100601,3,Rápido Cerrado Cargas,Fracionado,MG,22406.2,8279.26
+CTE-500602,NF-100602,3,Rápido Cerrado Cargas,Fracionado,MG,12285.0,8856.17
+CTE-500603,NF-100603,3,Rápido Cerrado Cargas,Fracionado,MG,5553.4,9823.27
+CTE-500604,NF-100604,3,Rápido Cerrado Cargas,Fracionado,MG,4960.6,2249.41
+CTE-500605,NF-100605,6,Expresso São Francisco,Lotação,PE,4108.5,11745.76
+CTE-500606,NF-100606,5,ViaLeste Transportes,Fracionado,RJ,3665.6,4628.75
+CTE-500607,NF-100607,5,ViaLeste Transportes,Fracionado,RJ,12838.4,7607.1
+CTE-500608,NF-100608,4,SulBrasil Logística,Lotação,PR,13312.9,3266.0
+CTE-500609,NF-100609,3,Rápido Cerrado Cargas,Fracionado,MG,13066.1,5608.6
+CTE-500610,NF-100610,4,SulBrasil Logística,Lotação,PR,11464.6,948.99
+CTE-500611,NF-100611,3,Rápido Cerrado Cargas,Fracionado,MG,13006.1,12996.69
+CTE-500612,NF-100612,3,Rápido Cerrado Cargas,Fracionado,MG,18168.3,3170.59
+CTE-500613,NF-100613,4,SulBrasil Logística,Lotação,PR,12648.6,1224.63
+CTE-500614,NF-100614,1,TransNordeste Express,Lotação,BA,2901.2,4635.21
+CTE-500615,NF-100615,1,TransNordeste Express,Lotação,BA,20027.5,22618.66
+CTE-500616,NF-100616,6,Expresso São Francisco,Lotação,PE,5127.6,655.35
+CTE-500617,NF-100617,4,SulBrasil Logística,Lotação,PR,19466.4,9691.35
+CTE-500618,NF-100618,4,SulBrasil Logística,Lotação,PR,20857.6,5428.58
+CTE-500619,NF-100619,1,TransNordeste Express,Lotação,BA,30828.3,4839.86
+CTE-500620,NF-100620,1,TransNordeste Express,Lotação,BA,4268.4,11740.94
+CTE-500621,NF-100621,6,Expresso São Francisco,Lotação,PE,8959.4,9262.84
+CTE-500622,NF-100622,2,Rodoviário Atlântico,Lotação,SP,6578.7,12964.45
+CTE-500623,NF-100623,6,Expresso São Francisco,Lotação,PE,18530.9,17081.61
+CTE-500624,NF-100624,5,ViaLeste Transportes,Fracionado,RJ,5154.7,739.0
+CTE-500625,NF-100625,3,Rápido Cerrado Cargas,Fracionado,MG,20225.9,22298.34
+CTE-500626,NF-100626,5,ViaLeste Transportes,Fracionado,RJ,4859.3,9766.74
+CTE-500627,NF-100627,3,Rápido Cerrado Cargas,Fracionado,MG,24249.4,11759.91
+CTE-500628,NF-100628,2,Rodoviário Atlântico,Lotação,SP,21751.1,18394.22
+CTE-500629,NF-100629,6,Expresso São Francisco,Lotação,PE,7772.4,12934.21
+CTE-500630,NF-100630,6,Expresso São Francisco,Lotação,PE,8457.7,5137.08
+CTE-500631,NF-100631,4,SulBrasil Logística,Lotação,PR,15762.6,18380.72
+CTE-500632,NF-100632,2,Rodoviário Atlântico,Lotação,SP,13985.9,8741.98
+CTE-500633,NF-100633,1,TransNordeste Express,Lotação,BA,14674.3,13141.61
+CTE-500634,NF-100634,6,Expresso São Francisco,Lotação,PE,3528.6,7160.52
+CTE-500635,NF-100635,6,Expresso São Francisco,Lotação,PE,13818.6,1141.12
+CTE-500636,NF-100636,1,TransNordeste Express,Lotação,BA,12839.9,6448.01
+CTE-500637,NF-100637,1,TransNordeste Express,Lotação,BA,8259.9,14630.34
+CTE-500638,NF-100638,1,TransNordeste Express,Lotação,BA,10466.3,3440.43
+CTE-500639,NF-100639,2,Rodoviário Atlântico,Lotação,SP,8285.1,5362.23
+CTE-500640,NF-100640,5,ViaLeste Transportes,Fracionado,RJ,5295.2,11733.89
+CTE-500641,NF-100641,4,SulBrasil Logística,Lotação,PR,9698.1,7830.47
+CTE-500642,NF-100642,5,ViaLeste Transportes,Fracionado,RJ,3194.8,3937.58
+CTE-500643,NF-100643,2,Rodoviário Atlântico,Lotação,SP,17667.3,21921.96
+CTE-500644,NF-100644,5,ViaLeste Transportes,Fracionado,RJ,4817.6,5919.83
+CTE-500645,NF-100645,3,Rápido Cerrado Cargas,Fracionado,MG,13349.3,857.17
+CTE-500646,NF-100646,4,SulBrasil Logística,Lotação,PR,23826.0,12924.76
+CTE-500647,NF-100647,1,TransNordeste Express,Lotação,BA,24372.8,15312.84
+CTE-500648,NF-100648,1,TransNordeste Express,Lotação,BA,6472.4,740.32
+CTE-500649,NF-100649,6,Expresso São Francisco,Lotação,PE,5637.7,682.33
+CTE-500650,NF-100650,6,Expresso São Francisco,Lotação,PE,19226.2,5956.85
+CTE-500651,NF-100651,6,Expresso São Francisco,Lotação,PE,9214.2,12898.85
+CTE-500652,NF-100652,6,Expresso São Francisco,Lotação,PE,2821.6,1573.15
+CTE-500653,NF-100653,3,Rápido Cerrado Cargas,Fracionado,MG,8766.5,1108.27
+CTE-500654,NF-100654,6,Expresso São Francisco,Lotação,PE,3281.9,584.61
+CTE-500655,NF-100655,6,Expresso São Francisco,Lotação,PE,4521.2,1600.72
+CTE-500656,NF-100656,3,Rápido Cerrado Cargas,Fracionado,MG,3070.4,2232.17
+CTE-500657,NF-100657,4,SulBrasil Logística,Lotação,PR,4458.1,13288.08
+CTE-500658,NF-100658,1,TransNordeste Express,Lotação,BA,13364.0,11120.94
+CTE-500659,NF-100659,3,Rápido Cerrado Cargas,Fracionado,MG,14407.1,1499.47
+CTE-500660,NF-100660,2,Rodoviário Atlântico,Lotação,SP,4400.7,1602.69
+CTE-500661,NF-100661,2,Rodoviário Atlântico,Lotação,SP,17631.2,3665.02
+CTE-500662,NF-100662,4,SulBrasil Logística,Lotação,PR,23215.9,20897.33
+CTE-500663,NF-100663,2,Rodoviário Atlântico,Lotação,SP,4135.1,6822.82
+CTE-500664,NF-100664,3,Rápido Cerrado Cargas,Fracionado,MG,25464.4,21320.02
+CTE-500665,NF-100665,3,Rápido Cerrado Cargas,Fracionado,MG,9457.5,8083.21
+CTE-500666,NF-100666,1,TransNordeste Express,Lotação,BA,21602.7,18315.3
+CTE-500667,NF-100667,4,SulBrasil Logística,Lotação,PR,3319.6,2668.44
+CTE-500668,NF-100668,3,Rápido Cerrado Cargas,Fracionado,MG,9997.6,4932.16
+CTE-500669,NF-100669,2,Rodoviário Atlântico,Lotação,SP,12612.6,1043.11
+CTE-500670,NF-100670,4,SulBrasil Logística,Lotação,PR,4087.6,2246.56
+CTE-500671,NF-100671,1,TransNordeste Express,Lotação,BA,9655.7,8489.51
+CTE-500672,NF-100672,1,TransNordeste Express,Lotação,BA,24144.2,13436.95
+CTE-500673,NF-100673,2,Rodoviário Atlântico,Lotação,SP,30741.3,2443.77
+CTE-500674,NF-100674,3,Rápido Cerrado Cargas,Fracionado,MG,25439.0,6029.19
+CTE-500675,NF-100675,1,TransNordeste Express,Lotação,BA,12520.7,3188.92
+CTE-500676,NF-100676,4,SulBrasil Logística,Lotação,PR,5012.3,566.51
+CTE-500677,NF-100677,2,Rodoviário Atlântico,Lotação,SP,5366.8,5945.9
+CTE-500678,NF-100678,5,ViaLeste Transportes,Fracionado,RJ,31207.9,9761.11
+CTE-500679,NF-100679,2,Rodoviário Atlântico,Lotação,SP,7500.8,9236.2
+CTE-500680,NF-100680,5,ViaLeste Transportes,Fracionado,RJ,25773.6,1679.59
+CTE-500681,NF-100681,3,Rápido Cerrado Cargas,Fracionado,MG,9108.5,15824.76
+CTE-500682,NF-100682,4,SulBrasil Logística,Lotação,PR,9541.4,8077.91
+CTE-500683,NF-100683,3,Rápido Cerrado Cargas,Fracionado,MG,4969.9,5681.56
+CTE-500684,NF-100684,6,Expresso São Francisco,Lotação,PE,11411.0,3070.43
+CTE-500685,NF-100685,2,Rodoviário Atlântico,Lotação,SP,9802.7,4866.51
+CTE-500686,NF-100686,3,Rápido Cerrado Cargas,Fracionado,MG,10406.2,9764.15
+CTE-500687,NF-100687,2,Rodoviário Atlântico,Lotação,SP,19342.0,8814.03
+CTE-500688,NF-100688,2,Rodoviário Atlântico,Lotação,SP,7252.6,3729.53
+CTE-500689,NF-100689,1,TransNordeste Express,Lotação,BA,23500.7,22133.27
+CTE-500690,NF-100690,1,TransNordeste Express,Lotação,BA,5003.1,9807.37
+CTE-500691,NF-100691,5,ViaLeste Transportes,Fracionado,RJ,23461.5,14873.72
+CTE-500692,NF-100692,3,Rápido Cerrado Cargas,Fracionado,MG,23352.7,18266.12
+CTE-500693,NF-100693,1,TransNordeste Express,Lotação,BA,7109.4,7963.06
+CTE-500694,NF-100694,6,Expresso São Francisco,Lotação,PE,13058.8,14109.35
+CTE-500695,NF-100695,5,ViaLeste Transportes,Fracionado,RJ,8412.1,6260.19
+CTE-500696,NF-100696,5,ViaLeste Transportes,Fracionado,RJ,15369.3,18437.64
+CTE-500697,NF-100697,2,Rodoviário Atlântico,Lotação,SP,29091.5,5474.33
+CTE-500698,NF-100698,1,TransNordeste Express,Lotação,BA,8131.4,6785.16
+CTE-500699,NF-100699,6,Expresso São Francisco,Lotação,PE,12444.0,7775.68
+CTE-500700,NF-100700,6,Expresso São Francisco,Lotação,PE,9802.5,719.49
+CTE-500701,NF-100701,6,Expresso São Francisco,Lotação,PE,5698.1,4625.03
+CTE-500702,NF-100702,2,Rodoviário Atlântico,Lotação,SP,4192.8,4681.12
+CTE-500703,NF-100703,3,Rápido Cerrado Cargas,Fracionado,MG,8840.9,852.48
+CTE-500704,NF-100704,2,Rodoviário Atlântico,Lotação,SP,12875.0,6878.82
+CTE-500705,NF-100705,5,ViaLeste Transportes,Fracionado,RJ,13148.6,3817.6
+CTE-500706,NF-100706,5,ViaLeste Transportes,Fracionado,RJ,18475.2,9023.62
+CTE-500707,NF-100707,1,TransNordeste Express,Lotação,BA,9657.6,3662.99
+CTE-500708,NF-100708,4,SulBrasil Logística,Lotação,PR,25005.3,18837.06
+CTE-500709,NF-100709,4,SulBrasil Logística,Lotação,PR,26015.1,15335.76
+CTE-500710,NF-100710,2,Rodoviário Atlântico,Lotação,SP,29050.9,1619.77
+CTE-500711,NF-100711,6,Expresso São Francisco,Lotação,PE,8284.0,7817.02
+CTE-500712,NF-100712,1,TransNordeste Express,Lotação,BA,5453.9,2251.18
+CTE-500713,NF-100713,4,SulBrasil Logística,Lotação,PR,16526.5,1864.86
+CTE-500714,NF-100714,1,TransNordeste Express,Lotação,BA,5593.1,6944.59
+CTE-500715,NF-100715,1,TransNordeste Express,Lotação,BA,23490.2,5424.57
+CTE-500716,NF-100716,1,TransNordeste Express,Lotação,BA,8815.6,6307.27
+CTE-500717,NF-100717,2,Rodoviário Atlântico,Lotação,SP,25753.9,25611.67
+CTE-500718,NF-100718,5,ViaLeste Transportes,Fracionado,RJ,12855.8,10193.86
+CTE-500719,NF-100719,2,Rodoviário Atlântico,Lotação,SP,8679.4,3676.43
+CTE-500720,NF-100720,6,Expresso São Francisco,Lotação,PE,11201.1,922.66
+CTE-500721,NF-100721,6,Expresso São Francisco,Lotação,PE,18954.2,5418.01
+CTE-500722,NF-100722,2,Rodoviário Atlântico,Lotação,SP,4995.3,5933.29
+CTE-500723,NF-100723,3,Rápido Cerrado Cargas,Fracionado,MG,4390.4,6898.33
+CTE-500724,NF-100724,4,SulBrasil Logística,Lotação,PR,22737.9,22651.71
+CTE-500725,NF-100725,3,Rápido Cerrado Cargas,Fracionado,MG,9189.7,905.01
+CTE-500726,NF-100726,4,SulBrasil Logística,Lotação,PR,13556.5,5474.74
+CTE-500727,NF-100727,4,SulBrasil Logística,Lotação,PR,2726.9,5823.92
+CTE-500728,NF-100728,5,ViaLeste Transportes,Fracionado,RJ,12068.3,966.61
+CTE-500729,NF-100729,3,Rápido Cerrado Cargas,Fracionado,MG,4579.6,1710.64
+CTE-500730,NF-100730,3,Rápido Cerrado Cargas,Fracionado,MG,8885.9,6298.12
+CTE-500731,NF-100731,3,Rápido Cerrado Cargas,Fracionado,MG,11664.0,13040.86
+CTE-500732,NF-100732,4,SulBrasil Logística,Lotação,PR,23000.6,13614.79
+CTE-500733,NF-100733,4,SulBrasil Logística,Lotação,PR,14869.5,18321.2
+CTE-500734,NF-100734,3,Rápido Cerrado Cargas,Fracionado,MG,19681.2,5782.31
+CTE-500735,NF-100735,3,Rápido Cerrado Cargas,Fracionado,MG,7726.6,1012.98
+CTE-500736,NF-100736,6,Expresso São Francisco,Lotação,PE,4526.5,6896.71
+CTE-500737,NF-100737,3,Rápido Cerrado Cargas,Fracionado,MG,13525.3,15825.78
+CTE-500738,NF-100738,6,Expresso São Francisco,Lotação,PE,26659.2,5335.94
+CTE-500739,NF-100739,2,Rodoviário Atlântico,Lotação,SP,20691.1,8261.21
+CTE-500740,NF-100740,2,Rodoviário Atlântico,Lotação,SP,3391.4,1659.84
+CTE-500741,NF-100741,4,SulBrasil Logística,Lotação,PR,20213.4,1339.86
+CTE-500742,NF-100742,4,SulBrasil Logística,Lotação,PR,11329.8,674.29
+CTE-500743,NF-100743,6,Expresso São Francisco,Lotação,PE,8261.3,4887.88
+CTE-500744,NF-100744,2,Rodoviário Atlântico,Lotação,SP,5645.6,656.53
+CTE-500745,NF-100745,5,ViaLeste Transportes,Fracionado,RJ,12362.9,6883.93
+CTE-500746,NF-100746,4,SulBrasil Logística,Lotação,PR,24825.0,4721.83
+CTE-500747,NF-100747,5,ViaLeste Transportes,Fracionado,RJ,8777.2,9143.78
+CTE-500748,NF-100748,2,Rodoviário Atlântico,Lotação,SP,22122.2,4861.42
+CTE-500749,NF-100749,2,Rodoviário Atlântico,Lotação,SP,10370.3,3170.27
+CTE-500750,NF-100750,5,ViaLeste Transportes,Fracionado,RJ,25988.8,5367.09
+CTE-500751,NF-100751,4,SulBrasil Logística,Lotação,PR,20451.2,12740.69
+CTE-500752,NF-100752,4,SulBrasil Logística,Lotação,PR,20268.9,3743.0
+CTE-500753,NF-100753,1,TransNordeste Express,Lotação,BA,6318.5,5066.87
+CTE-500754,NF-100754,4,SulBrasil Logística,Lotação,PR,2883.7,512.24
+CTE-500755,NF-100755,6,Expresso São Francisco,Lotação,PE,12709.8,3761.05
+CTE-500756,NF-100756,3,Rápido Cerrado Cargas,Fracionado,MG,2704.1,4609.8
+CTE-500757,NF-100757,2,Rodoviário Atlântico,Lotação,SP,6502.4,4719.78
+CTE-500758,NF-100758,3,Rápido Cerrado Cargas,Fracionado,MG,10749.8,998.82
+CTE-500759,NF-100759,2,Rodoviário Atlântico,Lotação,SP,4690.4,652.61
+CTE-500760,NF-100760,2,Rodoviário Atlântico,Lotação,SP,13437.7,1336.69
+CTE-500761,NF-100761,6,Expresso São Francisco,Lotação,PE,9485.9,2200.67
+CTE-500762,NF-100762,3,Rápido Cerrado Cargas,Fracionado,MG,3569.2,1580.76
+CTE-500763,NF-100763,3,Rápido Cerrado Cargas,Fracionado,MG,15255.9,4395.83
+CTE-500764,NF-100764,6,Expresso São Francisco,Lotação,PE,28121.4,2713.56
+CTE-500765,NF-100765,2,Rodoviário Atlântico,Lotação,SP,9860.4,2798.7
+CTE-500766,NF-100766,3,Rápido Cerrado Cargas,Fracionado,MG,3779.5,1605.67
+CTE-500767,NF-100767,4,SulBrasil Logística,Lotação,PR,7393.2,13047.42
+CTE-500768,NF-100768,6,Expresso São Francisco,Lotação,PE,15439.7,11332.22
+CTE-500769,NF-100769,2,Rodoviário Atlântico,Lotação,SP,9704.6,5004.29
+CTE-500770,NF-100770,3,Rápido Cerrado Cargas,Fracionado,MG,14095.7,7495.56
+CTE-500771,NF-100771,5,ViaLeste Transportes,Fracionado,RJ,26678.6,2409.88
+CTE-500772,NF-100772,6,Expresso São Francisco,Lotação,PE,25241.0,20088.09
+CTE-500773,NF-100773,5,ViaLeste Transportes,Fracionado,RJ,11627.1,4863.81
+CTE-500774,NF-100774,5,ViaLeste Transportes,Fracionado,RJ,7668.9,16808.68
+CTE-500775,NF-100775,3,Rápido Cerrado Cargas,Fracionado,MG,8233.6,665.48
+CTE-500776,NF-100776,4,SulBrasil Logística,Lotação,PR,25830.1,14656.24
+CTE-500777,NF-100777,1,TransNordeste Express,Lotação,BA,17907.3,7113.59
+CTE-500778,NF-100778,5,ViaLeste Transportes,Fracionado,RJ,23816.5,22069.43
+CTE-500779,NF-100779,2,Rodoviário Atlântico,Lotação,SP,7306.3,2269.63
+CTE-500780,NF-100780,6,Expresso São Francisco,Lotação,PE,7760.0,5305.47
+CTE-500781,NF-100781,3,Rápido Cerrado Cargas,Fracionado,MG,16298.3,5965.45
+CTE-500782,NF-100782,5,ViaLeste Transportes,Fracionado,RJ,10113.4,15862.65
+CTE-500783,NF-100783,6,Expresso São Francisco,Lotação,PE,5511.1,2348.42
+CTE-500784,NF-100784,2,Rodoviário Atlântico,Lotação,SP,20468.2,22614.62
+CTE-500785,NF-100785,3,Rápido Cerrado Cargas,Fracionado,MG,22736.2,22555.99
+CTE-500786,NF-100786,6,Expresso São Francisco,Lotação,PE,4526.2,4622.7
+CTE-500787,NF-100787,4,SulBrasil Logística,Lotação,PR,13283.8,7103.55
+CTE-500788,NF-100788,3,Rápido Cerrado Cargas,Fracionado,MG,6838.6,12989.54
+CTE-500789,NF-100789,3,Rápido Cerrado Cargas,Fracionado,MG,8673.0,17014.87
+CTE-500790,NF-100790,6,Expresso São Francisco,Lotação,PE,13482.9,3209.18
+CTE-500791,NF-100791,3,Rápido Cerrado Cargas,Fracionado,MG,12990.8,15901.19
+CTE-500792,NF-100792,2,Rodoviário Atlântico,Lotação,SP,3698.8,2685.31
+CTE-500793,NF-100793,1,TransNordeste Express,Lotação,BA,24158.8,2069.36
+CTE-500794,NF-100794,4,SulBrasil Logística,Lotação,PR,24987.6,13691.81
+CTE-500795,NF-100795,6,Expresso São Francisco,Lotação,PE,12535.3,5508.24
+CTE-500796,NF-100796,3,Rápido Cerrado Cargas,Fracionado,MG,9111.7,8055.79
+CTE-500797,NF-100797,1,TransNordeste Express,Lotação,BA,8235.2,591.96
+CTE-500798,NF-100798,3,Rápido Cerrado Cargas,Fracionado,MG,27448.0,9172.1
+CTE-500799,NF-100799,1,TransNordeste Express,Lotação,BA,20580.9,7825.2
+CTE-500800,NF-100800,6,Expresso São Francisco,Lotação,PE,22226.7,3717.23
+CTE-500801,NF-100801,5,ViaLeste Transportes,Fracionado,RJ,17139.4,3690.26
+CTE-500802,NF-100802,1,TransNordeste Express,Lotação,BA,3837.7,6498.44
+CTE-500803,NF-100803,1,TransNordeste Express,Lotação,BA,17436.5,22173.28
+CTE-500804,NF-100804,4,SulBrasil Logística,Lotação,PR,11725.2,5071.65
+CTE-500805,NF-100805,1,TransNordeste Express,Lotação,BA,14459.1,5824.04
+CTE-500806,NF-100806,5,ViaLeste Transportes,Fracionado,RJ,9173.8,7946.76
+CTE-500807,NF-100807,4,SulBrasil Logística,Lotação,PR,23151.8,5815.13
+CTE-500808,NF-100808,6,Expresso São Francisco,Lotação,PE,13697.3,7665.4
+CTE-500809,NF-100809,4,SulBrasil Logística,Lotação,PR,4111.3,2257.63
+CTE-500810,NF-100810,4,SulBrasil Logística,Lotação,PR,6740.5,15695.03
+CTE-500811,NF-100811,3,Rápido Cerrado Cargas,Fracionado,MG,3818.7,567.56
+CTE-500812,NF-100812,5,ViaLeste Transportes,Fracionado,RJ,3052.7,5829.42
+CTE-500813,NF-100813,4,SulBrasil Logística,Lotação,PR,3552.5,4679.19
+CTE-500814,NF-100814,2,Rodoviário Atlântico,Lotação,SP,3057.3,11380.82
+CTE-500815,NF-100815,6,Expresso São Francisco,Lotação,PE,12638.5,5082.78
+CTE-500816,NF-100816,6,Expresso São Francisco,Lotação,PE,25117.5,1806.95
+CTE-500817,NF-100817,1,TransNordeste Express,Lotação,BA,14875.8,7650.84
+CTE-500818,NF-100818,5,ViaLeste Transportes,Fracionado,RJ,7381.2,13055.33
+CTE-500819,NF-100819,5,ViaLeste Transportes,Fracionado,RJ,24856.7,9116.45
+CTE-500820,NF-100820,6,Expresso São Francisco,Lotação,PE,24990.7,19983.44
+CTE-500821,NF-100821,5,ViaLeste Transportes,Fracionado,RJ,9292.1,3190.98
+CTE-500822,NF-100822,2,Rodoviário Atlântico,Lotação,SP,3139.0,2216.55
+CTE-500823,NF-100823,6,Expresso São Francisco,Lotação,PE,24842.0,18725.08
+CTE-500824,NF-100824,4,SulBrasil Logística,Lotação,PR,5609.6,5916.09
+CTE-500825,NF-100825,3,Rápido Cerrado Cargas,Fracionado,MG,23881.1,7756.47
+CTE-500826,NF-100826,5,ViaLeste Transportes,Fracionado,RJ,5216.2,5275.3
+CTE-500827,NF-100827,3,Rápido Cerrado Cargas,Fracionado,MG,13660.1,14357.25
+CTE-500828,NF-100828,6,Expresso São Francisco,Lotação,PE,31307.8,6769.91
+CTE-500829,NF-100829,3,Rápido Cerrado Cargas,Fracionado,MG,9035.2,2978.94
+CTE-500830,NF-100830,4,SulBrasil Logística,Lotação,PR,13743.9,7649.42
+CTE-500831,NF-100831,3,Rápido Cerrado Cargas,Fracionado,MG,4172.4,9700.22
+CTE-500832,NF-100832,2,Rodoviário Atlântico,Lotação,SP,4416.9,4574.84
+CTE-500833,NF-100833,3,Rápido Cerrado Cargas,Fracionado,MG,7174.6,3579.56
+CTE-500834,NF-100834,3,Rápido Cerrado Cargas,Fracionado,MG,17826.4,3608.58
+CTE-500835,NF-100835,3,Rápido Cerrado Cargas,Fracionado,MG,27743.8,10676.42
+CTE-500836,NF-100836,6,Expresso São Francisco,Lotação,PE,28794.5,8105.64
+CTE-500837,NF-100837,3,Rápido Cerrado Cargas,Fracionado,MG,8386.6,4898.43
+CTE-500838,NF-100838,5,ViaLeste Transportes,Fracionado,RJ,2980.4,584.83
+CTE-500839,NF-100839,2,Rodoviário Atlântico,Lotação,SP,16366.5,4542.8
+CTE-500840,NF-100840,6,Expresso São Francisco,Lotação,PE,11589.6,13078.79
+CTE-500841,NF-100841,2,Rodoviário Atlântico,Lotação,SP,8311.8,4034.05
+CTE-500842,NF-100842,5,ViaLeste Transportes,Fracionado,RJ,14919.2,12577.27
+CTE-500843,NF-100843,2,Rodoviário Atlântico,Lotação,SP,26070.9,18664.43
+CTE-500844,NF-100844,6,Expresso São Francisco,Lotação,PE,14247.7,3480.0
+CTE-500845,NF-100845,5,ViaLeste Transportes,Fracionado,RJ,8234.7,17627.27
+CTE-500846,NF-100846,4,SulBrasil Logística,Lotação,PR,10063.3,992.92
+CTE-500847,NF-100847,4,SulBrasil Logística,Lotação,PR,12177.1,9225.3
+CTE-500848,NF-100848,1,TransNordeste Express,Lotação,BA,11837.8,1096.85
+CTE-500849,NF-100849,1,TransNordeste Express,Lotação,BA,6919.6,675.03
+CTE-500850,NF-100850,6,Expresso São Francisco,Lotação,PE,3747.5,3977.19
+CTE-500851,NF-100851,5,ViaLeste Transportes,Fracionado,RJ,13057.9,15701.08
+CTE-500852,NF-100852,1,TransNordeste Express,Lotação,BA,10512.3,5583.61
+CTE-500853,NF-100853,4,SulBrasil Logística,Lotação,PR,16791.1,14560.97
+CTE-500854,NF-100854,6,Expresso São Francisco,Lotação,PE,17792.1,13341.15
+CTE-500855,NF-100855,3,Rápido Cerrado Cargas,Fracionado,MG,16386.5,1105.42
+CTE-500856,NF-100856,2,Rodoviário Atlântico,Lotação,SP,10921.6,2242.55
+CTE-500857,NF-100857,2,Rodoviário Atlântico,Lotação,SP,8429.3,4965.21
+CTE-500858,NF-100858,6,Expresso São Francisco,Lotação,PE,9021.2,3200.6
+CTE-500859,NF-100859,5,ViaLeste Transportes,Fracionado,RJ,13399.1,18027.25
+CTE-500860,NF-100860,5,ViaLeste Transportes,Fracionado,RJ,25864.0,6063.63
+CTE-500861,NF-100861,6,Expresso São Francisco,Lotação,PE,13311.6,6583.58
+CTE-500862,NF-100862,1,TransNordeste Express,Lotação,BA,3778.4,2644.22
+CTE-500863,NF-100863,6,Expresso São Francisco,Lotação,PE,5166.6,4028.25
+CTE-500864,NF-100864,6,Expresso São Francisco,Lotação,PE,17321.9,4277.69
+CTE-500865,NF-100865,4,SulBrasil Logística,Lotação,PR,13329.8,2387.37
+CTE-500866,NF-100866,6,Expresso São Francisco,Lotação,PE,17370.8,22226.03
+CTE-500867,NF-100867,3,Rápido Cerrado Cargas,Fracionado,MG,14587.5,1670.8
+CTE-500868,NF-100868,6,Expresso São Francisco,Lotação,PE,17777.1,17370.73
+CTE-500869,NF-100869,2,Rodoviário Atlântico,Lotação,SP,25361.5,5202.51
+CTE-500870,NF-100870,1,TransNordeste Express,Lotação,BA,5817.8,5937.68
+CTE-500871,NF-100871,3,Rápido Cerrado Cargas,Fracionado,MG,13560.1,1060.71
+CTE-500872,NF-100872,1,TransNordeste Express,Lotação,BA,17333.9,10192.32
+CTE-500873,NF-100873,6,Expresso São Francisco,Lotação,PE,15713.6,1131.61
+CTE-500874,NF-100874,5,ViaLeste Transportes,Fracionado,RJ,12523.9,5017.34
+CTE-500875,NF-100875,6,Expresso São Francisco,Lotação,PE,5681.9,2315.34
+CTE-500876,NF-100876,4,SulBrasil Logística,Lotação,PR,5702.7,2278.94
+CTE-500877,NF-100877,4,SulBrasil Logística,Lotação,PR,23945.1,5433.84
+CTE-500878,NF-100878,2,Rodoviário Atlântico,Lotação,SP,8402.7,5314.16
+CTE-500879,NF-100879,5,ViaLeste Transportes,Fracionado,RJ,10162.6,1265.42
+CTE-500880,NF-100880,2,Rodoviário Atlântico,Lotação,SP,10403.2,7898.76
+CTE-500881,NF-100881,6,Expresso São Francisco,Lotação,PE,13457.9,2498.09
+CTE-500882,NF-100882,4,SulBrasil Logística,Lotação,PR,9208.0,14183.71
+CTE-500883,NF-100883,3,Rápido Cerrado Cargas,Fracionado,MG,23622.0,12303.44
+CTE-500884,NF-100884,4,SulBrasil Logística,Lotação,PR,8711.6,2365.83
+CTE-500885,NF-100885,3,Rápido Cerrado Cargas,Fracionado,MG,21669.6,25793.14
+CTE-500886,NF-100886,6,Expresso São Francisco,Lotação,PE,12324.8,14025.57
+CTE-500887,NF-100887,5,ViaLeste Transportes,Fracionado,RJ,25518.2,1891.58
+CTE-500888,NF-100888,1,TransNordeste Express,Lotação,BA,11259.7,4912.76
+CTE-500889,NF-100889,6,Expresso São Francisco,Lotação,PE,2932.5,1597.06
+CTE-500890,NF-100890,6,Expresso São Francisco,Lotação,PE,11990.0,3422.69
+CTE-500891,NF-100891,6,Expresso São Francisco,Lotação,PE,30242.5,25435.7
+CTE-500892,NF-100892,6,Expresso São Francisco,Lotação,PE,9056.3,3518.03
+CTE-500893,NF-100893,3,Rápido Cerrado Cargas,Fracionado,MG,3233.2,8786.66
+CTE-500894,NF-100894,3,Rápido Cerrado Cargas,Fracionado,MG,18089.5,1243.98
+CTE-500895,NF-100895,3,Rápido Cerrado Cargas,Fracionado,MG,11882.4,2246.31
+CTE-500896,NF-100896,6,Expresso São Francisco,Lotação,PE,3680.4,3921.43
+CTE-500897,NF-100897,3,Rápido Cerrado Cargas,Fracionado,MG,6770.2,794.99
+CTE-500898,NF-100898,3,Rápido Cerrado Cargas,Fracionado,MG,13298.8,3334.33
+CTE-500899,NF-100899,3,Rápido Cerrado Cargas,Fracionado,MG,4501.5,2287.98
+CTE-500900,NF-100900,1,TransNordeste Express,Lotação,BA,5574.5,729.36
+CTE-500901,NF-100901,1,TransNordeste Express,Lotação,BA,3246.3,2704.96
+CTE-500902,NF-100902,1,TransNordeste Express,Lotação,BA,7168.5,6208.24
+CTE-500903,NF-100903,4,SulBrasil Logística,Lotação,PR,18004.8,4552.39
+CTE-500904,NF-100904,2,Rodoviário Atlântico,Lotação,SP,24283.1,13051.16
+CTE-500905,NF-100905,5,ViaLeste Transportes,Fracionado,RJ,12344.4,929.46
+CTE-500906,NF-100906,6,Expresso São Francisco,Lotação,PE,4966.0,4731.15
+CTE-500907,NF-100907,2,Rodoviário Atlântico,Lotação,SP,25646.4,2299.45
+CTE-500908,NF-100908,4,SulBrasil Logística,Lotação,PR,10391.9,5013.99
+CTE-500909,NF-100909,1,TransNordeste Express,Lotação,BA,23069.6,5827.3
+CTE-500910,NF-100910,5,ViaLeste Transportes,Fracionado,RJ,9362.6,5480.59
+CTE-500911,NF-100911,5,ViaLeste Transportes,Fracionado,RJ,3186.4,3614.1
+CTE-500912,NF-100912,4,SulBrasil Logística,Lotação,PR,25517.6,23761.93
+CTE-500913,NF-100913,4,SulBrasil Logística,Lotação,PR,12249.9,8005.92
+CTE-500914,NF-100914,3,Rápido Cerrado Cargas,Fracionado,MG,12425.0,8171.19
+CTE-500915,NF-100915,1,TransNordeste Express,Lotação,BA,15112.5,9155.57
+CTE-500916,NF-100916,1,TransNordeste Express,Lotação,BA,12237.2,5288.83
+CTE-500917,NF-100917,4,SulBrasil Logística,Lotação,PR,28988.5,4063.14
+CTE-500918,NF-100918,4,SulBrasil Logística,Lotação,PR,4450.5,3558.92
+CTE-500919,NF-100919,1,TransNordeste Express,Lotação,BA,22093.4,5755.02
+CTE-500920,NF-100920,6,Expresso São Francisco,Lotação,PE,7126.5,3134.11
+CTE-500921,NF-100921,2,Rodoviário Atlântico,Lotação,SP,10041.9,4987.62
+CTE-500922,NF-100922,4,SulBrasil Logística,Lotação,PR,23480.3,8950.91
+CTE-500923,NF-100923,2,Rodoviário Atlântico,Lotação,SP,18589.5,3838.76
+CTE-500924,NF-100924,5,ViaLeste Transportes,Fracionado,RJ,32308.4,26906.63
+CTE-500925,NF-100925,4,SulBrasil Logística,Lotação,PR,6313.9,7916.78
+CTE-500926,NF-100926,4,SulBrasil Logística,Lotação,PR,5471.4,9748.39
+CTE-500927,NF-100927,3,Rápido Cerrado Cargas,Fracionado,MG,7828.3,8512.39
+CTE-500928,NF-100928,1,TransNordeste Express,Lotação,BA,21348.6,1508.94
+CTE-500929,NF-100929,2,Rodoviário Atlântico,Lotação,SP,24593.8,5150.05
+CTE-500930,NF-100930,6,Expresso São Francisco,Lotação,PE,23026.9,13077.65
+CTE-500931,NF-100931,2,Rodoviário Atlântico,Lotação,SP,6971.4,8432.24
+CTE-500932,NF-100932,2,Rodoviário Atlântico,Lotação,SP,18384.2,14452.53
+CTE-500933,NF-100933,4,SulBrasil Logística,Lotação,PR,8367.4,8269.83
+CTE-500934,NF-100934,4,SulBrasil Logística,Lotação,PR,3811.7,2738.06
+CTE-500935,NF-100935,5,ViaLeste Transportes,Fracionado,RJ,14092.9,10876.03
+CTE-500936,NF-100936,2,Rodoviário Atlântico,Lotação,SP,19390.7,1067.45
+CTE-500937,NF-100937,1,TransNordeste Express,Lotação,BA,3059.0,5846.18
+CTE-500938,NF-100938,3,Rápido Cerrado Cargas,Fracionado,MG,2812.8,636.57
+CTE-500939,NF-100939,1,TransNordeste Express,Lotação,BA,2878.5,545.52
+CTE-500940,NF-100940,5,ViaLeste Transportes,Fracionado,RJ,31194.5,21289.05
+CTE-500941,NF-100941,3,Rápido Cerrado Cargas,Fracionado,MG,16071.2,13106.14
+CTE-500942,NF-100942,4,SulBrasil Logística,Lotação,PR,20268.6,3482.77
+CTE-500943,NF-100943,5,ViaLeste Transportes,Fracionado,RJ,24013.7,11265.93
+CTE-500944,NF-100944,2,Rodoviário Atlântico,Lotação,SP,3558.3,11768.08
+CTE-500945,NF-100945,4,SulBrasil Logística,Lotação,PR,5779.8,737.2
+CTE-500946,NF-100946,6,Expresso São Francisco,Lotação,PE,14398.1,3563.56
+CTE-500947,NF-100947,4,SulBrasil Logística,Lotação,PR,24819.7,8323.68
+CTE-500948,NF-100948,3,Rápido Cerrado Cargas,Fracionado,MG,4000.1,11727.6
+CTE-500949,NF-100949,4,SulBrasil Logística,Lotação,PR,25164.5,1983.3
+CTE-500950,NF-100950,2,Rodoviário Atlântico,Lotação,SP,23251.7,5925.83
+CTE-500951,NF-100951,6,Expresso São Francisco,Lotação,PE,28142.8,5958.34
+CTE-500952,NF-100952,1,TransNordeste Express,Lotação,BA,14642.6,22185.26
+CTE-500953,NF-100953,5,ViaLeste Transportes,Fracionado,RJ,23391.4,23947.7
+CTE-500954,NF-100954,2,Rodoviário Atlântico,Lotação,SP,18694.5,5933.91
+CTE-500955,NF-100955,1,TransNordeste Express,Lotação,BA,3991.8,6861.68
+CTE-500956,NF-100956,5,ViaLeste Transportes,Fracionado,RJ,12827.1,917.82
+CTE-500957,NF-100957,4,SulBrasil Logística,Lotação,PR,7435.0,585.8
+CTE-500958,NF-100958,5,ViaLeste Transportes,Fracionado,RJ,9220.5,6186.37
+CTE-500959,NF-100959,2,Rodoviário Atlântico,Lotação,SP,17079.5,5644.88
+CTE-500960,NF-100960,2,Rodoviário Atlântico,Lotação,SP,10905.2,7964.55
+CTE-500961,NF-100961,6,Expresso São Francisco,Lotação,PE,11844.4,3018.73
+CTE-500962,NF-100962,6,Expresso São Francisco,Lotação,PE,10830.0,7923.73
+CTE-500963,NF-100963,2,Rodoviário Atlântico,Lotação,SP,13227.4,722.32
+CTE-500964,NF-100964,5,ViaLeste Transportes,Fracionado,RJ,18569.9,934.09
+CTE-500965,NF-100965,3,Rápido Cerrado Cargas,Fracionado,MG,21459.3,11104.18
+CTE-500966,NF-100966,4,SulBrasil Logística,Lotação,PR,4307.4,5427.33
+CTE-500967,NF-100967,1,TransNordeste Express,Lotação,BA,2800.6,3959.45
+CTE-500968,NF-100968,4,SulBrasil Logística,Lotação,PR,24793.3,9809.26
+CTE-500969,NF-100969,3,Rápido Cerrado Cargas,Fracionado,MG,33437.0,17272.18
+CTE-500970,NF-100970,1,TransNordeste Express,Lotação,BA,4442.0,2288.95
+CTE-500971,NF-100971,2,Rodoviário Atlântico,Lotação,SP,21460.6,7137.12
+CTE-500972,NF-100972,6,Expresso São Francisco,Lotação,PE,19648.6,13963.67
+CTE-500973,NF-100973,3,Rápido Cerrado Cargas,Fracionado,MG,8443.3,3763.95
+CTE-500974,NF-100974,1,TransNordeste Express,Lotação,BA,16551.6,11044.09
+CTE-500975,NF-100975,1,TransNordeste Express,Lotação,BA,27742.4,20140.99
+CTE-500976,NF-100976,6,Expresso São Francisco,Lotação,PE,12145.1,4874.55
+CTE-500977,NF-100977,3,Rápido Cerrado Cargas,Fracionado,MG,11226.6,2543.44
+CTE-500978,NF-100978,3,Rápido Cerrado Cargas,Fracionado,MG,7171.2,9117.78
+CTE-500979,NF-100979,4,SulBrasil Logística,Lotação,PR,19899.0,12973.07
+CTE-500980,NF-100980,3,Rápido Cerrado Cargas,Fracionado,MG,19728.7,21032.95
+CTE-500981,NF-100981,2,Rodoviário Atlântico,Lotação,SP,17609.7,13436.11
+CTE-500982,NF-100982,6,Expresso São Francisco,Lotação,PE,21002.2,2067.55
+CTE-500983,NF-100983,6,Expresso São Francisco,Lotação,PE,10827.7,4872.75
+CTE-500984,NF-100984,4,SulBrasil Logística,Lotação,PR,19247.6,1261.34
+CTE-500985,NF-100985,2,Rodoviário Atlântico,Lotação,SP,4983.6,2243.03
+CTE-500986,NF-100986,3,Rápido Cerrado Cargas,Fracionado,MG,22371.5,21436.18
+CTE-500987,NF-100987,2,Rodoviário Atlântico,Lotação,SP,20425.6,5497.9
+CTE-500988,NF-100988,2,Rodoviário Atlântico,Lotação,SP,12504.4,2994.33
+CTE-500989,NF-100989,1,TransNordeste Express,Lotação,BA,3974.9,7955.25
+CTE-500990,NF-100990,4,SulBrasil Logística,Lotação,PR,10159.7,9199.1
+CTE-500991,NF-100991,2,Rodoviário Atlântico,Lotação,SP,5760.4,6918.13
+CTE-500992,NF-100992,3,Rápido Cerrado Cargas,Fracionado,MG,25679.7,3644.92
+CTE-500993,NF-100993,6,Expresso São Francisco,Lotação,PE,14470.8,7198.75
+CTE-500994,NF-100994,5,ViaLeste Transportes,Fracionado,RJ,23335.8,7197.74
+CTE-500995,NF-100995,1,TransNordeste Express,Lotação,BA,12749.7,6061.18
+CTE-500996,NF-100996,4,SulBrasil Logística,Lotação,PR,10930.7,9396.52
+CTE-500997,NF-100997,5,ViaLeste Transportes,Fracionado,RJ,12978.1,2369.56
+CTE-500998,NF-100998,6,Expresso São Francisco,Lotação,PE,18872.0,1865.92
+CTE-500999,NF-100999,4,SulBrasil Logística,Lotação,PR,5422.2,11737.51
+CTE-501000,NF-101000,3,Rápido Cerrado Cargas,Fracionado,MG,7059.2,2304.21
+CTE-501001,NF-101001,6,Expresso São Francisco,Lotação,PE,3208.5,2216.21
+CTE-501002,NF-101002,5,ViaLeste Transportes,Fracionado,RJ,10529.3,7835.32
+CTE-501003,NF-101003,4,SulBrasil Logística,Lotação,PR,15785.1,3425.75
+CTE-501004,NF-101004,5,ViaLeste Transportes,Fracionado,RJ,16192.0,1432.75
+CTE-501005,NF-101005,1,TransNordeste Express,Lotação,BA,21077.5,916.14
+CTE-501006,NF-101006,3,Rápido Cerrado Cargas,Fracionado,MG,16615.4,18101.02
+CTE-501007,NF-101007,4,SulBrasil Logística,Lotação,PR,22144.1,12199.32
+CTE-501008,NF-101008,2,Rodoviário Atlântico,Lotação,SP,20818.7,6884.62
+CTE-501009,NF-101009,5,ViaLeste Transportes,Fracionado,RJ,23835.5,10005.18
+CTE-501010,NF-101010,4,SulBrasil Logística,Lotação,PR,17362.5,3749.36
+CTE-501011,NF-101011,6,Expresso São Francisco,Lotação,PE,12879.2,9470.58
+CTE-501012,NF-101012,4,SulBrasil Logística,Lotação,PR,21731.1,4115.56
+CTE-501013,NF-101013,4,SulBrasil Logística,Lotação,PR,20886.2,13255.1
+CTE-501014,NF-101014,3,Rápido Cerrado Cargas,Fracionado,MG,28989.0,4336.19
+CTE-501015,NF-101015,1,TransNordeste Express,Lotação,BA,15058.9,1137.94
+CTE-501016,NF-101016,3,Rápido Cerrado Cargas,Fracionado,MG,18654.1,3667.33
+CTE-501017,NF-101017,2,Rodoviário Atlântico,Lotação,SP,26365.6,21080.09
+CTE-501018,NF-101018,2,Rodoviário Atlântico,Lotação,SP,18650.2,13097.01
+CTE-501019,NF-101019,2,Rodoviário Atlântico,Lotação,SP,29278.0,25239.35
+CTE-501020,NF-101020,2,Rodoviário Atlântico,Lotação,SP,15381.9,22204.61
+CTE-501021,NF-101021,6,Expresso São Francisco,Lotação,PE,18929.6,21075.34
+CTE-501022,NF-101022,4,SulBrasil Logística,Lotação,PR,35807.2,23476.04
+CTE-501023,NF-101023,1,TransNordeste Express,Lotação,BA,11426.1,5003.85
+CTE-501024,NF-101024,4,SulBrasil Logística,Lotação,PR,13198.1,3333.35
+CTE-501025,NF-101025,6,Expresso São Francisco,Lotação,PE,8564.2,3331.19
+CTE-501026,NF-101026,4,SulBrasil Logística,Lotação,PR,5294.4,9713.63
+CTE-501027,NF-101027,6,Expresso São Francisco,Lotação,PE,18399.6,13025.81
+CTE-501028,NF-101028,4,SulBrasil Logística,Lotação,PR,11304.6,15860.91
+CTE-501029,NF-101029,4,SulBrasil Logística,Lotação,PR,2765.3,636.36
+CTE-501030,NF-101030,1,TransNordeste Express,Lotação,BA,21497.6,1302.91
+CTE-501031,NF-101031,1,TransNordeste Express,Lotação,BA,11628.3,15656.58
+CTE-501032,NF-101032,1,TransNordeste Express,Lotação,BA,3414.0,2567.62
+CTE-501033,NF-101033,1,TransNordeste Express,Lotação,BA,5604.1,2321.63
+CTE-501034,NF-101034,5,ViaLeste Transportes,Fracionado,RJ,7748.7,13003.38
+CTE-501035,NF-101035,4,SulBrasil Logística,Lotação,PR,13297.2,5090.83
+CTE-501036,NF-101036,1,TransNordeste Express,Lotação,BA,22517.2,1040.37
+CTE-501037,NF-101037,5,ViaLeste Transportes,Fracionado,RJ,13343.6,3064.82
+CTE-501038,NF-101038,1,TransNordeste Express,Lotação,BA,20885.4,18366.28
+CTE-501039,NF-101039,6,Expresso São Francisco,Lotação,PE,10014.9,9178.89
+CTE-501040,NF-101040,5,ViaLeste Transportes,Fracionado,RJ,18240.8,4685.44
+CTE-501041,NF-101041,6,Expresso São Francisco,Lotação,PE,25970.4,1775.32
+CTE-501042,NF-101042,4,SulBrasil Logística,Lotação,PR,4578.2,5938.77
+CTE-501043,NF-101043,6,Expresso São Francisco,Lotação,PE,2717.5,4150.53
+CTE-501044,NF-101044,5,ViaLeste Transportes,Fracionado,RJ,9140.3,725.48
+CTE-501045,NF-101045,1,TransNordeste Express,Lotação,BA,8578.1,5456.91
+CTE-501046,NF-101046,3,Rápido Cerrado Cargas,Fracionado,MG,12174.7,5195.73
+CTE-501047,NF-101047,5,ViaLeste Transportes,Fracionado,RJ,9054.6,5421.27
+CTE-501048,NF-101048,2,Rodoviário Atlântico,Lotação,SP,17388.7,12603.17
+CTE-501049,NF-101049,4,SulBrasil Logística,Lotação,PR,10575.4,14756.37
+CTE-501050,NF-101050,1,TransNordeste Express,Lotação,BA,19842.9,7752.21
+CTE-501051,NF-101051,1,TransNordeste Express,Lotação,BA,15039.2,3885.28
+CTE-501052,NF-101052,4,SulBrasil Logística,Lotação,PR,3889.1,2274.31
+CTE-501053,NF-101053,1,TransNordeste Express,Lotação,BA,23805.9,22161.82
+CTE-501054,NF-101054,4,SulBrasil Logística,Lotação,PR,7905.2,2346.1
+CTE-501055,NF-101055,2,Rodoviário Atlântico,Lotação,SP,3611.8,11706.9
+CTE-501056,NF-101056,5,ViaLeste Transportes,Fracionado,RJ,26107.3,3769.91
+CTE-501057,NF-101057,4,SulBrasil Logística,Lotação,PR,17359.2,892.9
+CTE-501058,NF-101058,6,Expresso São Francisco,Lotação,PE,9163.1,11850.07
+CTE-501059,NF-101059,2,Rodoviário Atlântico,Lotação,SP,24307.1,4419.83
+CTE-501060,NF-101060,4,SulBrasil Logística,Lotação,PR,4733.4,1621.93
+CTE-501061,NF-101061,1,TransNordeste Express,Lotação,BA,17307.2,7539.53
+CTE-501062,NF-101062,4,SulBrasil Logística,Lotação,PR,4291.9,8549.9
+CTE-501063,NF-101063,1,TransNordeste Express,Lotação,BA,5310.1,3659.61
+CTE-501064,NF-101064,6,Expresso São Francisco,Lotação,PE,8062.2,2171.86
+CTE-501065,NF-101065,5,ViaLeste Transportes,Fracionado,RJ,5610.1,4708.65
+CTE-501066,NF-101066,5,ViaLeste Transportes,Fracionado,RJ,22065.9,22680.31
+CTE-501067,NF-101067,4,SulBrasil Logística,Lotação,PR,12144.7,3294.98
+CTE-501068,NF-101068,2,Rodoviário Atlântico,Lotação,SP,18058.2,6746.93
+CTE-501069,NF-101069,1,TransNordeste Express,Lotação,BA,12630.3,7020.82
+CTE-501070,NF-101070,2,Rodoviário Atlântico,Lotação,SP,8411.4,4286.35
+CTE-501071,NF-101071,4,SulBrasil Logística,Lotação,PR,5304.3,3962.92
+CTE-501072,NF-101072,5,ViaLeste Transportes,Fracionado,RJ,18970.1,13351.98
+CTE-501073,NF-101073,3,Rápido Cerrado Cargas,Fracionado,MG,14662.7,1481.75
+CTE-501074,NF-101074,5,ViaLeste Transportes,Fracionado,RJ,20110.4,2028.6
+CTE-501075,NF-101075,1,TransNordeste Express,Lotação,BA,5835.6,4035.18
+CTE-501076,NF-101076,3,Rápido Cerrado Cargas,Fracionado,MG,8872.5,7898.6
+CTE-501077,NF-101077,1,TransNordeste Express,Lotação,BA,11647.8,8087.62
+CTE-501078,NF-101078,3,Rápido Cerrado Cargas,Fracionado,MG,3714.0,3610.86
+CTE-501079,NF-101079,1,TransNordeste Express,Lotação,BA,15948.4,22258.87
+CTE-501080,NF-101080,2,Rodoviário Atlântico,Lotação,SP,17146.3,2045.22
+CTE-501081,NF-101081,1,TransNordeste Express,Lotação,BA,29606.2,8564.4
+CTE-501082,NF-101082,4,SulBrasil Logística,Lotação,PR,9796.9,15788.59
+CTE-501083,NF-101083,1,TransNordeste Express,Lotação,BA,12528.9,3089.8
+CTE-501084,NF-101084,6,Expresso São Francisco,Lotação,PE,13156.4,11862.31
+CTE-501085,NF-101085,4,SulBrasil Logística,Lotação,PR,12237.2,4037.82
+CTE-501086,NF-101086,4,SulBrasil Logística,Lotação,PR,5744.1,1918.5
+CTE-501087,NF-101087,5,ViaLeste Transportes,Fracionado,RJ,4716.1,756.96
+CTE-501088,NF-101088,2,Rodoviário Atlântico,Lotação,SP,25552.4,7637.81
+CTE-501089,NF-101089,6,Expresso São Francisco,Lotação,PE,8508.9,8202.45
+CTE-501090,NF-101090,3,Rápido Cerrado Cargas,Fracionado,MG,3413.9,3904.31
+CTE-501091,NF-101091,6,Expresso São Francisco,Lotação,PE,12826.1,994.26
+CTE-501092,NF-101092,5,ViaLeste Transportes,Fracionado,RJ,6643.5,3279.12
+CTE-501093,NF-101093,1,TransNordeste Express,Lotação,BA,11315.7,701.11
+CTE-501094,NF-101094,3,Rápido Cerrado Cargas,Fracionado,MG,11824.1,6246.72
+CTE-501095,NF-101095,6,Expresso São Francisco,Lotação,PE,24925.7,5365.63
+CTE-501096,NF-101096,2,Rodoviário Atlântico,Lotação,SP,5028.9,2248.37
+CTE-501097,NF-101097,1,TransNordeste Express,Lotação,BA,4543.8,574.1
+CTE-501098,NF-101098,2,Rodoviário Atlântico,Lotação,SP,5628.6,6858.0
+CTE-501099,NF-101099,5,ViaLeste Transportes,Fracionado,RJ,11506.3,9333.52
+CTE-501100,NF-101100,1,TransNordeste Express,Lotação,BA,4496.7,6914.59
+CTE-501101,NF-101101,5,ViaLeste Transportes,Fracionado,RJ,21637.7,9325.1
+CTE-501102,NF-101102,1,TransNordeste Express,Lotação,BA,11958.6,7969.57
+CTE-501103,NF-101103,2,Rodoviário Atlântico,Lotação,SP,8522.4,7799.48
+CTE-501104,NF-101104,1,TransNordeste Express,Lotação,BA,6833.4,6462.68
+CTE-501105,NF-101105,3,Rápido Cerrado Cargas,Fracionado,MG,28591.1,13728.71
+CTE-501106,NF-101106,3,Rápido Cerrado Cargas,Fracionado,MG,15344.6,8602.83
+CTE-501107,NF-101107,5,ViaLeste Transportes,Fracionado,RJ,5828.6,7923.95
+CTE-501108,NF-101108,6,Expresso São Francisco,Lotação,PE,7233.3,4066.7
+CTE-501109,NF-101109,5,ViaLeste Transportes,Fracionado,RJ,26279.3,13229.32
+CTE-501110,NF-101110,4,SulBrasil Logística,Lotação,PR,4936.2,9686.63
+CTE-501111,NF-101111,5,ViaLeste Transportes,Fracionado,RJ,10076.1,3854.09
+CTE-501112,NF-101112,4,SulBrasil Logística,Lotação,PR,3450.1,1591.64
+CTE-501113,NF-101113,4,SulBrasil Logística,Lotação,PR,5661.5,583.7
+CTE-501114,NF-101114,1,TransNordeste Express,Lotação,BA,12517.9,5008.53
+CTE-501115,NF-101115,3,Rápido Cerrado Cargas,Fracionado,MG,18899.1,18558.26
+CTE-501116,NF-101116,5,ViaLeste Transportes,Fracionado,RJ,4861.3,9677.44
+CTE-501117,NF-101117,6,Expresso São Francisco,Lotação,PE,3054.2,1587.52
+CTE-501118,NF-101118,4,SulBrasil Logística,Lotação,PR,20940.6,1005.86
+CTE-501119,NF-101119,1,TransNordeste Express,Lotação,BA,25509.1,3811.38
+CTE-501120,NF-101120,3,Rápido Cerrado Cargas,Fracionado,MG,25421.4,5383.2
+CTE-501121,NF-101121,5,ViaLeste Transportes,Fracionado,RJ,15970.6,4529.21
+CTE-501122,NF-101122,6,Expresso São Francisco,Lotação,PE,2756.7,6852.78
+CTE-501123,NF-101123,4,SulBrasil Logística,Lotação,PR,5195.5,6898.54
+CTE-501124,NF-101124,3,Rápido Cerrado Cargas,Fracionado,MG,18315.1,8279.74
+CTE-501125,NF-101125,4,SulBrasil Logística,Lotação,PR,5396.1,9688.36
+CTE-501126,NF-101126,5,ViaLeste Transportes,Fracionado,RJ,12089.4,2392.07
+CTE-501127,NF-101127,4,SulBrasil Logística,Lotação,PR,15739.9,1245.92
+CTE-501128,NF-101128,2,Rodoviário Atlântico,Lotação,SP,24098.2,18546.7
+CTE-501129,NF-101129,6,Expresso São Francisco,Lotação,PE,5230.5,3655.18
+CTE-501130,NF-101130,6,Expresso São Francisco,Lotação,PE,9639.3,15870.11
+CTE-501131,NF-101131,5,ViaLeste Transportes,Fracionado,RJ,17386.4,21919.29
+CTE-501132,NF-101132,4,SulBrasil Logística,Lotação,PR,5187.2,770.96
+CTE-501133,NF-101133,1,TransNordeste Express,Lotação,BA,25773.6,23820.0
+CTE-501134,NF-101134,6,Expresso São Francisco,Lotação,PE,4319.5,11798.75
+CTE-501135,NF-101135,3,Rápido Cerrado Cargas,Fracionado,MG,19569.9,4558.36
+CTE-501136,NF-101136,6,Expresso São Francisco,Lotação,PE,10428.4,14156.46
+CTE-501137,NF-101137,6,Expresso São Francisco,Lotação,PE,5258.8,5985.06
+CTE-501138,NF-101138,4,SulBrasil Logística,Lotação,PR,5344.0,6374.22
+CTE-501139,NF-101139,5,ViaLeste Transportes,Fracionado,RJ,18175.7,4456.92
+CTE-501140,NF-101140,3,Rápido Cerrado Cargas,Fracionado,MG,20861.0,13601.13
+CTE-501141,NF-101141,4,SulBrasil Logística,Lotação,PR,18661.1,13005.29
+CTE-501142,NF-101142,5,ViaLeste Transportes,Fracionado,RJ,18329.8,5185.89
+CTE-501143,NF-101143,2,Rodoviário Atlântico,Lotação,SP,16806.9,3876.23
+CTE-501144,NF-101144,5,ViaLeste Transportes,Fracionado,RJ,13034.9,9386.96
+CTE-501145,NF-101145,6,Expresso São Francisco,Lotação,PE,3647.8,11805.27
+CTE-501146,NF-101146,6,Expresso São Francisco,Lotação,PE,11479.6,15129.76
+CTE-501147,NF-101147,5,ViaLeste Transportes,Fracionado,RJ,11678.3,5901.61
+CTE-501148,NF-101148,5,ViaLeste Transportes,Fracionado,RJ,8654.9,9870.08
+CTE-501149,NF-101149,2,Rodoviário Atlântico,Lotação,SP,5230.0,851.17
+CTE-501150,NF-101150,1,TransNordeste Express,Lotação,BA,12466.4,10556.68
+CTE-501151,NF-101151,3,Rápido Cerrado Cargas,Fracionado,MG,23057.6,7856.2
+CTE-501152,NF-101152,4,SulBrasil Logística,Lotação,PR,23086.8,5528.36
+CTE-501153,NF-101153,6,Expresso São Francisco,Lotação,PE,21846.1,18798.02
+CTE-501154,NF-101154,2,Rodoviário Atlântico,Lotação,SP,12401.4,18229.27
+CTE-501155,NF-101155,6,Expresso São Francisco,Lotação,PE,20905.7,6816.23
+CTE-501156,NF-101156,2,Rodoviário Atlântico,Lotação,SP,9197.3,9298.71
+CTE-501157,NF-101157,5,ViaLeste Transportes,Fracionado,RJ,9986.4,6406.96
+CTE-501158,NF-101158,5,ViaLeste Transportes,Fracionado,RJ,18818.0,3718.87
+CTE-501159,NF-101159,5,ViaLeste Transportes,Fracionado,RJ,21247.2,3436.71
+CTE-501160,NF-101160,1,TransNordeste Express,Lotação,BA,10645.0,5314.7
+CTE-501161,NF-101161,3,Rápido Cerrado Cargas,Fracionado,MG,19060.1,14447.03
+CTE-501162,NF-101162,6,Expresso São Francisco,Lotação,PE,13488.4,6280.82
+CTE-501163,NF-101163,6,Expresso São Francisco,Lotação,PE,10711.2,939.49
+CTE-501164,NF-101164,2,Rodoviário Atlântico,Lotação,SP,10642.7,4874.3
+CTE-501165,NF-101165,5,ViaLeste Transportes,Fracionado,RJ,13402.9,5353.96
+CTE-501166,NF-101166,5,ViaLeste Transportes,Fracionado,RJ,18352.3,18585.48
+CTE-501167,NF-101167,1,TransNordeste Express,Lotação,BA,13895.6,12544.2
+CTE-501168,NF-101168,6,Expresso São Francisco,Lotação,PE,5241.7,2289.38
+CTE-501169,NF-101169,6,Expresso São Francisco,Lotação,PE,21971.6,8047.48
+CTE-501170,NF-101170,2,Rodoviário Atlântico,Lotação,SP,6546.6,12839.76
+CTE-501171,NF-101171,5,ViaLeste Transportes,Fracionado,RJ,23953.0,8787.35
+CTE-501172,NF-101172,6,Expresso São Francisco,Lotação,PE,29579.1,10388.88
+CTE-501173,NF-101173,2,Rodoviário Atlântico,Lotação,SP,24980.8,4663.16
+CTE-501174,NF-101174,2,Rodoviário Atlântico,Lotação,SP,8120.4,7807.59
+CTE-501175,NF-101175,5,ViaLeste Transportes,Fracionado,RJ,24485.4,25049.7
+CTE-501176,NF-101176,4,SulBrasil Logística,Lotação,PR,8493.7,3006.38
+CTE-501177,NF-101177,2,Rodoviário Atlântico,Lotação,SP,19381.4,9013.17
+CTE-501178,NF-101178,6,Expresso São Francisco,Lotação,PE,22446.0,24333.55
+CTE-501179,NF-101179,2,Rodoviário Atlântico,Lotação,SP,20565.9,12598.46
+CTE-501180,NF-101180,6,Expresso São Francisco,Lotação,PE,5762.9,1724.26
+CTE-501181,NF-101181,4,SulBrasil Logística,Lotação,PR,24830.7,11950.12
+CTE-501182,NF-101182,2,Rodoviário Atlântico,Lotação,SP,16984.4,18236.82
+CTE-501183,NF-101183,1,TransNordeste Express,Lotação,BA,12948.7,5046.28
+CTE-501184,NF-101184,5,ViaLeste Transportes,Fracionado,RJ,19920.9,12485.28
+CTE-501185,NF-101185,1,TransNordeste Express,Lotação,BA,16998.6,9225.01
+CTE-501186,NF-101186,6,Expresso São Francisco,Lotação,PE,9294.0,12911.13
+CTE-501187,NF-101187,5,ViaLeste Transportes,Fracionado,RJ,12442.2,3404.15
+CTE-501188,NF-101188,6,Expresso São Francisco,Lotação,PE,29851.5,21410.23
+CTE-501189,NF-101189,2,Rodoviário Atlântico,Lotação,SP,10833.3,3708.16
+CTE-501190,NF-101190,3,Rápido Cerrado Cargas,Fracionado,MG,8654.3,3732.66
+CTE-501191,NF-101191,3,Rápido Cerrado Cargas,Fracionado,MG,8385.1,12913.41
+CTE-501192,NF-101192,3,Rápido Cerrado Cargas,Fracionado,MG,6151.9,3821.11
+CTE-501193,NF-101193,4,SulBrasil Logística,Lotação,PR,5857.1,2485.05
+CTE-501194,NF-101194,2,Rodoviário Atlântico,Lotação,SP,6619.7,3086.76
+CTE-501195,NF-101195,6,Expresso São Francisco,Lotação,PE,20916.6,2075.13
+CTE-501196,NF-101196,3,Rápido Cerrado Cargas,Fracionado,MG,7092.5,7862.1
+CTE-501197,NF-101197,3,Rápido Cerrado Cargas,Fracionado,MG,23734.4,5520.72
+CTE-501198,NF-101198,2,Rodoviário Atlântico,Lotação,SP,15591.4,1497.32
+CTE-501199,NF-101199,6,Expresso São Francisco,Lotação,PE,7565.4,3602.16
+CTE-501200,NF-101200,5,ViaLeste Transportes,Fracionado,RJ,3047.3,672.57
+CTE-501201,NF-101201,2,Rodoviário Atlântico,Lotação,SP,29262.4,1295.62
+CTE-501202,NF-101202,6,Expresso São Francisco,Lotação,PE,12277.9,8988.83
+CTE-501203,NF-101203,5,ViaLeste Transportes,Fracionado,RJ,19420.1,7092.16
+CTE-501204,NF-101204,1,TransNordeste Express,Lotação,BA,17850.4,26915.95
+CTE-501205,NF-101205,4,SulBrasil Logística,Lotação,PR,20890.4,21968.3
+CTE-501206,NF-101206,1,TransNordeste Express,Lotação,BA,3076.2,2192.24
+CTE-501207,NF-101207,4,SulBrasil Logística,Lotação,PR,6891.5,6147.67
+CTE-501208,NF-101208,5,ViaLeste Transportes,Fracionado,RJ,13247.3,11162.03
+CTE-501209,NF-101209,5,ViaLeste Transportes,Fracionado,RJ,5860.6,2663.66
+CTE-501210,NF-101210,5,ViaLeste Transportes,Fracionado,RJ,13274.2,1529.31
+CTE-501211,NF-101211,3,Rápido Cerrado Cargas,Fracionado,MG,9731.8,5472.48
+CTE-501212,NF-101212,2,Rodoviário Atlântico,Lotação,SP,8299.2,9180.53
+CTE-501213,NF-101213,4,SulBrasil Logística,Lotação,PR,3290.0,2211.52
+CTE-501214,NF-101214,3,Rápido Cerrado Cargas,Fracionado,MG,3995.7,662.67
+CTE-501215,NF-101215,6,Expresso São Francisco,Lotação,PE,30198.9,9169.17
+CTE-501216,NF-101216,4,SulBrasil Logística,Lotação,PR,26768.6,15619.87
+CTE-501217,NF-101217,6,Expresso São Francisco,Lotação,PE,20414.9,5554.21
+CTE-501218,NF-101218,4,SulBrasil Logística,Lotação,PR,3407.0,1605.94
+CTE-501219,NF-101219,3,Rápido Cerrado Cargas,Fracionado,MG,16933.7,20823.43
+CTE-501220,NF-101220,4,SulBrasil Logística,Lotação,PR,9379.5,4790.15
+CTE-501221,NF-101221,2,Rodoviário Atlântico,Lotação,SP,3737.4,11723.93
+CTE-501222,NF-101222,3,Rápido Cerrado Cargas,Fracionado,MG,4030.4,3543.26
+CTE-501223,NF-101223,6,Expresso São Francisco,Lotação,PE,5324.4,1796.69
+CTE-501224,NF-101224,5,ViaLeste Transportes,Fracionado,RJ,14592.6,22052.01
+CTE-501225,NF-101225,6,Expresso São Francisco,Lotação,PE,16263.8,7788.68
+CTE-501226,NF-101226,2,Rodoviário Atlântico,Lotação,SP,14558.1,1471.83
+CTE-501227,NF-101227,6,Expresso São Francisco,Lotação,PE,26659.9,4946.21
+CTE-501228,NF-101228,3,Rápido Cerrado Cargas,Fracionado,MG,10105.3,3042.7
+CTE-501229,NF-101229,6,Expresso São Francisco,Lotação,PE,22953.1,5153.73
+CTE-501230,NF-101230,5,ViaLeste Transportes,Fracionado,RJ,2935.8,2690.65
+CTE-501231,NF-101231,4,SulBrasil Logística,Lotação,PR,8069.4,14011.65
+CTE-501232,NF-101232,2,Rodoviário Atlântico,Lotação,SP,15812.3,1155.66
+CTE-501233,NF-101233,1,TransNordeste Express,Lotação,BA,3409.0,1926.81
+CTE-501234,NF-101234,2,Rodoviário Atlântico,Lotação,SP,18336.1,6385.07
+CTE-501235,NF-101235,1,TransNordeste Express,Lotação,BA,3186.1,662.88
+CTE-501236,NF-101236,5,ViaLeste Transportes,Fracionado,RJ,13384.0,5648.45
+CTE-501237,NF-101237,1,TransNordeste Express,Lotação,BA,20032.3,3424.2
+CTE-501238,NF-101238,4,SulBrasil Logística,Lotação,PR,9913.3,3833.2
+CTE-501239,NF-101239,1,TransNordeste Express,Lotação,BA,13616.6,5485.81
+CTE-501240,NF-101240,6,Expresso São Francisco,Lotação,PE,27829.9,1153.9
+CTE-501241,NF-101241,1,TransNordeste Express,Lotação,BA,13660.6,851.18
+CTE-501242,NF-101242,6,Expresso São Francisco,Lotação,PE,12584.1,790.67
+CTE-501243,NF-101243,4,SulBrasil Logística,Lotação,PR,24176.5,1755.18
+CTE-501244,NF-101244,5,ViaLeste Transportes,Fracionado,RJ,19932.8,22241.2
+CTE-501245,NF-101245,5,ViaLeste Transportes,Fracionado,RJ,24063.3,13788.63
+CTE-501246,NF-101246,3,Rápido Cerrado Cargas,Fracionado,MG,20096.3,3813.29
+CTE-501247,NF-101247,5,ViaLeste Transportes,Fracionado,RJ,3365.3,1612.01
+CTE-501248,NF-101248,2,Rodoviário Atlântico,Lotação,SP,11596.6,8532.0
+CTE-501249,NF-101249,1,TransNordeste Express,Lotação,BA,6981.4,15564.37
+CTE-501250,NF-101250,6,Expresso São Francisco,Lotação,PE,7387.6,927.48
+CTE-501251,NF-101251,5,ViaLeste Transportes,Fracionado,RJ,7852.4,6353.28
+CTE-501252,NF-101252,2,Rodoviário Atlântico,Lotação,SP,10091.1,1134.89
+CTE-501253,NF-101253,1,TransNordeste Express,Lotação,BA,20595.7,11214.46
+CTE-501254,NF-101254,3,Rápido Cerrado Cargas,Fracionado,MG,20206.5,18288.77
+CTE-501255,NF-101255,6,Expresso São Francisco,Lotação,PE,8536.0,6238.67
+CTE-501256,NF-101256,3,Rápido Cerrado Cargas,Fracionado,MG,11034.7,3281.81
+CTE-501257,NF-101257,4,SulBrasil Logística,Lotação,PR,11565.5,9071.12
+CTE-501258,NF-101258,4,SulBrasil Logística,Lotação,PR,15011.5,3235.73
+CTE-501259,NF-101259,5,ViaLeste Transportes,Fracionado,RJ,12098.3,6273.12
+CTE-501260,NF-101260,1,TransNordeste Express,Lotação,BA,20937.6,12942.3
+CTE-501261,NF-101261,2,Rodoviário Atlântico,Lotação,SP,26222.8,4535.53
+CTE-501262,NF-101262,1,TransNordeste Express,Lotação,BA,22169.5,14130.15
+CTE-501263,NF-101263,6,Expresso São Francisco,Lotação,PE,17320.3,9139.1
+CTE-501264,NF-101264,3,Rápido Cerrado Cargas,Fracionado,MG,7432.9,4079.0
+CTE-501265,NF-101265,5,ViaLeste Transportes,Fracionado,RJ,20277.1,5109.17
+CTE-501266,NF-101266,1,TransNordeste Express,Lotação,BA,4576.7,3646.74
+CTE-501267,NF-101267,3,Rápido Cerrado Cargas,Fracionado,MG,6489.1,15555.91
+CTE-501268,NF-101268,4,SulBrasil Logística,Lotação,PR,21290.3,18167.31
+CTE-501269,NF-101269,5,ViaLeste Transportes,Fracionado,RJ,14667.8,22173.57
+CTE-501270,NF-101270,2,Rodoviário Atlântico,Lotação,SP,11514.1,6436.89
+CTE-501271,NF-101271,2,Rodoviário Atlântico,Lotação,SP,25615.2,7348.42
+CTE-501272,NF-101272,3,Rápido Cerrado Cargas,Fracionado,MG,12120.5,6429.92
+CTE-501273,NF-101273,2,Rodoviário Atlântico,Lotação,SP,3369.4,673.5
+CTE-501274,NF-101274,6,Expresso São Francisco,Lotação,PE,5604.9,11871.42
+CTE-501275,NF-101275,5,ViaLeste Transportes,Fracionado,RJ,2885.0,9645.02
+CTE-501276,NF-101276,2,Rodoviário Atlântico,Lotação,SP,13265.1,2650.95
+CTE-501277,NF-101277,3,Rápido Cerrado Cargas,Fracionado,MG,3389.0,4583.63
+CTE-501278,NF-101278,3,Rápido Cerrado Cargas,Fracionado,MG,2854.4,4622.07
+CTE-501279,NF-101279,2,Rodoviário Atlântico,Lotação,SP,16223.6,12979.76
+CTE-501280,NF-101280,5,ViaLeste Transportes,Fracionado,RJ,3789.5,544.22
+CTE-501281,NF-101281,3,Rápido Cerrado Cargas,Fracionado,MG,11603.5,5954.91
+CTE-501282,NF-101282,6,Expresso São Francisco,Lotação,PE,28246.0,9453.35
+CTE-501283,NF-101283,5,ViaLeste Transportes,Fracionado,RJ,14879.7,4407.9
+CTE-501284,NF-101284,5,ViaLeste Transportes,Fracionado,RJ,4720.7,11839.27
+CTE-501285,NF-101285,5,ViaLeste Transportes,Fracionado,RJ,8079.8,12912.09
+CTE-501286,NF-101286,4,SulBrasil Logística,Lotação,PR,26262.1,16395.6
+CTE-501287,NF-101287,2,Rodoviário Atlântico,Lotação,SP,5097.0,6869.37
+CTE-501288,NF-101288,4,SulBrasil Logística,Lotação,PR,15391.0,7907.22
+CTE-501289,NF-101289,3,Rápido Cerrado Cargas,Fracionado,MG,23170.5,8766.4
+CTE-501290,NF-101290,1,TransNordeste Express,Lotação,BA,25709.0,4528.1
+CTE-501291,NF-101291,5,ViaLeste Transportes,Fracionado,RJ,12379.3,875.59
+CTE-501292,NF-101292,2,Rodoviário Atlântico,Lotação,SP,13036.9,5594.05
+CTE-501293,NF-101293,1,TransNordeste Express,Lotação,BA,5876.7,6022.16
+CTE-501294,NF-101294,2,Rodoviário Atlântico,Lotação,SP,20928.2,1531.85
+CTE-501295,NF-101295,4,SulBrasil Logística,Lotação,PR,3712.5,4677.74
+CTE-501296,NF-101296,1,TransNordeste Express,Lotação,BA,15303.6,9940.04
+CTE-501297,NF-101297,5,ViaLeste Transportes,Fracionado,RJ,2984.4,8944.63
+CTE-501298,NF-101298,4,SulBrasil Logística,Lotação,PR,22171.3,2081.1
+CTE-501299,NF-101299,1,TransNordeste Express,Lotação,BA,14407.2,22011.44
+CTE-501300,NF-101300,6,Expresso São Francisco,Lotação,PE,12992.6,1285.15
+CTE-501301,NF-101301,4,SulBrasil Logística,Lotação,PR,4654.5,705.12
+CTE-501302,NF-101302,3,Rápido Cerrado Cargas,Fracionado,MG,5452.6,5956.27
+CTE-501303,NF-101303,4,SulBrasil Logística,Lotação,PR,13629.0,21958.06
+CTE-501304,NF-101304,2,Rodoviário Atlântico,Lotação,SP,9133.8,15787.48
+CTE-501305,NF-101305,2,Rodoviário Atlântico,Lotação,SP,28288.7,8195.6
+CTE-501306,NF-101306,2,Rodoviário Atlântico,Lotação,SP,24602.9,8028.41
+CTE-501307,NF-101307,3,Rápido Cerrado Cargas,Fracionado,MG,16973.9,25201.2
+CTE-501308,NF-101308,4,SulBrasil Logística,Lotação,PR,28307.3,1602.55
+CTE-501309,NF-101309,1,TransNordeste Express,Lotação,BA,4698.7,3572.64
+CTE-501310,NF-101310,6,Expresso São Francisco,Lotação,PE,19571.2,8057.76
+CTE-501311,NF-101311,3,Rápido Cerrado Cargas,Fracionado,MG,9124.6,4153.75
+CTE-501312,NF-101312,1,TransNordeste Express,Lotação,BA,3068.5,1623.98
+CTE-501313,NF-101313,1,TransNordeste Express,Lotação,BA,10283.4,1277.32
+CTE-501314,NF-101314,4,SulBrasil Logística,Lotação,PR,8761.3,8201.24
+CTE-501315,NF-101315,1,TransNordeste Express,Lotação,BA,13612.7,9450.24
+CTE-501316,NF-101316,1,TransNordeste Express,Lotação,BA,4321.2,1695.44
+CTE-501317,NF-101317,1,TransNordeste Express,Lotação,BA,30845.9,8972.53
+CTE-501318,NF-101318,6,Expresso São Francisco,Lotação,PE,11476.8,13084.47
+CTE-501319,NF-101319,1,TransNordeste Express,Lotação,BA,26339.8,1055.87
+CTE-501320,NF-101320,3,Rápido Cerrado Cargas,Fracionado,MG,13624.0,3310.88
+CTE-501321,NF-101321,2,Rodoviário Atlântico,Lotação,SP,5910.8,4376.35
+CTE-501322,NF-101322,6,Expresso São Francisco,Lotação,PE,15039.4,8786.71
+CTE-501323,NF-101323,2,Rodoviário Atlântico,Lotação,SP,23083.9,22795.41
+CTE-501324,NF-101324,3,Rápido Cerrado Cargas,Fracionado,MG,11260.1,3712.98
+CTE-501325,NF-101325,6,Expresso São Francisco,Lotação,PE,4236.6,6901.52
+CTE-501326,NF-101326,6,Expresso São Francisco,Lotação,PE,7069.6,9147.06
+CTE-501327,NF-101327,2,Rodoviário Atlântico,Lotação,SP,11046.3,13122.47
+CTE-501328,NF-101328,4,SulBrasil Logística,Lotação,PR,18564.7,4906.38
+CTE-501329,NF-101329,1,TransNordeste Express,Lotação,BA,18363.6,2102.61
+CTE-501330,NF-101330,3,Rápido Cerrado Cargas,Fracionado,MG,13138.2,5198.11
+CTE-501331,NF-101331,6,Expresso São Francisco,Lotação,PE,18018.4,6124.42
+CTE-501332,NF-101332,1,TransNordeste Express,Lotação,BA,2946.4,1749.16
+CTE-501333,NF-101333,2,Rodoviário Atlântico,Lotação,SP,7692.6,15516.2
+CTE-501334,NF-101334,1,TransNordeste Express,Lotação,BA,7958.2,669.81
+CTE-501335,NF-101335,4,SulBrasil Logística,Lotação,PR,26718.6,13225.34
+CTE-501336,NF-101336,5,ViaLeste Transportes,Fracionado,RJ,25087.9,5951.29
+CTE-501337,NF-101337,2,Rodoviário Atlântico,Lotação,SP,3449.8,6809.45
+CTE-501338,NF-101338,2,Rodoviário Atlântico,Lotação,SP,5798.1,2781.5
+CTE-501339,NF-101339,3,Rápido Cerrado Cargas,Fracionado,MG,18330.4,5253.81
+CTE-501340,NF-101340,5,ViaLeste Transportes,Fracionado,RJ,12506.1,9410.17
+CTE-501341,NF-101341,3,Rápido Cerrado Cargas,Fracionado,MG,5269.8,4663.84
+CTE-501342,NF-101342,2,Rodoviário Atlântico,Lotação,SP,7880.4,1040.68
+CTE-501343,NF-101343,5,ViaLeste Transportes,Fracionado,RJ,25974.5,26441.7
+CTE-501344,NF-101344,4,SulBrasil Logística,Lotação,PR,12833.9,2300.46
+CTE-501345,NF-101345,4,SulBrasil Logística,Lotação,PR,9199.8,4819.79
+CTE-501346,NF-101346,6,Expresso São Francisco,Lotação,PE,4939.5,10860.64
+CTE-501347,NF-101347,5,ViaLeste Transportes,Fracionado,RJ,19489.1,18346.33
+CTE-501348,NF-101348,6,Expresso São Francisco,Lotação,PE,14332.9,3439.22
+CTE-501349,NF-101349,4,SulBrasil Logística,Lotação,PR,8592.0,8035.32
+CTE-501350,NF-101350,2,Rodoviário Atlântico,Lotação,SP,4435.3,11780.32
+CTE-501351,NF-101351,4,SulBrasil Logística,Lotação,PR,19385.9,11688.37
+CTE-501352,NF-101352,2,Rodoviário Atlântico,Lotação,SP,11836.4,5608.23
+CTE-501353,NF-101353,6,Expresso São Francisco,Lotação,PE,25226.3,13534.14
+CTE-501354,NF-101354,6,Expresso São Francisco,Lotação,PE,7486.2,5256.04
+CTE-501355,NF-101355,1,TransNordeste Express,Lotação,BA,12018.2,10557.48
+CTE-501356,NF-101356,6,Expresso São Francisco,Lotação,PE,17769.0,12675.92
+CTE-501357,NF-101357,4,SulBrasil Logística,Lotação,PR,12592.3,3860.29
+CTE-501358,NF-101358,5,ViaLeste Transportes,Fracionado,RJ,8344.4,13095.29
+CTE-501359,NF-101359,6,Expresso São Francisco,Lotação,PE,8330.9,15653.03
+CTE-501360,NF-101360,3,Rápido Cerrado Cargas,Fracionado,MG,12286.3,1614.41
+CTE-501361,NF-101361,2,Rodoviário Atlântico,Lotação,SP,12940.2,5356.6
+CTE-501362,NF-101362,5,ViaLeste Transportes,Fracionado,RJ,15980.9,1613.2
+CTE-501363,NF-101363,6,Expresso São Francisco,Lotação,PE,22189.8,7692.77
+CTE-501364,NF-101364,6,Expresso São Francisco,Lotação,PE,16792.0,8807.09
+CTE-501365,NF-101365,2,Rodoviário Atlântico,Lotação,SP,19758.7,20703.29
+CTE-501366,NF-101366,2,Rodoviário Atlântico,Lotação,SP,16459.9,1525.52
+CTE-501367,NF-101367,5,ViaLeste Transportes,Fracionado,RJ,10277.6,6384.22
+CTE-501368,NF-101368,2,Rodoviário Atlântico,Lotação,SP,8183.4,1035.55
+CTE-501369,NF-101369,2,Rodoviário Atlântico,Lotação,SP,17849.0,18237.6
+CTE-501370,NF-101370,1,TransNordeste Express,Lotação,BA,25653.0,2076.9
+CTE-501371,NF-101371,6,Expresso São Francisco,Lotação,PE,19723.9,10605.19
+CTE-501372,NF-101372,2,Rodoviário Atlântico,Lotação,SP,13279.8,18394.96
+CTE-501373,NF-101373,1,TransNordeste Express,Lotação,BA,5652.9,9809.21
+CTE-501374,NF-101374,5,ViaLeste Transportes,Fracionado,RJ,11638.3,13065.99
+CTE-501375,NF-101375,1,TransNordeste Express,Lotação,BA,11460.0,12919.21
+CTE-501376,NF-101376,3,Rápido Cerrado Cargas,Fracionado,MG,5038.0,4691.27
+CTE-501377,NF-101377,5,ViaLeste Transportes,Fracionado,RJ,11152.0,6233.49
+CTE-501378,NF-101378,6,Expresso São Francisco,Lotação,PE,21262.3,1569.39
+CTE-501379,NF-101379,2,Rodoviário Atlântico,Lotação,SP,30489.2,8254.15
+CTE-501380,NF-101380,2,Rodoviário Atlântico,Lotação,SP,28741.4,13069.33
+CTE-501381,NF-101381,4,SulBrasil Logística,Lotação,PR,24621.9,23380.05
+CTE-501382,NF-101382,1,TransNordeste Express,Lotação,BA,5670.4,3979.11
+CTE-501383,NF-101383,6,Expresso São Francisco,Lotação,PE,4402.5,1715.31
+CTE-501384,NF-101384,1,TransNordeste Express,Lotação,BA,25095.5,3732.09
+CTE-501385,NF-101385,6,Expresso São Francisco,Lotação,PE,4651.9,1710.03
+CTE-501386,NF-101386,6,Expresso São Francisco,Lotação,PE,5164.3,700.28
+CTE-501387,NF-101387,2,Rodoviário Atlântico,Lotação,SP,16710.1,1769.46
+CTE-501388,NF-101388,3,Rápido Cerrado Cargas,Fracionado,MG,16123.7,4319.22
+CTE-501389,NF-101389,5,ViaLeste Transportes,Fracionado,RJ,12855.2,9168.92
+CTE-501390,NF-101390,1,TransNordeste Express,Lotação,BA,8450.5,13086.24
+CTE-501391,NF-101391,2,Rodoviário Atlântico,Lotação,SP,25374.8,22200.69
+CTE-501392,NF-101392,1,TransNordeste Express,Lotação,BA,20040.1,1257.78
+CTE-501393,NF-101393,2,Rodoviário Atlântico,Lotação,SP,17130.1,7841.5
+CTE-501394,NF-101394,3,Rápido Cerrado Cargas,Fracionado,MG,8247.1,5429.99
+CTE-501395,NF-101395,6,Expresso São Francisco,Lotação,PE,9316.7,5817.49
+CTE-501396,NF-101396,3,Rápido Cerrado Cargas,Fracionado,MG,15032.7,4260.77
+CTE-501397,NF-101397,6,Expresso São Francisco,Lotação,PE,4830.2,602.69
+CTE-501398,NF-101398,5,ViaLeste Transportes,Fracionado,RJ,11440.0,15935.82
+CTE-501399,NF-101399,3,Rápido Cerrado Cargas,Fracionado,MG,5252.4,6382.18
+CTE-501400,NF-101400,5,ViaLeste Transportes,Fracionado,RJ,9456.6,6315.45
+CTE-501401,NF-101401,3,Rápido Cerrado Cargas,Fracionado,MG,18821.2,25160.55
+CTE-501402,NF-101402,2,Rodoviário Atlântico,Lotação,SP,10809.1,3618.74
+CTE-501403,NF-101403,2,Rodoviário Atlântico,Lotação,SP,3816.5,5847.26
+CTE-501404,NF-101404,4,SulBrasil Logística,Lotação,PR,30945.9,2294.08
+CTE-501405,NF-101405,4,SulBrasil Logística,Lotação,PR,15640.1,26429.26
+CTE-501406,NF-101406,1,TransNordeste Express,Lotação,BA,12084.6,14755.91
+CTE-501407,NF-101407,5,ViaLeste Transportes,Fracionado,RJ,21609.2,1000.85
+CTE-501408,NF-101408,3,Rápido Cerrado Cargas,Fracionado,MG,26369.9,9287.75
+CTE-501409,NF-101409,5,ViaLeste Transportes,Fracionado,RJ,5442.5,5990.18
+CTE-501410,NF-101410,3,Rápido Cerrado Cargas,Fracionado,MG,3256.2,9713.77
+CTE-501411,NF-101411,5,ViaLeste Transportes,Fracionado,RJ,24428.8,12396.11
+CTE-501412,NF-101412,1,TransNordeste Express,Lotação,BA,19930.0,2081.27
+CTE-501413,NF-101413,3,Rápido Cerrado Cargas,Fracionado,MG,17766.5,8078.01
+CTE-501414,NF-101414,5,ViaLeste Transportes,Fracionado,RJ,7163.2,7968.24
+CTE-501415,NF-101415,5,ViaLeste Transportes,Fracionado,RJ,5085.5,596.45
+CTE-501416,NF-101416,2,Rodoviário Atlântico,Lotação,SP,17834.2,4434.3
+CTE-501417,NF-101417,1,TransNordeste Express,Lotação,BA,12441.0,711.74
+CTE-501418,NF-101418,3,Rápido Cerrado Cargas,Fracionado,MG,17172.0,4048.18
+CTE-501419,NF-101419,3,Rápido Cerrado Cargas,Fracionado,MG,22258.9,4357.1
+CTE-501420,NF-101420,2,Rodoviário Atlântico,Lotação,SP,5633.3,742.91
+CTE-501421,NF-101421,6,Expresso São Francisco,Lotação,PE,12443.3,657.04
+CTE-501422,NF-101422,3,Rápido Cerrado Cargas,Fracionado,MG,13005.8,3891.21
+CTE-501423,NF-101423,2,Rodoviário Atlântico,Lotação,SP,20904.3,7208.81
+CTE-501424,NF-101424,4,SulBrasil Logística,Lotação,PR,19989.5,11197.63
+CTE-501425,NF-101425,4,SulBrasil Logística,Lotação,PR,7119.1,3076.53
+CTE-501426,NF-101426,6,Expresso São Francisco,Lotação,PE,13131.8,1323.62
+CTE-501427,NF-101427,1,TransNordeste Express,Lotação,BA,11523.7,7852.75
+CTE-501428,NF-101428,3,Rápido Cerrado Cargas,Fracionado,MG,8814.7,940.05
+CTE-501429,NF-101429,5,ViaLeste Transportes,Fracionado,RJ,24927.7,7784.11
+CTE-501430,NF-101430,2,Rodoviário Atlântico,Lotação,SP,6327.6,13007.92
+CTE-501431,NF-101431,6,Expresso São Francisco,Lotação,PE,27413.9,21324.15
+CTE-501432,NF-101432,3,Rápido Cerrado Cargas,Fracionado,MG,11181.9,2302.27
+CTE-501433,NF-101433,6,Expresso São Francisco,Lotação,PE,3709.9,1637.89
+CTE-501434,NF-101434,2,Rodoviário Atlântico,Lotação,SP,11941.9,5304.07
+CTE-501435,NF-101435,4,SulBrasil Logística,Lotação,PR,18724.0,25050.97
+CTE-501436,NF-101436,2,Rodoviário Atlântico,Lotação,SP,7138.9,9252.4
+CTE-501437,NF-101437,1,TransNordeste Express,Lotação,BA,5396.2,743.16
+CTE-501438,NF-101438,5,ViaLeste Transportes,Fracionado,RJ,20111.4,4478.54
+CTE-501439,NF-101439,1,TransNordeste Express,Lotação,BA,20826.7,8707.23
+CTE-501440,NF-101440,1,TransNordeste Express,Lotação,BA,4854.0,8782.71
+CTE-501441,NF-101441,2,Rodoviário Atlântico,Lotação,SP,6480.4,9186.59
+CTE-501442,NF-101442,6,Expresso São Francisco,Lotação,PE,27515.7,10214.71
+CTE-501443,NF-101443,4,SulBrasil Logística,Lotação,PR,9759.5,2272.27
+CTE-501444,NF-101444,4,SulBrasil Logística,Lotação,PR,5256.4,683.5
+CTE-501445,NF-101445,6,Expresso São Francisco,Lotação,PE,10281.9,9124.09
+CTE-501446,NF-101446,6,Expresso São Francisco,Lotação,PE,5782.1,7004.19
+CTE-501447,NF-101447,3,Rápido Cerrado Cargas,Fracionado,MG,8723.4,5538.83
+CTE-501448,NF-101448,2,Rodoviário Atlântico,Lotação,SP,5513.8,3572.52
+CTE-501449,NF-101449,2,Rodoviário Atlântico,Lotação,SP,5231.6,9760.49
+CTE-501450,NF-101450,2,Rodoviário Atlântico,Lotação,SP,3363.6,2253.86
+CTE-501451,NF-101451,1,TransNordeste Express,Lotação,BA,10698.5,1059.97
+CTE-501452,NF-101452,1,TransNordeste Express,Lotação,BA,3953.7,4003.39
+CTE-501453,NF-101453,2,Rodoviário Atlântico,Lotação,SP,17893.2,9106.48
+CTE-501454,NF-101454,5,ViaLeste Transportes,Fracionado,RJ,10503.3,6245.57
+CTE-501455,NF-101455,2,Rodoviário Atlântico,Lotação,SP,9036.8,6346.64
+CTE-501456,NF-101456,1,TransNordeste Express,Lotação,BA,20877.5,11692.9
+CTE-501457,NF-101457,5,ViaLeste Transportes,Fracionado,RJ,20692.3,2005.49
+CTE-501458,NF-101458,3,Rápido Cerrado Cargas,Fracionado,MG,18860.6,5458.42
+CTE-501459,NF-101459,1,TransNordeste Express,Lotação,BA,19436.7,10174.96
+CTE-501460,NF-101460,6,Expresso São Francisco,Lotação,PE,4383.9,4104.88
+CTE-501461,NF-101461,3,Rápido Cerrado Cargas,Fracionado,MG,18191.5,4383.28
+CTE-501462,NF-101462,6,Expresso São Francisco,Lotação,PE,14943.1,3412.22
+CTE-501463,NF-101463,4,SulBrasil Logística,Lotação,PR,22409.8,21337.09
+CTE-501464,NF-101464,4,SulBrasil Logística,Lotação,PR,18832.7,1744.99
+CTE-501465,NF-101465,3,Rápido Cerrado Cargas,Fracionado,MG,5430.2,1718.41
+CTE-501466,NF-101466,5,ViaLeste Transportes,Fracionado,RJ,2959.7,2700.77
+CTE-501467,NF-101467,5,ViaLeste Transportes,Fracionado,RJ,4654.2,3644.62
+CTE-501468,NF-101468,6,Expresso São Francisco,Lotação,PE,5090.3,3587.26
+CTE-501469,NF-101469,1,TransNordeste Express,Lotação,BA,7401.8,3318.03
+CTE-501470,NF-101470,5,ViaLeste Transportes,Fracionado,RJ,3914.1,3941.08
+CTE-501471,NF-101471,1,TransNordeste Express,Lotação,BA,25485.9,24054.55
+CTE-501472,NF-101472,5,ViaLeste Transportes,Fracionado,RJ,17932.3,5906.78
+CTE-501473,NF-101473,4,SulBrasil Logística,Lotação,PR,3173.6,508.89
+CTE-501474,NF-101474,2,Rodoviário Atlântico,Lotação,SP,6329.6,7888.29
+CTE-501475,NF-101475,1,TransNordeste Express,Lotação,BA,6754.2,7938.97
+CTE-501476,NF-101476,5,ViaLeste Transportes,Fracionado,RJ,13303.2,731.75
+CTE-501477,NF-101477,4,SulBrasil Logística,Lotação,PR,15765.6,1682.23
+CTE-501478,NF-101478,5,ViaLeste Transportes,Fracionado,RJ,22190.7,6382.05
+CTE-501479,NF-101479,3,Rápido Cerrado Cargas,Fracionado,MG,23711.1,9255.14
+CTE-501480,NF-101480,4,SulBrasil Logística,Lotação,PR,20066.1,24544.88
+CTE-501481,NF-101481,4,SulBrasil Logística,Lotação,PR,3614.0,2483.37
+CTE-501482,NF-101482,4,SulBrasil Logística,Lotação,PR,11164.5,5476.97
+CTE-501483,NF-101483,6,Expresso São Francisco,Lotação,PE,19631.9,11660.21
+CTE-501484,NF-101484,4,SulBrasil Logística,Lotação,PR,26634.7,14242.86
+CTE-501485,NF-101485,4,SulBrasil Logística,Lotação,PR,18849.9,15070.92
+CTE-501486,NF-101486,2,Rodoviário Atlântico,Lotação,SP,12024.8,15685.19
+CTE-501487,NF-101487,2,Rodoviário Atlântico,Lotação,SP,15939.7,25340.43
+CTE-501488,NF-101488,4,SulBrasil Logística,Lotação,PR,12282.8,3580.8
+CTE-501489,NF-101489,3,Rápido Cerrado Cargas,Fracionado,MG,6367.0,15595.97
+CTE-501490,NF-101490,5,ViaLeste Transportes,Fracionado,RJ,10054.7,6315.16
+CTE-501491,NF-101491,5,ViaLeste Transportes,Fracionado,RJ,15128.5,1793.88
+CTE-501492,NF-101492,3,Rápido Cerrado Cargas,Fracionado,MG,25215.4,3573.92
+CTE-501493,NF-101493,3,Rápido Cerrado Cargas,Fracionado,MG,3097.4,7231.61
+CTE-501494,NF-101494,6,Expresso São Francisco,Lotação,PE,8353.6,3585.16
+CTE-501495,NF-101495,2,Rodoviário Atlântico,Lotação,SP,12104.2,10331.93
+CTE-501496,NF-101496,6,Expresso São Francisco,Lotação,PE,5099.0,6890.31
+CTE-501497,NF-101497,5,ViaLeste Transportes,Fracionado,RJ,6700.5,15739.47
+CTE-501498,NF-101498,5,ViaLeste Transportes,Fracionado,RJ,16137.4,1409.68
+CTE-501499,NF-101499,6,Expresso São Francisco,Lotação,PE,9488.9,6430.66
+CTE-501500,NF-101500,5,ViaLeste Transportes,Fracionado,RJ,20071.5,22343.56

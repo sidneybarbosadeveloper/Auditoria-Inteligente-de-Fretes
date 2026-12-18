@@ -1,0 +1,7 @@
+transportadora_id,nome_transportadora,modalidade,uf_matriz
+1,TransNordeste Express,Lotação,BA
+2,Rodoviário Atlântico,Lotação,SP
+3,Rápido Cerrado Cargas,Fracionado,MG
+4,SulBrasil Logística,Lotação,PR
+5,ViaLeste Transportes,Fracionado,RJ
+6,Expresso São Francisco,Lotação,PE

@@ -1,0 +1,1501 @@
+nf_numero,data_emissao,cliente_id,nome_cliente,segmento,tipo_frete,rota_id,veiculo_tipo,peso_nf_kg,valor_nf
+NF-100001,2025-02-02,106,Metalúrgica Brava,Industrial,CIF,6,Carreta LS,26227.4,198883.41
+NF-100002,2025-03-08,107,Rede Super Obra,Varejo,CIF,8,Carreta 5 Eixos,18495.3,168552.21
+NF-100003,2025-03-02,106,Metalúrgica Brava,Industrial,CIF,5,Carreta LS,29547.3,456547.45
+NF-100004,2025-09-29,108,Cerâmica Imperial,Construção Civil,FOB,9,Carreta LS,19926.0,214409.47
+NF-100005,2025-05-01,105,AgroFertil Norte,Agronegócio,FOB,9,Truck,12478.5,181600.22
+NF-100006,2025-11-24,102,Indústria Química Delta,Químico,CIF,9,Toco,3335.7,21964.47
+NF-100007,2025-07-04,101,Construtora Horizonte,Construção Civil,CIF,2,Toco,4825.5,57508.41
+NF-100008,2025-02-03,107,Rede Super Obra,Varejo,CIF,4,Toco,4088.8,36667.23
+NF-100009,2025-11-09,108,Cerâmica Imperial,Construção Civil,FOB,4,Carreta 5 Eixos,20121.1,312175.43
+NF-100010,2025-05-03,101,Construtora Horizonte,Construção Civil,CIF,2,Carreta 5 Eixos,18759.5,156728.6
+NF-100011,2025-03-02,102,Indústria Química Delta,Químico,CIF,4,Carreta 5 Eixos,17327.5,130094.42
+NF-100012,2025-06-16,107,Rede Super Obra,Varejo,CIF,12,Carreta 5 Eixos,22408.7,261457.03
+NF-100013,2025-09-14,106,Metalúrgica Brava,Industrial,CIF,4,Carreta 5 Eixos,14679.6,240027.08
+NF-100014,2025-02-04,106,Metalúrgica Brava,Industrial,CIF,2,Truck,6608.8,80501.1
+NF-100015,2025-10-17,103,Distribuidora Alfa Sul,Atacado,FOB,12,Carreta 5 Eixos,17113.7,227535.68
+NF-100016,2025-01-24,103,Distribuidora Alfa Sul,Atacado,FOB,6,Truck,13258.7,173355.81
+NF-100017,2025-11-07,103,Distribuidora Alfa Sul,Atacado,FOB,1,Carreta 5 Eixos,24974.1,202611.49
+NF-100018,2025-03-31,106,Metalúrgica Brava,Industrial,CIF,9,Carreta 5 Eixos,13691.8,233227.99
+NF-100019,2025-04-24,104,Materiais Prime Ltda,Construção Civil,CIF,10,Truck,13370.5,131639.99
+NF-100020,2025-07-14,103,Distribuidora Alfa Sul,Atacado,FOB,6,Carreta LS,29522.8,446059.76
+NF-100021,2025-05-03,104,Materiais Prime Ltda,Construção Civil,CIF,5,Toco,5074.8,48303.45
+NF-100022,2025-09-30,103,Distribuidora Alfa Sul,Atacado,FOB,8,Carreta LS,17731.5,178533.55
+NF-100023,2025-03-05,103,Distribuidora Alfa Sul,Atacado,FOB,2,Carreta 5 Eixos,13893.4,171205.51
+NF-100024,2025-01-10,101,Construtora Horizonte,Construção Civil,CIF,9,Toco,3093.5,53106.02
+NF-100025,2025-04-25,105,AgroFertil Norte,Agronegócio,FOB,4,Carreta LS,14821.6,190973.02
+NF-100026,2025-01-03,102,Indústria Química Delta,Químico,CIF,8,Carreta LS,28042.0,332995.62
+NF-100027,2025-06-18,103,Distribuidora Alfa Sul,Atacado,FOB,7,Carreta 5 Eixos,24567.3,330079.67
+NF-100028,2025-12-18,103,Distribuidora Alfa Sul,Atacado,FOB,6,Truck,8056.0,121477.75
+NF-100029,2025-03-12,103,Distribuidora Alfa Sul,Atacado,FOB,4,Toco,5628.7,47301.43
+NF-100030,2025-09-16,102,Indústria Química Delta,Químico,CIF,3,Toco,4579.8,65620.37
+NF-100031,2025-10-17,105,AgroFertil Norte,Agronegócio,FOB,1,Toco,3452.8,32345.68
+NF-100032,2025-12-04,108,Cerâmica Imperial,Construção Civil,FOB,2,Carreta 5 Eixos,12893.6,220940.62
+NF-100033,2025-04-28,105,AgroFertil Norte,Agronegócio,FOB,10,Carreta 5 Eixos,23297.4,187482.34
+NF-100034,2025-10-14,106,Metalúrgica Brava,Industrial,CIF,8,Truck,7337.1,88012.83
+NF-100035,2025-09-26,104,Materiais Prime Ltda,Construção Civil,CIF,5,Carreta 5 Eixos,16398.3,285525.0
+NF-100036,2025-06-28,102,Indústria Química Delta,Químico,CIF,10,Truck,10996.2,107914.39
+NF-100037,2025-12-02,108,Cerâmica Imperial,Construção Civil,FOB,8,Toco,5007.8,37416.64
+NF-100038,2025-06-12,108,Cerâmica Imperial,Construção Civil,FOB,10,Carreta LS,18697.4,248411.28
+NF-100039,2025-01-03,104,Materiais Prime Ltda,Construção Civil,CIF,6,Truck,11968.3,187798.36
+NF-100040,2025-10-14,106,Metalúrgica Brava,Industrial,CIF,2,Carreta 5 Eixos,18140.3,279445.81
+NF-100041,2025-08-20,107,Rede Super Obra,Varejo,CIF,5,Truck,7469.5,61246.23
+NF-100042,2025-12-13,103,Distribuidora Alfa Sul,Atacado,FOB,10,Truck,9092.6,162268.93
+NF-100043,2025-11-17,101,Construtora Horizonte,Construção Civil,CIF,2,Carreta 5 Eixos,21968.0,145900.05
+NF-100044,2025-04-26,101,Construtora Horizonte,Construção Civil,CIF,4,Carreta LS,27650.7,214894.79
+NF-100045,2025-01-09,102,Indústria Química Delta,Químico,CIF,8,Toco,5552.6,37943.66
+NF-100046,2025-01-06,103,Distribuidora Alfa Sul,Atacado,FOB,8,Toco,2717.3,19276.71
+NF-100047,2025-03-31,106,Metalúrgica Brava,Industrial,CIF,10,Carreta LS,27495.0,399458.06
+NF-100048,2025-07-17,105,AgroFertil Norte,Agronegócio,FOB,8,Carreta LS,17032.4,254602.74
+NF-100049,2025-10-01,105,AgroFertil Norte,Agronegócio,FOB,1,Carreta 5 Eixos,12756.0,212612.87
+NF-100050,2025-05-18,105,AgroFertil Norte,Agronegócio,FOB,6,Carreta 5 Eixos,21257.0,278100.04
+NF-100051,2025-07-16,103,Distribuidora Alfa Sul,Atacado,FOB,8,Carreta LS,16917.5,208864.41
+NF-100052,2025-12-12,101,Construtora Horizonte,Construção Civil,CIF,4,Truck,10833.5,149483.18
+NF-100053,2025-08-08,108,Cerâmica Imperial,Construção Civil,FOB,1,Truck,9818.1,89288.92
+NF-100054,2025-08-03,105,AgroFertil Norte,Agronegócio,FOB,4,Carreta 5 Eixos,20008.3,229321.31
+NF-100055,2025-07-23,102,Indústria Química Delta,Químico,CIF,12,Truck,10160.4,159503.14
+NF-100056,2025-01-21,107,Rede Super Obra,Varejo,CIF,11,Toco,3592.3,37153.35
+NF-100057,2025-06-09,106,Metalúrgica Brava,Industrial,CIF,11,Truck,7439.8,99765.22
+NF-100058,2025-06-14,104,Materiais Prime Ltda,Construção Civil,CIF,4,Carreta 5 Eixos,22244.4,243802.62
+NF-100059,2025-06-20,106,Metalúrgica Brava,Industrial,CIF,2,Carreta 5 Eixos,26304.5,339160.97
+NF-100060,2025-04-30,107,Rede Super Obra,Varejo,CIF,10,Truck,9782.4,80535.95
+NF-100061,2025-03-12,102,Indústria Química Delta,Químico,CIF,6,Carreta 5 Eixos,19209.0,143439.87
+NF-100062,2025-05-29,107,Rede Super Obra,Varejo,CIF,10,Toco,3865.8,49113.31
+NF-100063,2025-09-09,103,Distribuidora Alfa Sul,Atacado,FOB,7,Carreta LS,24357.6,396496.77
+NF-100064,2025-01-09,108,Cerâmica Imperial,Construção Civil,FOB,12,Carreta 5 Eixos,14690.1,152730.62
+NF-100065,2025-06-03,102,Indústria Química Delta,Químico,CIF,8,Toco,3584.1,52273.69
+NF-100066,2025-12-26,106,Metalúrgica Brava,Industrial,CIF,11,Carreta 5 Eixos,25933.6,401790.81
+NF-100067,2025-12-17,104,Materiais Prime Ltda,Construção Civil,CIF,12,Carreta LS,19288.4,288133.31
+NF-100068,2025-12-18,108,Cerâmica Imperial,Construção Civil,FOB,12,Truck,13556.1,152277.35
+NF-100069,2025-06-12,102,Indústria Química Delta,Químico,CIF,1,Truck,6661.3,51670.01
+NF-100070,2025-09-28,104,Materiais Prime Ltda,Construção Civil,CIF,10,Toco,3445.8,47041.46
+NF-100071,2025-10-05,106,Metalúrgica Brava,Industrial,CIF,11,Carreta 5 Eixos,15550.9,253588.26
+NF-100072,2025-06-13,101,Construtora Horizonte,Construção Civil,CIF,4,Carreta LS,17581.6,131428.32
+NF-100073,2025-08-21,107,Rede Super Obra,Varejo,CIF,5,Toco,4528.1,81379.78
+NF-100074,2025-03-22,103,Distribuidora Alfa Sul,Atacado,FOB,2,Truck,6798.4,59980.64
+NF-100075,2025-06-14,108,Cerâmica Imperial,Construção Civil,FOB,12,Carreta 5 Eixos,19889.7,194366.53
+NF-100076,2025-12-26,102,Indústria Química Delta,Químico,CIF,8,Carreta 5 Eixos,16434.2,152440.0
+NF-100077,2025-01-23,103,Distribuidora Alfa Sul,Atacado,FOB,10,Carreta 5 Eixos,18423.3,220655.11
+NF-100078,2025-03-04,103,Distribuidora Alfa Sul,Atacado,FOB,2,Carreta 5 Eixos,25821.1,320089.17
+NF-100079,2025-04-18,101,Construtora Horizonte,Construção Civil,CIF,3,Toco,4147.3,51571.72
+NF-100080,2025-10-11,108,Cerâmica Imperial,Construção Civil,FOB,9,Truck,8541.4,94232.54
+NF-100081,2025-03-01,101,Construtora Horizonte,Construção Civil,CIF,7,Truck,8771.6,100524.82
+NF-100082,2025-11-30,107,Rede Super Obra,Varejo,CIF,9,Truck,8754.1,150565.47
+NF-100083,2025-08-09,103,Distribuidora Alfa Sul,Atacado,FOB,2,Carreta LS,14557.0,126146.63
+NF-100084,2025-02-02,102,Indústria Química Delta,Químico,CIF,8,Carreta 5 Eixos,12217.8,199318.12
+NF-100085,2025-04-17,102,Indústria Química Delta,Químico,CIF,12,Truck,10777.4,192090.66
+NF-100086,2025-02-11,103,Distribuidora Alfa Sul,Atacado,FOB,3,Truck,8656.9,64045.88
+NF-100087,2025-08-29,107,Rede Super Obra,Varejo,CIF,9,Carreta 5 Eixos,16688.5,279285.78
+NF-100088,2025-01-22,107,Rede Super Obra,Varejo,CIF,7,Carreta LS,14468.0,96800.58
+NF-100089,2025-03-02,102,Indústria Química Delta,Químico,CIF,4,Toco,4590.7,45400.58
+NF-100090,2025-02-27,107,Rede Super Obra,Varejo,CIF,11,Truck,10831.9,139360.19
+NF-100091,2025-04-08,106,Metalúrgica Brava,Industrial,CIF,12,Truck,10118.2,67219.29
+NF-100092,2025-08-28,102,Indústria Química Delta,Químico,CIF,9,Toco,5757.7,49240.31
+NF-100093,2025-05-06,108,Cerâmica Imperial,Construção Civil,FOB,9,Carreta LS,20828.7,259228.25
+NF-100094,2025-10-12,106,Metalúrgica Brava,Industrial,CIF,11,Carreta 5 Eixos,13579.0,120181.89
+NF-100095,2025-12-06,106,Metalúrgica Brava,Industrial,CIF,5,Truck,10816.9,142581.65
+NF-100096,2025-01-25,103,Distribuidora Alfa Sul,Atacado,FOB,5,Truck,7272.8,60895.32
+NF-100097,2025-03-14,104,Materiais Prime Ltda,Construção Civil,CIF,10,Carreta LS,19116.8,168686.89
+NF-100098,2025-02-16,101,Construtora Horizonte,Construção Civil,CIF,6,Carreta LS,25466.7,310651.09
+NF-100099,2025-04-21,107,Rede Super Obra,Varejo,CIF,11,Carreta LS,31060.9,542307.47
+NF-100100,2025-06-05,107,Rede Super Obra,Varejo,CIF,11,Carreta 5 Eixos,19911.2,167275.59
+NF-100101,2025-07-11,106,Metalúrgica Brava,Industrial,CIF,4,Truck,9304.0,141794.56
+NF-100102,2025-09-23,104,Materiais Prime Ltda,Construção Civil,CIF,4,Carreta 5 Eixos,14718.5,165671.9
+NF-100103,2025-07-29,106,Metalúrgica Brava,Industrial,CIF,5,Truck,8143.2,75855.21
+NF-100104,2025-04-30,103,Distribuidora Alfa Sul,Atacado,FOB,6,Truck,10281.3,118208.99
+NF-100105,2025-11-01,102,Indústria Química Delta,Químico,CIF,2,Carreta 5 Eixos,15122.4,142326.33
+NF-100106,2025-12-01,101,Construtora Horizonte,Construção Civil,CIF,6,Truck,10246.6,88666.37
+NF-100107,2025-09-06,105,AgroFertil Norte,Agronegócio,FOB,1,Truck,12194.9,166596.37
+NF-100108,2025-04-15,107,Rede Super Obra,Varejo,CIF,1,Carreta LS,19164.0,138243.84
+NF-100109,2025-07-01,102,Indústria Química Delta,Químico,CIF,12,Truck,11688.3,137952.84
+NF-100110,2025-07-11,105,AgroFertil Norte,Agronegócio,FOB,3,Carreta 5 Eixos,24256.4,168895.32
+NF-100111,2025-06-15,107,Rede Super Obra,Varejo,CIF,8,Truck,13330.7,142809.9
+NF-100112,2025-08-04,106,Metalúrgica Brava,Industrial,CIF,11,Truck,11101.3,115866.13
+NF-100113,2025-04-29,102,Indústria Química Delta,Químico,CIF,8,Carreta 5 Eixos,12432.9,127502.98
+NF-100114,2025-11-30,102,Indústria Química Delta,Químico,CIF,2,Truck,7328.8,71532.67
+NF-100115,2025-07-19,107,Rede Super Obra,Varejo,CIF,12,Carreta 5 Eixos,15800.6,216357.6
+NF-100116,2025-07-18,105,AgroFertil Norte,Agronegócio,FOB,5,Carreta LS,24749.5,287226.44
+NF-100117,2025-06-11,107,Rede Super Obra,Varejo,CIF,5,Truck,13072.0,223852.21
+NF-100118,2025-02-08,106,Metalúrgica Brava,Industrial,CIF,6,Truck,11084.6,108930.38
+NF-100119,2025-08-28,103,Distribuidora Alfa Sul,Atacado,FOB,11,Toco,2723.9,28234.57
+NF-100120,2025-02-12,104,Materiais Prime Ltda,Construção Civil,CIF,12,Toco,3189.6,36240.89
+NF-100121,2025-12-09,105,AgroFertil Norte,Agronegócio,FOB,10,Truck,12865.6,181787.23
+NF-100122,2025-07-04,102,Indústria Química Delta,Químico,CIF,7,Carreta 5 Eixos,21489.9,384851.51
+NF-100123,2025-04-19,102,Indústria Química Delta,Químico,CIF,6,Toco,4837.8,51103.54
+NF-100124,2025-03-27,106,Metalúrgica Brava,Industrial,CIF,10,Truck,12926.3,105413.33
+NF-100125,2025-07-06,102,Indústria Química Delta,Químico,CIF,1,Truck,12047.7,83136.85
+NF-100126,2025-01-24,103,Distribuidora Alfa Sul,Atacado,FOB,10,Truck,12378.5,93664.33
+NF-100127,2025-03-15,105,AgroFertil Norte,Agronegócio,FOB,10,Truck,9029.9,81455.8
+NF-100128,2025-05-04,102,Indústria Química Delta,Químico,CIF,3,Carreta 5 Eixos,17852.6,319373.5
+NF-100129,2025-03-09,108,Cerâmica Imperial,Construção Civil,FOB,12,Carreta LS,17661.4,159644.5
+NF-100130,2025-09-30,104,Materiais Prime Ltda,Construção Civil,CIF,10,Carreta 5 Eixos,12530.3,88573.94
+NF-100131,2025-04-05,101,Construtora Horizonte,Construção Civil,CIF,10,Carreta 5 Eixos,17664.6,169810.03
+NF-100132,2025-11-05,103,Distribuidora Alfa Sul,Atacado,FOB,1,Truck,12937.3,180246.91
+NF-100133,2025-11-03,104,Materiais Prime Ltda,Construção Civil,CIF,1,Truck,10646.4,93135.72
+NF-100134,2025-02-08,105,AgroFertil Norte,Agronegócio,FOB,3,Toco,5435.7,55360.26
+NF-100135,2025-12-06,104,Materiais Prime Ltda,Construção Civil,CIF,3,Carreta LS,30167.1,230719.71
+NF-100136,2025-03-14,108,Cerâmica Imperial,Construção Civil,FOB,10,Carreta 5 Eixos,19677.9,353450.27
+NF-100137,2025-02-01,108,Cerâmica Imperial,Construção Civil,FOB,10,Toco,5812.1,71107.29
+NF-100138,2025-10-18,104,Materiais Prime Ltda,Construção Civil,CIF,2,Truck,7733.6,59454.06
+NF-100139,2025-10-20,104,Materiais Prime Ltda,Construção Civil,CIF,12,Carreta LS,21039.7,216425.26
+NF-100140,2025-05-08,103,Distribuidora Alfa Sul,Atacado,FOB,4,Truck,9109.2,69123.86
+NF-100141,2025-10-12,107,Rede Super Obra,Varejo,CIF,10,Truck,12434.8,213459.58
+NF-100142,2025-11-06,101,Construtora Horizonte,Construção Civil,CIF,12,Carreta 5 Eixos,12216.1,84819.23
+NF-100143,2025-02-25,102,Indústria Química Delta,Químico,CIF,6,Truck,6340.6,98573.96
+NF-100144,2025-01-22,106,Metalúrgica Brava,Industrial,CIF,2,Carreta 5 Eixos,19256.2,243968.57
+NF-100145,2025-07-31,101,Construtora Horizonte,Construção Civil,CIF,2,Carreta 5 Eixos,19044.0,247391.38
+NF-100146,2025-11-18,102,Indústria Química Delta,Químico,CIF,11,Truck,8554.2,141613.45
+NF-100147,2025-07-31,106,Metalúrgica Brava,Industrial,CIF,9,Truck,10890.9,75812.56
+NF-100148,2025-07-29,104,Materiais Prime Ltda,Construção Civil,CIF,5,Toco,5712.5,63736.83
+NF-100149,2025-11-19,103,Distribuidora Alfa Sul,Atacado,FOB,6,Truck,6566.4,83051.23
+NF-100150,2025-05-22,103,Distribuidora Alfa Sul,Atacado,FOB,12,Carreta 5 Eixos,13831.5,99420.54
+NF-100151,2025-09-16,107,Rede Super Obra,Varejo,CIF,6,Toco,5780.6,58225.23
+NF-100152,2025-09-03,102,Indústria Química Delta,Químico,CIF,9,Carreta 5 Eixos,26115.1,422667.11
+NF-100153,2025-03-20,104,Materiais Prime Ltda,Construção Civil,CIF,9,Truck,9686.5,105998.66
+NF-100154,2025-07-27,106,Metalúrgica Brava,Industrial,CIF,6,Carreta LS,24783.3,171116.88
+NF-100155,2025-05-20,106,Metalúrgica Brava,Industrial,CIF,12,Carreta LS,18408.7,130054.76
+NF-100156,2025-05-13,103,Distribuidora Alfa Sul,Atacado,FOB,7,Carreta 5 Eixos,15038.7,236208.52
+NF-100157,2025-02-10,104,Materiais Prime Ltda,Construção Civil,CIF,3,Truck,13317.0,144496.95
+NF-100158,2025-03-05,102,Indústria Química Delta,Químico,CIF,6,Truck,11656.5,98404.64
+NF-100159,2025-01-12,108,Cerâmica Imperial,Construção Civil,FOB,6,Carreta LS,22647.3,271685.75
+NF-100160,2025-09-20,105,AgroFertil Norte,Agronegócio,FOB,1,Carreta LS,22354.3,375835.84
+NF-100161,2025-09-30,108,Cerâmica Imperial,Construção Civil,FOB,6,Carreta 5 Eixos,24402.6,335712.73
+NF-100162,2025-09-15,105,AgroFertil Norte,Agronegócio,FOB,6,Carreta 5 Eixos,19387.5,290242.32
+NF-100163,2025-05-22,103,Distribuidora Alfa Sul,Atacado,FOB,8,Carreta 5 Eixos,24953.0,240415.79
+NF-100164,2025-05-25,103,Distribuidora Alfa Sul,Atacado,FOB,7,Carreta LS,27298.9,399759.96
+NF-100165,2025-05-23,102,Indústria Química Delta,Químico,CIF,4,Toco,4449.8,65001.9
+NF-100166,2025-02-09,102,Indústria Química Delta,Químico,CIF,6,Carreta 5 Eixos,15595.2,166078.3
+NF-100167,2025-11-29,102,Indústria Química Delta,Químico,CIF,4,Truck,7271.2,83956.54
+NF-100168,2025-01-22,103,Distribuidora Alfa Sul,Atacado,FOB,6,Carreta 5 Eixos,24559.2,441735.05
+NF-100169,2025-05-11,107,Rede Super Obra,Varejo,CIF,1,Toco,4217.5,51388.62
+NF-100170,2025-12-28,106,Metalúrgica Brava,Industrial,CIF,3,Carreta 5 Eixos,24282.5,435639.67
+NF-100171,2025-10-28,106,Metalúrgica Brava,Industrial,CIF,12,Truck,10433.0,103364.38
+NF-100172,2025-10-07,101,Construtora Horizonte,Construção Civil,CIF,11,Carreta 5 Eixos,14896.4,126884.79
+NF-100173,2025-12-31,104,Materiais Prime Ltda,Construção Civil,CIF,3,Truck,13456.7,128415.57
+NF-100174,2025-08-11,105,AgroFertil Norte,Agronegócio,FOB,5,Carreta 5 Eixos,15199.1,99546.76
+NF-100175,2025-11-24,106,Metalúrgica Brava,Industrial,CIF,10,Toco,3956.8,59713.54
+NF-100176,2025-06-08,106,Metalúrgica Brava,Industrial,CIF,11,Carreta 5 Eixos,22029.7,392224.54
+NF-100177,2025-12-29,101,Construtora Horizonte,Construção Civil,CIF,10,Toco,4189.0,36890.3
+NF-100178,2025-03-19,105,AgroFertil Norte,Agronegócio,FOB,10,Truck,8334.1,78585.36
+NF-100179,2025-05-28,106,Metalúrgica Brava,Industrial,CIF,5,Toco,3215.0,44532.18
+NF-100180,2025-01-27,105,AgroFertil Norte,Agronegócio,FOB,1,Carreta LS,19586.4,266718.55
+NF-100181,2025-12-22,101,Construtora Horizonte,Construção Civil,CIF,11,Truck,11826.2,188460.18
+NF-100182,2025-09-03,105,AgroFertil Norte,Agronegócio,FOB,7,Truck,12138.7,206373.29
+NF-100183,2025-10-18,103,Distribuidora Alfa Sul,Atacado,FOB,10,Carreta LS,26642.3,454394.82
+NF-100184,2025-08-07,105,AgroFertil Norte,Agronegócio,FOB,11,Truck,12145.4,132409.23
+NF-100185,2025-04-18,108,Cerâmica Imperial,Construção Civil,FOB,10,Toco,3400.1,49937.46
+NF-100186,2025-10-26,107,Rede Super Obra,Varejo,CIF,1,Truck,13313.0,94324.32
+NF-100187,2025-04-19,105,AgroFertil Norte,Agronegócio,FOB,7,Carreta 5 Eixos,15666.0,143400.02
+NF-100188,2025-05-16,108,Cerâmica Imperial,Construção Civil,FOB,7,Truck,9635.5,133596.7
+NF-100189,2025-12-21,102,Indústria Química Delta,Químico,CIF,2,Carreta LS,29713.1,508148.13
+NF-100190,2025-03-10,104,Materiais Prime Ltda,Construção Civil,CIF,1,Carreta LS,15656.0,125627.41
+NF-100191,2025-04-23,104,Materiais Prime Ltda,Construção Civil,CIF,7,Carreta 5 Eixos,18552.2,194422.12
+NF-100192,2025-06-04,107,Rede Super Obra,Varejo,CIF,3,Carreta 5 Eixos,16875.2,242826.93
+NF-100193,2025-06-15,106,Metalúrgica Brava,Industrial,CIF,11,Truck,10520.7,103451.01
+NF-100194,2025-12-04,103,Distribuidora Alfa Sul,Atacado,FOB,9,Carreta 5 Eixos,21917.8,161135.53
+NF-100195,2025-05-01,107,Rede Super Obra,Varejo,CIF,9,Truck,12456.7,159155.27
+NF-100196,2025-12-06,108,Cerâmica Imperial,Construção Civil,FOB,7,Carreta 5 Eixos,22703.8,166334.37
+NF-100197,2025-07-23,108,Cerâmica Imperial,Construção Civil,FOB,12,Truck,7642.2,68738.04
+NF-100198,2025-07-16,106,Metalúrgica Brava,Industrial,CIF,1,Carreta 5 Eixos,14357.8,248711.23
+NF-100199,2025-04-23,103,Distribuidora Alfa Sul,Atacado,FOB,10,Truck,13021.0,159538.64
+NF-100200,2025-05-08,106,Metalúrgica Brava,Industrial,CIF,4,Carreta 5 Eixos,26367.3,471663.48
+NF-100201,2025-04-28,104,Materiais Prime Ltda,Construção Civil,CIF,7,Carreta 5 Eixos,16488.8,190574.32
+NF-100202,2025-08-21,101,Construtora Horizonte,Construção Civil,CIF,7,Truck,11024.1,123422.68
+NF-100203,2025-07-14,108,Cerâmica Imperial,Construção Civil,FOB,6,Truck,11934.3,153603.78
+NF-100204,2025-11-22,106,Metalúrgica Brava,Industrial,CIF,1,Toco,4549.9,30711.0
+NF-100205,2025-05-20,104,Materiais Prime Ltda,Construção Civil,CIF,10,Carreta LS,14586.8,124774.73
+NF-100206,2025-02-21,102,Indústria Química Delta,Químico,CIF,8,Carreta LS,22779.3,226725.27
+NF-100207,2025-02-08,104,Materiais Prime Ltda,Construção Civil,CIF,9,Toco,4096.6,56967.76
+NF-100208,2025-01-17,107,Rede Super Obra,Varejo,CIF,6,Carreta 5 Eixos,15664.1,109481.81
+NF-100209,2025-02-20,105,AgroFertil Norte,Agronegócio,FOB,12,Truck,13197.4,88493.86
+NF-100210,2025-03-13,102,Indústria Química Delta,Químico,CIF,12,Carreta 5 Eixos,13268.4,215911.04
+NF-100211,2025-07-03,106,Metalúrgica Brava,Industrial,CIF,9,Toco,5020.7,81652.91
+NF-100212,2025-02-17,101,Construtora Horizonte,Construção Civil,CIF,5,Toco,3398.3,40219.24
+NF-100213,2025-10-14,105,AgroFertil Norte,Agronegócio,FOB,8,Carreta LS,18773.9,271633.1
+NF-100214,2025-06-01,107,Rede Super Obra,Varejo,CIF,10,Truck,8786.0,142557.62
+NF-100215,2025-04-02,102,Indústria Química Delta,Químico,CIF,2,Carreta LS,22697.9,184507.78
+NF-100216,2025-06-15,102,Indústria Química Delta,Químico,CIF,6,Truck,10172.3,98832.21
+NF-100217,2025-10-05,104,Materiais Prime Ltda,Construção Civil,CIF,1,Truck,9687.6,106871.93
+NF-100218,2025-08-19,107,Rede Super Obra,Varejo,CIF,5,Truck,7044.1,109200.71
+NF-100219,2025-07-03,103,Distribuidora Alfa Sul,Atacado,FOB,12,Carreta LS,15118.2,175624.87
+NF-100220,2025-03-11,101,Construtora Horizonte,Construção Civil,CIF,6,Carreta 5 Eixos,16785.0,201716.81
+NF-100221,2025-10-15,101,Construtora Horizonte,Construção Civil,CIF,2,Truck,13201.4,162083.48
+NF-100222,2025-05-31,107,Rede Super Obra,Varejo,CIF,5,Truck,13545.8,117097.45
+NF-100223,2025-09-18,104,Materiais Prime Ltda,Construção Civil,CIF,3,Carreta 5 Eixos,15920.3,168516.46
+NF-100224,2025-02-06,101,Construtora Horizonte,Construção Civil,CIF,7,Truck,12978.7,135503.84
+NF-100225,2025-09-05,103,Distribuidora Alfa Sul,Atacado,FOB,2,Carreta 5 Eixos,25557.1,344384.97
+NF-100226,2025-07-12,101,Construtora Horizonte,Construção Civil,CIF,7,Truck,7620.1,103258.13
+NF-100227,2025-12-11,107,Rede Super Obra,Varejo,CIF,3,Truck,6543.5,63554.27
+NF-100228,2025-05-05,103,Distribuidora Alfa Sul,Atacado,FOB,2,Toco,3342.7,50813.95
+NF-100229,2025-01-25,106,Metalúrgica Brava,Industrial,CIF,11,Carreta LS,21766.6,333444.05
+NF-100230,2025-06-12,101,Construtora Horizonte,Construção Civil,CIF,2,Carreta 5 Eixos,12639.1,194100.55
+NF-100231,2025-12-24,107,Rede Super Obra,Varejo,CIF,1,Truck,8267.9,91082.93
+NF-100232,2025-12-01,107,Rede Super Obra,Varejo,CIF,4,Truck,9399.7,88919.11
+NF-100233,2025-07-21,104,Materiais Prime Ltda,Construção Civil,CIF,10,Truck,13495.7,209511.34
+NF-100234,2025-04-21,103,Distribuidora Alfa Sul,Atacado,FOB,4,Carreta LS,16353.6,212341.97
+NF-100235,2025-01-05,105,AgroFertil Norte,Agronegócio,FOB,7,Truck,11218.9,88234.29
+NF-100236,2025-05-02,104,Materiais Prime Ltda,Construção Civil,CIF,6,Toco,3031.2,54553.42
+NF-100237,2025-12-03,108,Cerâmica Imperial,Construção Civil,FOB,2,Carreta LS,30469.5,308328.51
+NF-100238,2025-07-21,107,Rede Super Obra,Varejo,CIF,4,Carreta 5 Eixos,13111.0,91064.29
+NF-100239,2025-10-19,108,Cerâmica Imperial,Construção Civil,FOB,9,Carreta LS,16714.5,170184.55
+NF-100240,2025-06-21,105,AgroFertil Norte,Agronegócio,FOB,4,Truck,7761.4,73824.95
+NF-100241,2025-12-31,101,Construtora Horizonte,Construção Civil,CIF,5,Carreta 5 Eixos,25976.4,324776.99
+NF-100242,2025-07-16,107,Rede Super Obra,Varejo,CIF,6,Toco,4487.2,35697.85
+NF-100243,2025-12-05,104,Materiais Prime Ltda,Construção Civil,CIF,10,Carreta 5 Eixos,24586.2,170110.62
+NF-100244,2025-06-28,101,Construtora Horizonte,Construção Civil,CIF,3,Truck,11522.0,101971.25
+NF-100245,2025-04-11,102,Indústria Química Delta,Químico,CIF,12,Carreta 5 Eixos,20886.6,209654.0
+NF-100246,2025-11-25,108,Cerâmica Imperial,Construção Civil,FOB,9,Carreta LS,27230.3,324690.34
+NF-100247,2025-07-24,103,Distribuidora Alfa Sul,Atacado,FOB,8,Carreta LS,31275.4,231611.47
+NF-100248,2025-04-11,101,Construtora Horizonte,Construção Civil,CIF,10,Truck,13120.8,90203.05
+NF-100249,2025-05-26,103,Distribuidora Alfa Sul,Atacado,FOB,3,Toco,4524.2,55317.3
+NF-100250,2025-09-26,101,Construtora Horizonte,Construção Civil,CIF,9,Carreta LS,20667.9,269283.61
+NF-100251,2025-12-13,101,Construtora Horizonte,Construção Civil,CIF,9,Toco,5442.9,87677.48
+NF-100252,2025-09-26,104,Materiais Prime Ltda,Construção Civil,CIF,7,Truck,12202.8,147926.37
+NF-100253,2025-12-11,103,Distribuidora Alfa Sul,Atacado,FOB,6,Carreta LS,25682.0,369306.34
+NF-100254,2025-04-07,104,Materiais Prime Ltda,Construção Civil,CIF,4,Truck,8161.3,87309.94
+NF-100255,2025-06-14,108,Cerâmica Imperial,Construção Civil,FOB,11,Truck,7417.5,48948.81
+NF-100256,2025-05-03,101,Construtora Horizonte,Construção Civil,CIF,1,Carreta 5 Eixos,22969.4,244184.26
+NF-100257,2025-05-25,105,AgroFertil Norte,Agronegócio,FOB,2,Carreta 5 Eixos,20685.1,322917.47
+NF-100258,2025-09-30,107,Rede Super Obra,Varejo,CIF,4,Carreta LS,25965.0,459782.76
+NF-100259,2025-05-23,108,Cerâmica Imperial,Construção Civil,FOB,7,Toco,5662.0,44866.83
+NF-100260,2025-12-05,101,Construtora Horizonte,Construção Civil,CIF,1,Carreta 5 Eixos,21188.6,322268.4
+NF-100261,2025-03-11,101,Construtora Horizonte,Construção Civil,CIF,8,Carreta 5 Eixos,18405.3,279675.7
+NF-100262,2025-01-22,104,Materiais Prime Ltda,Construção Civil,CIF,5,Carreta 5 Eixos,20524.1,288555.31
+NF-100263,2025-12-12,101,Construtora Horizonte,Construção Civil,CIF,8,Toco,3568.6,44839.81
+NF-100264,2025-01-06,108,Cerâmica Imperial,Construção Civil,FOB,10,Carreta 5 Eixos,20612.4,214241.2
+NF-100265,2025-04-07,103,Distribuidora Alfa Sul,Atacado,FOB,1,Toco,3313.8,35768.86
+NF-100266,2025-11-09,107,Rede Super Obra,Varejo,CIF,10,Carreta 5 Eixos,13735.8,185427.63
+NF-100267,2025-12-28,106,Metalúrgica Brava,Industrial,CIF,3,Carreta 5 Eixos,19285.0,132865.83
+NF-100268,2025-11-05,105,AgroFertil Norte,Agronegócio,FOB,12,Carreta LS,23429.8,325361.44
+NF-100269,2025-09-14,103,Distribuidora Alfa Sul,Atacado,FOB,11,Toco,3420.9,43818.52
+NF-100270,2025-10-09,103,Distribuidora Alfa Sul,Atacado,FOB,11,Toco,5604.7,94599.68
+NF-100271,2025-07-12,101,Construtora Horizonte,Construção Civil,CIF,12,Carreta 5 Eixos,23332.8,252898.18
+NF-100272,2025-07-09,107,Rede Super Obra,Varejo,CIF,3,Truck,9084.6,160381.5
+NF-100273,2025-03-30,101,Construtora Horizonte,Construção Civil,CIF,8,Carreta LS,19237.3,278303.58
+NF-100274,2025-10-25,105,AgroFertil Norte,Agronegócio,FOB,9,Carreta 5 Eixos,19542.2,262751.99
+NF-100275,2025-01-30,104,Materiais Prime Ltda,Construção Civil,CIF,1,Carreta 5 Eixos,22896.9,366531.53
+NF-100276,2025-12-06,102,Indústria Química Delta,Químico,CIF,12,Toco,5359.1,39563.64
+NF-100277,2025-03-16,102,Indústria Química Delta,Químico,CIF,6,Truck,11996.0,201184.9
+NF-100278,2025-07-01,103,Distribuidora Alfa Sul,Atacado,FOB,5,Carreta LS,30523.3,342741.15
+NF-100279,2025-02-07,104,Materiais Prime Ltda,Construção Civil,CIF,8,Truck,11242.1,118481.21
+NF-100280,2025-02-19,103,Distribuidora Alfa Sul,Atacado,FOB,3,Carreta LS,28359.2,478553.59
+NF-100281,2025-02-24,106,Metalúrgica Brava,Industrial,CIF,7,Truck,8441.1,78292.17
+NF-100282,2025-09-13,102,Indústria Química Delta,Químico,CIF,6,Truck,7852.8,125360.23
+NF-100283,2025-04-15,103,Distribuidora Alfa Sul,Atacado,FOB,4,Carreta LS,26770.8,419916.68
+NF-100284,2025-03-27,104,Materiais Prime Ltda,Construção Civil,CIF,9,Truck,13178.0,145431.07
+NF-100285,2025-09-09,108,Cerâmica Imperial,Construção Civil,FOB,5,Truck,9947.7,156844.34
+NF-100286,2025-07-26,103,Distribuidora Alfa Sul,Atacado,FOB,5,Truck,10618.4,130195.46
+NF-100287,2025-08-27,105,AgroFertil Norte,Agronegócio,FOB,11,Toco,4552.9,44532.32
+NF-100288,2025-06-27,102,Indústria Química Delta,Químico,CIF,12,Truck,12798.0,228442.54
+NF-100289,2025-12-08,107,Rede Super Obra,Varejo,CIF,9,Truck,9178.0,145392.51
+NF-100290,2025-05-09,105,AgroFertil Norte,Agronegócio,FOB,8,Carreta LS,18593.5,174243.58
+NF-100291,2025-07-11,104,Materiais Prime Ltda,Construção Civil,CIF,1,Carreta 5 Eixos,19480.9,307518.57
+NF-100292,2025-11-04,103,Distribuidora Alfa Sul,Atacado,FOB,2,Truck,12925.4,84417.51
+NF-100293,2025-08-05,107,Rede Super Obra,Varejo,CIF,3,Truck,11543.7,151405.92
+NF-100294,2025-11-11,104,Materiais Prime Ltda,Construção Civil,CIF,10,Truck,7685.0,93878.4
+NF-100295,2025-02-09,105,AgroFertil Norte,Agronegócio,FOB,11,Carreta 5 Eixos,24595.2,357415.68
+NF-100296,2025-08-12,105,AgroFertil Norte,Agronegócio,FOB,4,Toco,5704.5,66289.44
+NF-100297,2025-04-20,102,Indústria Química Delta,Químico,CIF,11,Toco,5098.0,53933.48
+NF-100298,2025-06-23,107,Rede Super Obra,Varejo,CIF,2,Carreta 5 Eixos,17178.7,154458.58
+NF-100299,2025-06-15,105,AgroFertil Norte,Agronegócio,FOB,11,Toco,5052.7,90277.32
+NF-100300,2025-10-02,103,Distribuidora Alfa Sul,Atacado,FOB,12,Truck,6754.9,90193.9
+NF-100301,2025-10-19,108,Cerâmica Imperial,Construção Civil,FOB,2,Toco,5476.9,79279.84
+NF-100302,2025-10-07,103,Distribuidora Alfa Sul,Atacado,FOB,6,Carreta LS,19281.2,275917.28
+NF-100303,2025-01-21,102,Indústria Química Delta,Químico,CIF,3,Carreta 5 Eixos,22687.2,205375.23
+NF-100304,2025-05-09,108,Cerâmica Imperial,Construção Civil,FOB,8,Truck,9058.1,63634.21
+NF-100305,2025-05-16,108,Cerâmica Imperial,Construção Civil,FOB,3,Toco,5140.7,55670.69
+NF-100306,2025-07-15,103,Distribuidora Alfa Sul,Atacado,FOB,12,Carreta 5 Eixos,18327.4,276736.08
+NF-100307,2025-07-11,104,Materiais Prime Ltda,Construção Civil,CIF,5,Toco,4005.2,51686.06
+NF-100308,2025-06-08,108,Cerâmica Imperial,Construção Civil,FOB,2,Truck,8337.3,92669.28
+NF-100309,2025-04-25,103,Distribuidora Alfa Sul,Atacado,FOB,4,Truck,7945.9,53862.38
+NF-100310,2025-08-24,105,AgroFertil Norte,Agronegócio,FOB,12,Toco,5798.9,51297.95
+NF-100311,2025-04-23,104,Materiais Prime Ltda,Construção Civil,CIF,12,Truck,11113.9,195948.36
+NF-100312,2025-11-15,105,AgroFertil Norte,Agronegócio,FOB,7,Carreta 5 Eixos,18678.9,154704.81
+NF-100313,2025-10-12,105,AgroFertil Norte,Agronegócio,FOB,1,Toco,4843.8,34826.41
+NF-100314,2025-05-05,105,AgroFertil Norte,Agronegócio,FOB,8,Truck,10478.5,174382.49
+NF-100315,2025-11-30,106,Metalúrgica Brava,Industrial,CIF,1,Carreta LS,18173.3,288429.78
+NF-100316,2025-07-16,101,Construtora Horizonte,Construção Civil,CIF,12,Carreta LS,17004.7,262415.17
+NF-100317,2025-09-09,105,AgroFertil Norte,Agronegócio,FOB,1,Truck,13082.0,204975.52
+NF-100318,2025-11-02,102,Indústria Química Delta,Químico,CIF,7,Toco,4191.8,58619.56
+NF-100319,2025-03-12,106,Metalúrgica Brava,Industrial,CIF,9,Carreta 5 Eixos,24672.7,334474.53
+NF-100320,2025-09-30,104,Materiais Prime Ltda,Construção Civil,CIF,1,Truck,7489.7,101258.38
+NF-100321,2025-01-19,107,Rede Super Obra,Varejo,CIF,8,Truck,13566.0,103480.34
+NF-100322,2025-05-25,106,Metalúrgica Brava,Industrial,CIF,8,Toco,2952.8,44689.5
+NF-100323,2025-07-12,108,Cerâmica Imperial,Construção Civil,FOB,9,Carreta LS,15952.9,163531.11
+NF-100324,2025-02-11,102,Indústria Química Delta,Químico,CIF,4,Toco,3548.8,58151.78
+NF-100325,2025-05-16,104,Materiais Prime Ltda,Construção Civil,CIF,3,Carreta LS,26375.4,358825.14
+NF-100326,2025-03-28,106,Metalúrgica Brava,Industrial,CIF,10,Truck,11861.4,210150.2
+NF-100327,2025-03-17,104,Materiais Prime Ltda,Construção Civil,CIF,2,Carreta 5 Eixos,23352.4,316844.7
+NF-100328,2025-07-04,102,Indústria Química Delta,Químico,CIF,8,Truck,8114.0,135116.82
+NF-100329,2025-02-22,101,Construtora Horizonte,Construção Civil,CIF,6,Toco,5765.6,91565.12
+NF-100330,2025-01-03,101,Construtora Horizonte,Construção Civil,CIF,8,Truck,7946.9,62064.76
+NF-100331,2025-12-06,104,Materiais Prime Ltda,Construção Civil,CIF,6,Truck,13119.6,217266.69
+NF-100332,2025-04-07,103,Distribuidora Alfa Sul,Atacado,FOB,5,Truck,7561.0,132029.0
+NF-100333,2025-01-22,105,AgroFertil Norte,Agronegócio,FOB,4,Carreta 5 Eixos,14821.6,256170.79
+NF-100334,2025-01-02,104,Materiais Prime Ltda,Construção Civil,CIF,8,Toco,4841.2,46533.73
+NF-100335,2025-10-16,101,Construtora Horizonte,Construção Civil,CIF,3,Toco,4422.7,35302.39
+NF-100336,2025-07-17,106,Metalúrgica Brava,Industrial,CIF,1,Carreta 5 Eixos,23040.2,373139.95
+NF-100337,2025-08-06,104,Materiais Prime Ltda,Construção Civil,CIF,12,Toco,5329.9,73841.43
+NF-100338,2025-05-03,102,Indústria Química Delta,Químico,CIF,8,Truck,7218.5,62372.14
+NF-100339,2025-06-20,107,Rede Super Obra,Varejo,CIF,12,Carreta LS,16818.0,247588.36
+NF-100340,2025-07-17,107,Rede Super Obra,Varejo,CIF,8,Carreta LS,25796.9,378537.46
+NF-100341,2025-01-14,105,AgroFertil Norte,Agronegócio,FOB,12,Truck,9947.0,84533.93
+NF-100342,2025-02-22,105,AgroFertil Norte,Agronegócio,FOB,4,Toco,2785.4,35832.67
+NF-100343,2025-07-31,105,AgroFertil Norte,Agronegócio,FOB,2,Carreta LS,27315.2,467404.03
+NF-100344,2025-03-27,102,Indústria Química Delta,Químico,CIF,2,Toco,3818.4,55613.52
+NF-100345,2025-08-11,107,Rede Super Obra,Varejo,CIF,4,Truck,8334.9,131995.7
+NF-100346,2025-06-20,103,Distribuidora Alfa Sul,Atacado,FOB,8,Truck,9560.0,74466.82
+NF-100347,2025-06-13,102,Indústria Química Delta,Químico,CIF,4,Truck,8689.8,146248.29
+NF-100348,2025-11-18,103,Distribuidora Alfa Sul,Atacado,FOB,5,Carreta 5 Eixos,24734.5,295196.25
+NF-100349,2025-02-02,107,Rede Super Obra,Varejo,CIF,4,Carreta 5 Eixos,12765.0,94616.02
+NF-100350,2025-01-24,104,Materiais Prime Ltda,Construção Civil,CIF,3,Carreta 5 Eixos,25766.6,209020.39
+NF-100351,2025-03-07,104,Materiais Prime Ltda,Construção Civil,CIF,7,Truck,7081.0,100149.15
+NF-100352,2025-11-03,101,Construtora Horizonte,Construção Civil,CIF,8,Truck,6969.1,80031.75
+NF-100353,2025-03-28,101,Construtora Horizonte,Construção Civil,CIF,12,Carreta 5 Eixos,19261.8,231354.64
+NF-100354,2025-11-14,101,Construtora Horizonte,Construção Civil,CIF,9,Toco,2896.8,19678.74
+NF-100355,2025-07-13,107,Rede Super Obra,Varejo,CIF,8,Truck,6774.7,101490.39
+NF-100356,2025-12-21,107,Rede Super Obra,Varejo,CIF,9,Carreta 5 Eixos,20797.6,337733.34
+NF-100357,2025-01-25,104,Materiais Prime Ltda,Construção Civil,CIF,4,Toco,3471.7,37205.89
+NF-100358,2025-11-26,102,Indústria Química Delta,Químico,CIF,5,Carreta 5 Eixos,14405.3,110782.06
+NF-100359,2025-11-19,103,Distribuidora Alfa Sul,Atacado,FOB,5,Toco,3069.2,21316.55
+NF-100360,2025-12-08,105,AgroFertil Norte,Agronegócio,FOB,9,Carreta 5 Eixos,16701.5,175056.21
+NF-100361,2025-08-03,103,Distribuidora Alfa Sul,Atacado,FOB,8,Toco,4102.5,68783.01
+NF-100362,2025-09-22,105,AgroFertil Norte,Agronegócio,FOB,1,Carreta LS,22115.5,386448.13
+NF-100363,2025-07-08,105,AgroFertil Norte,Agronegócio,FOB,9,Truck,13308.4,153733.7
+NF-100364,2025-08-26,102,Indústria Química Delta,Químico,CIF,9,Carreta LS,15668.3,121694.99
+NF-100365,2025-06-10,104,Materiais Prime Ltda,Construção Civil,CIF,11,Carreta LS,28180.1,350358.6
+NF-100366,2025-12-31,105,AgroFertil Norte,Agronegócio,FOB,7,Toco,3652.4,33488.58
+NF-100367,2025-04-14,104,Materiais Prime Ltda,Construção Civil,CIF,5,Carreta 5 Eixos,17911.4,148184.51
+NF-100368,2025-06-06,106,Metalúrgica Brava,Industrial,CIF,7,Carreta 5 Eixos,26239.7,245364.01
+NF-100369,2025-06-10,105,AgroFertil Norte,Agronegócio,FOB,8,Truck,7693.9,53587.76
+NF-100370,2025-09-13,103,Distribuidora Alfa Sul,Atacado,FOB,4,Carreta 5 Eixos,22050.8,285145.19
+NF-100371,2025-04-18,102,Indústria Química Delta,Químico,CIF,11,Toco,5218.1,60990.07
+NF-100372,2025-01-26,104,Materiais Prime Ltda,Construção Civil,CIF,4,Truck,13473.4,155630.44
+NF-100373,2025-09-09,107,Rede Super Obra,Varejo,CIF,10,Carreta LS,30208.6,392391.78
+NF-100374,2025-07-19,102,Indústria Química Delta,Químico,CIF,9,Carreta 5 Eixos,22827.2,203148.87
+NF-100375,2025-07-13,103,Distribuidora Alfa Sul,Atacado,FOB,2,Carreta 5 Eixos,22411.1,341106.91
+NF-100376,2025-05-21,105,AgroFertil Norte,Agronegócio,FOB,8,Carreta 5 Eixos,20265.3,247447.95
+NF-100377,2025-02-15,102,Indústria Química Delta,Químico,CIF,12,Carreta LS,27211.1,367579.45
+NF-100378,2025-08-11,107,Rede Super Obra,Varejo,CIF,2,Truck,10054.3,115340.32
+NF-100379,2025-06-26,108,Cerâmica Imperial,Construção Civil,FOB,1,Truck,7519.7,109854.91
+NF-100380,2025-05-05,106,Metalúrgica Brava,Industrial,CIF,7,Carreta LS,18220.2,187582.06
+NF-100381,2025-03-31,104,Materiais Prime Ltda,Construção Civil,CIF,11,Carreta 5 Eixos,17073.2,212921.59
+NF-100382,2025-07-06,104,Materiais Prime Ltda,Construção Civil,CIF,7,Carreta 5 Eixos,19361.3,327241.27
+NF-100383,2025-01-06,105,AgroFertil Norte,Agronegócio,FOB,11,Truck,11953.7,97006.39
+NF-100384,2025-02-21,104,Materiais Prime Ltda,Construção Civil,CIF,4,Carreta 5 Eixos,13204.8,202112.67
+NF-100385,2025-12-29,101,Construtora Horizonte,Construção Civil,CIF,6,Carreta 5 Eixos,16337.0,257220.37
+NF-100386,2025-06-23,105,AgroFertil Norte,Agronegócio,FOB,11,Carreta LS,30533.7,352378.37
+NF-100387,2025-06-10,107,Rede Super Obra,Varejo,CIF,1,Toco,3483.8,30615.64
+NF-100388,2025-01-06,108,Cerâmica Imperial,Construção Civil,FOB,8,Carreta 5 Eixos,17380.4,144900.26
+NF-100389,2025-09-23,102,Indústria Química Delta,Químico,CIF,11,Carreta 5 Eixos,20172.9,336471.33
+NF-100390,2025-10-03,105,AgroFertil Norte,Agronegócio,FOB,8,Truck,10670.5,76943.24
+NF-100391,2025-09-18,101,Construtora Horizonte,Construção Civil,CIF,10,Toco,2864.7,43522.22
+NF-100392,2025-10-06,108,Cerâmica Imperial,Construção Civil,FOB,3,Truck,7807.4,79268.81
+NF-100393,2025-07-15,102,Indústria Química Delta,Químico,CIF,3,Carreta LS,29494.6,422176.4
+NF-100394,2025-12-20,101,Construtora Horizonte,Construção Civil,CIF,7,Truck,10832.3,107314.83
+NF-100395,2025-12-04,103,Distribuidora Alfa Sul,Atacado,FOB,4,Toco,5046.4,42725.55
+NF-100396,2025-08-06,103,Distribuidora Alfa Sul,Atacado,FOB,12,Carreta 5 Eixos,17608.0,122331.13
+NF-100397,2025-12-28,103,Distribuidora Alfa Sul,Atacado,FOB,4,Toco,2778.8,31804.22
+NF-100398,2025-01-30,106,Metalúrgica Brava,Industrial,CIF,4,Carreta 5 Eixos,18432.6,275442.83
+NF-100399,2025-11-24,104,Materiais Prime Ltda,Construção Civil,CIF,9,Carreta 5 Eixos,25525.3,305407.28
+NF-100400,2025-09-21,107,Rede Super Obra,Varejo,CIF,10,Carreta LS,18621.7,273005.75
+NF-100401,2025-11-26,106,Metalúrgica Brava,Industrial,CIF,12,Truck,11677.5,182772.06
+NF-100402,2025-10-21,101,Construtora Horizonte,Construção Civil,CIF,2,Carreta 5 Eixos,15729.9,260778.77
+NF-100403,2025-10-04,102,Indústria Química Delta,Químico,CIF,10,Truck,8851.1,84165.39
+NF-100404,2025-06-24,104,Materiais Prime Ltda,Construção Civil,CIF,2,Truck,6733.4,104942.34
+NF-100405,2025-08-28,103,Distribuidora Alfa Sul,Atacado,FOB,12,Carreta 5 Eixos,23852.9,372412.67
+NF-100406,2025-02-08,106,Metalúrgica Brava,Industrial,CIF,2,Carreta 5 Eixos,25500.9,232088.08
+NF-100407,2025-12-05,105,AgroFertil Norte,Agronegócio,FOB,9,Truck,8709.8,58946.6
+NF-100408,2025-06-29,106,Metalúrgica Brava,Industrial,CIF,5,Truck,6415.6,56946.42
+NF-100409,2025-06-15,107,Rede Super Obra,Varejo,CIF,8,Carreta LS,27936.9,363995.33
+NF-100410,2025-04-24,108,Cerâmica Imperial,Construção Civil,FOB,6,Truck,11388.9,184168.32
+NF-100411,2025-05-15,103,Distribuidora Alfa Sul,Atacado,FOB,4,Truck,13242.2,181155.49
+NF-100412,2025-04-15,101,Construtora Horizonte,Construção Civil,CIF,6,Carreta 5 Eixos,12721.6,199001.64
+NF-100413,2025-01-26,101,Construtora Horizonte,Construção Civil,CIF,12,Truck,11733.8,171462.12
+NF-100414,2025-12-09,107,Rede Super Obra,Varejo,CIF,5,Carreta 5 Eixos,15296.6,240911.61
+NF-100415,2025-10-23,108,Cerâmica Imperial,Construção Civil,FOB,9,Truck,13343.5,136469.69
+NF-100416,2025-02-21,107,Rede Super Obra,Varejo,CIF,3,Toco,3081.2,55427.58
+NF-100417,2025-10-25,103,Distribuidora Alfa Sul,Atacado,FOB,9,Carreta LS,26490.6,313428.73
+NF-100418,2025-07-06,107,Rede Super Obra,Varejo,CIF,8,Truck,10181.9,174447.72
+NF-100419,2025-07-19,104,Materiais Prime Ltda,Construção Civil,CIF,2,Carreta 5 Eixos,22236.7,280159.47
+NF-100420,2025-07-12,106,Metalúrgica Brava,Industrial,CIF,10,Truck,9821.0,161579.67
+NF-100421,2025-12-03,104,Materiais Prime Ltda,Construção Civil,CIF,8,Truck,7916.4,130372.69
+NF-100422,2025-04-01,106,Metalúrgica Brava,Industrial,CIF,10,Toco,5593.6,70543.26
+NF-100423,2025-01-26,104,Materiais Prime Ltda,Construção Civil,CIF,5,Carreta 5 Eixos,19272.0,145927.77
+NF-100424,2025-10-31,102,Indústria Química Delta,Químico,CIF,11,Truck,6976.2,115603.16
+NF-100425,2025-10-02,101,Construtora Horizonte,Construção Civil,CIF,1,Carreta 5 Eixos,26303.7,457409.15
+NF-100426,2025-02-17,108,Cerâmica Imperial,Construção Civil,FOB,4,Truck,6970.5,85225.7
+NF-100427,2025-07-29,108,Cerâmica Imperial,Construção Civil,FOB,7,Toco,2942.8,25974.77
+NF-100428,2025-05-16,105,AgroFertil Norte,Agronegócio,FOB,6,Carreta 5 Eixos,15501.8,167092.38
+NF-100429,2025-06-21,108,Cerâmica Imperial,Construção Civil,FOB,12,Truck,6898.6,70511.24
+NF-100430,2025-09-20,102,Indústria Química Delta,Químico,CIF,3,Carreta 5 Eixos,17260.3,281282.14
+NF-100431,2025-10-19,104,Materiais Prime Ltda,Construção Civil,CIF,2,Carreta 5 Eixos,15924.8,135077.71
+NF-100432,2025-10-24,108,Cerâmica Imperial,Construção Civil,FOB,2,Carreta 5 Eixos,15322.5,133672.44
+NF-100433,2025-06-08,106,Metalúrgica Brava,Industrial,CIF,8,Truck,13016.5,161080.32
+NF-100434,2025-01-23,106,Metalúrgica Brava,Industrial,CIF,4,Carreta 5 Eixos,17571.2,280223.48
+NF-100435,2025-10-02,105,AgroFertil Norte,Agronegócio,FOB,4,Truck,8266.9,88599.08
+NF-100436,2025-06-29,106,Metalúrgica Brava,Industrial,CIF,10,Carreta 5 Eixos,16343.4,285426.58
+NF-100437,2025-10-02,104,Materiais Prime Ltda,Construção Civil,CIF,8,Toco,5209.5,50715.13
+NF-100438,2025-05-28,105,AgroFertil Norte,Agronegócio,FOB,6,Toco,2792.4,31207.52
+NF-100439,2025-03-03,103,Distribuidora Alfa Sul,Atacado,FOB,4,Carreta 5 Eixos,16581.1,210772.85
+NF-100440,2025-06-24,106,Metalúrgica Brava,Industrial,CIF,10,Carreta 5 Eixos,14818.2,133684.25
+NF-100441,2025-07-07,104,Materiais Prime Ltda,Construção Civil,CIF,4,Carreta 5 Eixos,20159.6,201941.3
+NF-100442,2025-06-28,103,Distribuidora Alfa Sul,Atacado,FOB,4,Carreta 5 Eixos,23180.3,284042.81
+NF-100443,2025-07-10,106,Metalúrgica Brava,Industrial,CIF,12,Carreta 5 Eixos,24843.5,271547.93
+NF-100444,2025-08-21,107,Rede Super Obra,Varejo,CIF,8,Truck,10086.6,124639.65
+NF-100445,2025-03-04,106,Metalúrgica Brava,Industrial,CIF,5,Truck,6548.4,71406.87
+NF-100446,2025-10-14,101,Construtora Horizonte,Construção Civil,CIF,5,Truck,10290.7,118726.98
+NF-100447,2025-01-14,106,Metalúrgica Brava,Industrial,CIF,6,Truck,10186.5,99039.74
+NF-100448,2025-12-28,104,Materiais Prime Ltda,Construção Civil,CIF,7,Truck,13438.1,196581.27
+NF-100449,2025-12-07,106,Metalúrgica Brava,Industrial,CIF,11,Carreta 5 Eixos,13972.9,203213.09
+NF-100450,2025-11-30,102,Indústria Química Delta,Químico,CIF,1,Truck,6899.3,102263.5
+NF-100451,2025-12-06,101,Construtora Horizonte,Construção Civil,CIF,11,Toco,3025.5,26800.13
+NF-100452,2025-03-26,106,Metalúrgica Brava,Industrial,CIF,1,Truck,7802.4,113459.49
+NF-100453,2025-02-01,101,Construtora Horizonte,Construção Civil,CIF,9,Toco,5803.3,83405.38
+NF-100454,2025-10-28,105,AgroFertil Norte,Agronegócio,FOB,11,Carreta 5 Eixos,14675.1,189332.02
+NF-100455,2025-05-26,106,Metalúrgica Brava,Industrial,CIF,1,Toco,3922.1,64651.04
+NF-100456,2025-02-19,104,Materiais Prime Ltda,Construção Civil,CIF,7,Carreta 5 Eixos,15918.4,259893.86
+NF-100457,2025-04-13,102,Indústria Química Delta,Químico,CIF,3,Truck,12578.7,91981.53
+NF-100458,2025-07-31,106,Metalúrgica Brava,Industrial,CIF,11,Truck,12361.8,177855.08
+NF-100459,2025-01-10,105,AgroFertil Norte,Agronegócio,FOB,12,Truck,12287.4,201740.69
+NF-100460,2025-11-24,105,AgroFertil Norte,Agronegócio,FOB,9,Toco,3830.1,52006.79
+NF-100461,2025-12-31,105,AgroFertil Norte,Agronegócio,FOB,12,Carreta 5 Eixos,13357.0,96847.44
+NF-100462,2025-03-17,102,Indústria Química Delta,Químico,CIF,8,Truck,11405.4,136015.51
+NF-100463,2025-03-16,104,Materiais Prime Ltda,Construção Civil,CIF,7,Truck,13274.7,182070.87
+NF-100464,2025-04-13,104,Materiais Prime Ltda,Construção Civil,CIF,8,Carreta LS,27762.1,452988.44
+NF-100465,2025-09-06,107,Rede Super Obra,Varejo,CIF,3,Carreta 5 Eixos,12991.4,195217.07
+NF-100466,2025-11-16,101,Construtora Horizonte,Construção Civil,CIF,11,Toco,2758.0,18718.27
+NF-100467,2025-09-07,101,Construtora Horizonte,Construção Civil,CIF,3,Carreta 5 Eixos,25739.3,394052.83
+NF-100468,2025-09-11,105,AgroFertil Norte,Agronegócio,FOB,1,Carreta LS,26128.8,455955.62
+NF-100469,2025-10-03,108,Cerâmica Imperial,Construção Civil,FOB,8,Carreta LS,27030.2,212416.96
+NF-100470,2025-01-14,108,Cerâmica Imperial,Construção Civil,FOB,2,Truck,7529.0,100069.3
+NF-100471,2025-03-24,108,Cerâmica Imperial,Construção Civil,FOB,7,Truck,7970.1,95030.95
+NF-100472,2025-02-23,105,AgroFertil Norte,Agronegócio,FOB,3,Carreta 5 Eixos,19575.9,274337.54
+NF-100473,2025-05-02,107,Rede Super Obra,Varejo,CIF,10,Carreta 5 Eixos,22833.9,153520.58
+NF-100474,2025-06-23,103,Distribuidora Alfa Sul,Atacado,FOB,11,Toco,3880.7,27557.79
+NF-100475,2025-12-09,103,Distribuidora Alfa Sul,Atacado,FOB,1,Truck,8562.8,73413.86
+NF-100476,2025-07-18,105,AgroFertil Norte,Agronegócio,FOB,2,Truck,6521.4,65497.42
+NF-100477,2025-10-21,104,Materiais Prime Ltda,Construção Civil,CIF,3,Truck,8539.2,59518.27
+NF-100478,2025-11-27,106,Metalúrgica Brava,Industrial,CIF,5,Truck,10416.0,70130.68
+NF-100479,2025-03-27,106,Metalúrgica Brava,Industrial,CIF,2,Carreta 5 Eixos,12793.1,204456.5
+NF-100480,2025-09-01,107,Rede Super Obra,Varejo,CIF,2,Toco,4794.1,85846.97
+NF-100481,2025-01-28,108,Cerâmica Imperial,Construção Civil,FOB,6,Carreta 5 Eixos,19824.7,183083.22
+NF-100482,2025-09-18,104,Materiais Prime Ltda,Construção Civil,CIF,11,Truck,12056.7,93911.34
+NF-100483,2025-03-19,106,Metalúrgica Brava,Industrial,CIF,2,Truck,8953.4,107508.5
+NF-100484,2025-09-03,107,Rede Super Obra,Varejo,CIF,8,Truck,7269.4,80479.18
+NF-100485,2025-10-02,107,Rede Super Obra,Varejo,CIF,7,Carreta LS,16469.4,128692.3
+NF-100486,2025-12-24,106,Metalúrgica Brava,Industrial,CIF,2,Truck,12038.5,196004.38
+NF-100487,2025-11-03,108,Cerâmica Imperial,Construção Civil,FOB,7,Carreta 5 Eixos,16688.0,233977.29
+NF-100488,2025-06-02,106,Metalúrgica Brava,Industrial,CIF,2,Truck,6661.1,45567.03
+NF-100489,2025-02-16,104,Materiais Prime Ltda,Construção Civil,CIF,4,Toco,4872.8,31764.59
+NF-100490,2025-07-09,104,Materiais Prime Ltda,Construção Civil,CIF,1,Carreta 5 Eixos,26319.0,244508.56
+NF-100491,2025-12-25,102,Indústria Química Delta,Químico,CIF,1,Carreta 5 Eixos,20390.8,203695.8
+NF-100492,2025-04-23,108,Cerâmica Imperial,Construção Civil,FOB,1,Truck,6859.0,98055.52
+NF-100493,2025-01-27,104,Materiais Prime Ltda,Construção Civil,CIF,11,Carreta 5 Eixos,24793.6,228291.99
+NF-100494,2025-02-18,107,Rede Super Obra,Varejo,CIF,6,Toco,3754.1,41557.23
+NF-100495,2025-05-14,106,Metalúrgica Brava,Industrial,CIF,4,Carreta LS,18093.9,139746.02
+NF-100496,2025-07-21,105,AgroFertil Norte,Agronegócio,FOB,2,Truck,9613.7,119115.13
+NF-100497,2025-07-04,106,Metalúrgica Brava,Industrial,CIF,8,Carreta 5 Eixos,16885.5,147649.28
+NF-100498,2025-07-14,106,Metalúrgica Brava,Industrial,CIF,8,Toco,3782.4,54588.16
+NF-100499,2025-01-06,104,Materiais Prime Ltda,Construção Civil,CIF,1,Truck,13681.4,233425.98
+NF-100500,2025-07-20,104,Materiais Prime Ltda,Construção Civil,CIF,2,Toco,4025.2,66440.34
+NF-100501,2025-10-27,104,Materiais Prime Ltda,Construção Civil,CIF,6,Toco,4542.0,50861.05
+NF-100502,2025-06-13,108,Cerâmica Imperial,Construção Civil,FOB,1,Truck,11198.1,91110.59
+NF-100503,2025-09-19,108,Cerâmica Imperial,Construção Civil,FOB,1,Carreta 5 Eixos,22698.6,407768.06
+NF-100504,2025-10-10,101,Construtora Horizonte,Construção Civil,CIF,6,Truck,11694.5,190936.79
+NF-100505,2025-03-28,108,Cerâmica Imperial,Construção Civil,FOB,10,Carreta LS,21936.5,228942.97
+NF-100506,2025-07-02,104,Materiais Prime Ltda,Construção Civil,CIF,3,Truck,12188.3,113694.51
+NF-100507,2025-11-07,104,Materiais Prime Ltda,Construção Civil,CIF,8,Truck,7402.8,86154.96
+NF-100508,2025-10-08,106,Metalúrgica Brava,Industrial,CIF,10,Truck,10790.4,121018.02
+NF-100509,2025-11-19,104,Materiais Prime Ltda,Construção Civil,CIF,9,Carreta 5 Eixos,12858.8,102984.29
+NF-100510,2025-05-14,105,AgroFertil Norte,Agronegócio,FOB,1,Toco,4109.3,55874.06
+NF-100511,2025-03-13,107,Rede Super Obra,Varejo,CIF,12,Truck,9380.2,167704.46
+NF-100512,2025-06-25,107,Rede Super Obra,Varejo,CIF,7,Truck,8321.9,117142.33
+NF-100513,2025-04-05,106,Metalúrgica Brava,Industrial,CIF,1,Truck,6345.0,46714.95
+NF-100514,2025-07-21,106,Metalúrgica Brava,Industrial,CIF,12,Carreta LS,24326.9,428637.35
+NF-100515,2025-06-15,107,Rede Super Obra,Varejo,CIF,1,Truck,13388.9,135657.17
+NF-100516,2025-07-23,105,AgroFertil Norte,Agronegócio,FOB,6,Truck,6641.8,78507.73
+NF-100517,2025-05-29,102,Indústria Química Delta,Químico,CIF,7,Carreta 5 Eixos,19415.3,336215.26
+NF-100518,2025-12-31,108,Cerâmica Imperial,Construção Civil,FOB,7,Carreta 5 Eixos,16080.2,227476.82
+NF-100519,2025-12-22,107,Rede Super Obra,Varejo,CIF,10,Carreta LS,24467.7,243276.44
+NF-100520,2025-11-20,104,Materiais Prime Ltda,Construção Civil,CIF,1,Toco,3196.1,53079.82
+NF-100521,2025-01-03,105,AgroFertil Norte,Agronegócio,FOB,2,Carreta 5 Eixos,14104.8,217459.08
+NF-100522,2025-11-12,102,Indústria Química Delta,Químico,CIF,12,Truck,10976.3,74282.06
+NF-100523,2025-12-08,107,Rede Super Obra,Varejo,CIF,8,Toco,3632.9,33551.42
+NF-100524,2025-07-10,102,Indústria Química Delta,Químico,CIF,8,Truck,10413.8,94264.23
+NF-100525,2025-12-04,107,Rede Super Obra,Varejo,CIF,8,Truck,12680.1,205706.29
+NF-100526,2025-04-28,108,Cerâmica Imperial,Construção Civil,FOB,4,Truck,8293.9,119912.57
+NF-100527,2025-09-18,106,Metalúrgica Brava,Industrial,CIF,6,Truck,7634.8,126748.39
+NF-100528,2025-04-01,104,Materiais Prime Ltda,Construção Civil,CIF,3,Toco,4180.6,45798.55
+NF-100529,2025-02-07,108,Cerâmica Imperial,Construção Civil,FOB,5,Toco,3576.9,59438.88
+NF-100530,2025-04-28,103,Distribuidora Alfa Sul,Atacado,FOB,4,Carreta 5 Eixos,21162.3,329221.25
+NF-100531,2025-11-17,108,Cerâmica Imperial,Construção Civil,FOB,8,Toco,5429.5,38622.95
+NF-100532,2025-01-18,104,Materiais Prime Ltda,Construção Civil,CIF,10,Carreta 5 Eixos,22040.1,201001.93
+NF-100533,2025-06-07,105,AgroFertil Norte,Agronegócio,FOB,3,Truck,11602.6,96598.71
+NF-100534,2025-05-06,101,Construtora Horizonte,Construção Civil,CIF,5,Truck,6531.2,89112.88
+NF-100535,2025-12-02,104,Materiais Prime Ltda,Construção Civil,CIF,5,Truck,7845.4,124244.75
+NF-100536,2025-03-31,102,Indústria Química Delta,Químico,CIF,4,Carreta 5 Eixos,14863.8,253770.62
+NF-100537,2025-06-28,106,Metalúrgica Brava,Industrial,CIF,8,Truck,7549.5,89976.56
+NF-100538,2025-04-06,106,Metalúrgica Brava,Industrial,CIF,2,Toco,4097.9,63112.89
+NF-100539,2025-08-12,101,Construtora Horizonte,Construção Civil,CIF,3,Carreta 5 Eixos,14968.6,147433.64
+NF-100540,2025-08-06,103,Distribuidora Alfa Sul,Atacado,FOB,11,Carreta LS,25076.6,346122.05
+NF-100541,2025-07-08,101,Construtora Horizonte,Construção Civil,CIF,1,Carreta LS,15187.4,190376.25
+NF-100542,2025-07-25,108,Cerâmica Imperial,Construção Civil,FOB,10,Truck,7418.5,75198.93
+NF-100543,2025-10-23,108,Cerâmica Imperial,Construção Civil,FOB,2,Carreta LS,18224.9,206842.02
+NF-100544,2025-01-21,106,Metalúrgica Brava,Industrial,CIF,7,Carreta 5 Eixos,12944.0,109235.91
+NF-100545,2025-04-14,108,Cerâmica Imperial,Construção Civil,FOB,8,Truck,8349.7,102588.9
+NF-100546,2025-08-07,105,AgroFertil Norte,Agronegócio,FOB,3,Truck,7409.4,77983.87
+NF-100547,2025-05-12,107,Rede Super Obra,Varejo,CIF,12,Truck,12116.7,136768.52
+NF-100548,2025-06-14,101,Construtora Horizonte,Construção Civil,CIF,12,Carreta 5 Eixos,22015.0,306004.44
+NF-100549,2025-11-17,106,Metalúrgica Brava,Industrial,CIF,10,Truck,7522.1,73813.94
+NF-100550,2025-10-01,103,Distribuidora Alfa Sul,Atacado,FOB,12,Toco,5645.9,75750.34
+NF-100551,2025-02-08,103,Distribuidora Alfa Sul,Atacado,FOB,7,Carreta 5 Eixos,12749.0,147302.46
+NF-100552,2025-12-06,106,Metalúrgica Brava,Industrial,CIF,3,Truck,12788.8,156668.13
+NF-100553,2025-09-18,101,Construtora Horizonte,Construção Civil,CIF,7,Truck,13196.3,136034.72
+NF-100554,2025-01-19,102,Indústria Química Delta,Químico,CIF,2,Truck,7912.6,57143.04
+NF-100555,2025-01-29,108,Cerâmica Imperial,Construção Civil,FOB,12,Carreta LS,16531.1,186367.25
+NF-100556,2025-04-02,108,Cerâmica Imperial,Construção Civil,FOB,4,Carreta 5 Eixos,21103.5,340355.51
+NF-100557,2025-08-09,101,Construtora Horizonte,Construção Civil,CIF,7,Truck,11181.6,122175.68
+NF-100558,2025-05-01,106,Metalúrgica Brava,Industrial,CIF,7,Carreta LS,24109.4,325399.57
+NF-100559,2025-02-09,106,Metalúrgica Brava,Industrial,CIF,6,Truck,11889.6,151509.82
+NF-100560,2025-05-16,106,Metalúrgica Brava,Industrial,CIF,1,Toco,5657.0,41517.04
+NF-100561,2025-10-06,103,Distribuidora Alfa Sul,Atacado,FOB,5,Truck,9083.3,62996.87
+NF-100562,2025-11-15,104,Materiais Prime Ltda,Construção Civil,CIF,2,Truck,9581.7,77446.97
+NF-100563,2025-01-07,102,Indústria Química Delta,Químico,CIF,5,Truck,11586.6,158847.69
+NF-100564,2025-04-10,108,Cerâmica Imperial,Construção Civil,FOB,4,Truck,8238.8,97207.58
+NF-100565,2025-09-12,101,Construtora Horizonte,Construção Civil,CIF,6,Toco,3520.8,55439.88
+NF-100566,2025-07-09,108,Cerâmica Imperial,Construção Civil,FOB,8,Carreta 5 Eixos,14366.1,239700.15
+NF-100567,2025-02-16,102,Indústria Química Delta,Químico,CIF,6,Carreta LS,29244.1,467617.64
+NF-100568,2025-09-29,105,AgroFertil Norte,Agronegócio,FOB,9,Carreta LS,19533.2,348488.99
+NF-100569,2025-08-10,107,Rede Super Obra,Varejo,CIF,4,Carreta 5 Eixos,16902.4,197016.3
+NF-100570,2025-08-24,103,Distribuidora Alfa Sul,Atacado,FOB,4,Toco,4461.8,60473.59
+NF-100571,2025-01-14,105,AgroFertil Norte,Agronegócio,FOB,4,Toco,3596.0,40966.63
+NF-100572,2025-02-18,105,AgroFertil Norte,Agronegócio,FOB,1,Carreta LS,21300.8,218836.97
+NF-100573,2025-05-07,105,AgroFertil Norte,Agronegócio,FOB,2,Carreta 5 Eixos,25332.8,292197.03
+NF-100574,2025-06-13,104,Materiais Prime Ltda,Construção Civil,CIF,5,Carreta 5 Eixos,22096.4,312825.75
+NF-100575,2025-09-16,107,Rede Super Obra,Varejo,CIF,4,Toco,5000.4,75558.45
+NF-100576,2025-07-13,106,Metalúrgica Brava,Industrial,CIF,8,Carreta LS,30144.1,402418.62
+NF-100577,2025-01-12,107,Rede Super Obra,Varejo,CIF,2,Carreta LS,29401.1,512933.74
+NF-100578,2025-08-06,104,Materiais Prime Ltda,Construção Civil,CIF,12,Toco,4599.5,64289.24
+NF-100579,2025-08-03,102,Indústria Química Delta,Químico,CIF,3,Carreta 5 Eixos,23360.6,202603.59
+NF-100580,2025-05-28,103,Distribuidora Alfa Sul,Atacado,FOB,12,Carreta 5 Eixos,17697.7,314156.43
+NF-100581,2025-04-20,103,Distribuidora Alfa Sul,Atacado,FOB,9,Toco,4868.2,42907.59
+NF-100582,2025-07-04,102,Indústria Química Delta,Químico,CIF,2,Truck,12370.4,118483.2
+NF-100583,2025-05-02,102,Indústria Química Delta,Químico,CIF,12,Toco,3823.8,41775.54
+NF-100584,2025-02-18,108,Cerâmica Imperial,Construção Civil,FOB,12,Carreta 5 Eixos,25427.4,341019.74
+NF-100585,2025-05-15,103,Distribuidora Alfa Sul,Atacado,FOB,2,Carreta 5 Eixos,15071.9,261578.82
+NF-100586,2025-01-01,103,Distribuidora Alfa Sul,Atacado,FOB,12,Truck,12433.7,131156.46
+NF-100587,2025-07-07,108,Cerâmica Imperial,Construção Civil,FOB,3,Carreta LS,23395.6,200028.38
+NF-100588,2025-08-19,101,Construtora Horizonte,Construção Civil,CIF,2,Carreta 5 Eixos,12939.9,204610.17
+NF-100589,2025-08-24,105,AgroFertil Norte,Agronegócio,FOB,12,Truck,11367.1,90656.62
+NF-100590,2025-10-05,101,Construtora Horizonte,Construção Civil,CIF,1,Truck,9016.9,150258.78
+NF-100591,2025-07-02,108,Cerâmica Imperial,Construção Civil,FOB,8,Truck,8699.8,142632.71
+NF-100592,2025-07-21,107,Rede Super Obra,Varejo,CIF,3,Truck,7136.4,97765.55
+NF-100593,2025-02-28,104,Materiais Prime Ltda,Construção Civil,CIF,2,Truck,9773.2,100290.54
+NF-100594,2025-06-11,105,AgroFertil Norte,Agronegócio,FOB,7,Truck,8151.7,93242.15
+NF-100595,2025-02-20,102,Indústria Química Delta,Químico,CIF,12,Carreta 5 Eixos,17060.3,275975.37
+NF-100596,2025-06-15,102,Indústria Química Delta,Químico,CIF,8,Truck,6307.8,110770.53
+NF-100597,2025-07-30,101,Construtora Horizonte,Construção Civil,CIF,12,Carreta 5 Eixos,21750.9,255140.6
+NF-100598,2025-03-25,103,Distribuidora Alfa Sul,Atacado,FOB,11,Truck,8770.0,124614.61
+NF-100599,2025-04-08,108,Cerâmica Imperial,Construção Civil,FOB,12,Truck,11214.0,93030.22
+NF-100600,2025-09-08,103,Distribuidora Alfa Sul,Atacado,FOB,11,Truck,7251.0,129036.29
+NF-100601,2025-07-18,105,AgroFertil Norte,Agronegócio,FOB,4,Carreta 5 Eixos,22406.2,390579.64
+NF-100602,2025-05-31,105,AgroFertil Norte,Agronegócio,FOB,10,Carreta 5 Eixos,12285.0,160358.05
+NF-100603,2025-07-03,108,Cerâmica Imperial,Construção Civil,FOB,7,Toco,5553.4,94239.76
+NF-100604,2025-07-21,103,Distribuidora Alfa Sul,Atacado,FOB,9,Toco,4960.6,48610.3
+NF-100605,2025-01-31,108,Cerâmica Imperial,Construção Civil,FOB,8,Toco,4108.5,41435.75
+NF-100606,2025-05-05,105,AgroFertil Norte,Agronegócio,FOB,10,Toco,3665.6,41584.93
+NF-100607,2025-06-02,105,AgroFertil Norte,Agronegócio,FOB,4,Carreta 5 Eixos,12838.4,166527.98
+NF-100608,2025-04-08,107,Rede Super Obra,Varejo,CIF,3,Carreta 5 Eixos,13312.9,153071.05
+NF-100609,2025-03-10,103,Distribuidora Alfa Sul,Atacado,FOB,4,Truck,13066.1,205057.5
+NF-100610,2025-04-17,102,Indústria Química Delta,Químico,CIF,2,Truck,11464.6,108422.25
+NF-100611,2025-09-07,106,Metalúrgica Brava,Industrial,CIF,7,Truck,13006.1,109206.07
+NF-100612,2025-07-11,107,Rede Super Obra,Varejo,CIF,3,Carreta 5 Eixos,18168.3,121267.7
+NF-100613,2025-04-02,101,Construtora Horizonte,Construção Civil,CIF,2,Truck,12648.6,191234.09
+NF-100614,2025-08-04,103,Distribuidora Alfa Sul,Atacado,FOB,10,Toco,2901.2,44167.61
+NF-100615,2025-10-11,105,AgroFertil Norte,Agronegócio,FOB,8,Carreta 5 Eixos,20027.5,356580.89
+NF-100616,2025-03-23,102,Indústria Química Delta,Químico,CIF,2,Toco,5127.6,37124.2
+NF-100617,2025-10-09,108,Cerâmica Imperial,Construção Civil,FOB,4,Carreta LS,19466.4,188208.45
+NF-100618,2025-11-28,108,Cerâmica Imperial,Construção Civil,FOB,9,Carreta LS,20857.6,308173.39
+NF-100619,2025-07-04,101,Construtora Horizonte,Construção Civil,CIF,3,Carreta LS,30828.3,543356.59
+NF-100620,2025-03-13,103,Distribuidora Alfa Sul,Atacado,FOB,8,Toco,4268.4,39509.96
+NF-100621,2025-05-06,107,Rede Super Obra,Varejo,CIF,6,Truck,8959.4,121736.13
+NF-100622,2025-11-04,108,Cerâmica Imperial,Construção Civil,FOB,7,Truck,6578.7,96312.11
+NF-100623,2025-11-11,102,Indústria Química Delta,Químico,CIF,6,Carreta LS,18530.9,277630.14
+NF-100624,2025-02-12,103,Distribuidora Alfa Sul,Atacado,FOB,2,Toco,5154.7,70582.47
+NF-100625,2025-11-22,107,Rede Super Obra,Varejo,CIF,8,Carreta 5 Eixos,20225.9,249805.04
+NF-100626,2025-05-04,107,Rede Super Obra,Varejo,CIF,7,Toco,4859.3,71627.11
+NF-100627,2025-05-02,103,Distribuidora Alfa Sul,Atacado,FOB,5,Carreta 5 Eixos,24249.4,358662.19
+NF-100628,2025-09-23,103,Distribuidora Alfa Sul,Atacado,FOB,7,Carreta 5 Eixos,21751.1,216016.72
+NF-100629,2025-11-28,108,Cerâmica Imperial,Construção Civil,FOB,7,Truck,7772.4,84217.29
+NF-100630,2025-02-08,106,Metalúrgica Brava,Industrial,CIF,12,Truck,7042.8,109384.42
+NF-100631,2025-11-04,106,Metalúrgica Brava,Industrial,CIF,7,Carreta 5 Eixos,15762.6,211515.83
+NF-100632,2025-07-31,103,Distribuidora Alfa Sul,Atacado,FOB,10,Carreta 5 Eixos,13985.9,122294.93
+NF-100633,2025-01-29,101,Construtora Horizonte,Construção Civil,CIF,6,Carreta 5 Eixos,14674.3,215619.92
+NF-100634,2025-09-17,103,Distribuidora Alfa Sul,Atacado,FOB,6,Toco,3528.6,29349.41
+NF-100635,2025-07-15,105,AgroFertil Norte,Agronegócio,FOB,1,Carreta 5 Eixos,13818.6,223432.23
+NF-100636,2025-09-14,107,Rede Super Obra,Varejo,CIF,10,Truck,12839.9,177286.11
+NF-100637,2025-07-27,105,AgroFertil Norte,Agronegócio,FOB,7,Truck,8259.9,110168.41
+NF-100638,2025-09-14,102,Indústria Química Delta,Químico,CIF,9,Truck,10466.3,88408.35
+NF-100639,2025-08-22,107,Rede Super Obra,Varejo,CIF,4,Truck,8285.1,106509.98
+NF-100640,2025-03-25,106,Metalúrgica Brava,Industrial,CIF,8,Toco,5295.2,36688.65
+NF-100641,2025-10-09,108,Cerâmica Imperial,Construção Civil,FOB,5,Truck,9698.1,68121.18
+NF-100642,2025-06-03,103,Distribuidora Alfa Sul,Atacado,FOB,4,Toco,3194.8,39046.64
+NF-100643,2025-02-20,103,Distribuidora Alfa Sul,Atacado,FOB,8,Carreta 5 Eixos,17667.3,124346.99
+NF-100644,2025-09-05,103,Distribuidora Alfa Sul,Atacado,FOB,5,Toco,4817.6,59063.73
+NF-100645,2025-09-05,105,AgroFertil Norte,Agronegócio,FOB,1,Truck,13349.3,160959.43
+NF-100646,2025-12-24,101,Construtora Horizonte,Construção Civil,CIF,5,Carreta 5 Eixos,23826.0,390847.17
+NF-100647,2025-07-06,102,Indústria Química Delta,Químico,CIF,6,Carreta 5 Eixos,24372.8,377841.99
+NF-100648,2025-07-17,106,Metalúrgica Brava,Industrial,CIF,1,Toco,5318.1,80060.1
+NF-100649,2025-02-08,107,Rede Super Obra,Varejo,CIF,2,Toco,5637.7,47914.85
+NF-100650,2025-11-30,103,Distribuidora Alfa Sul,Atacado,FOB,11,Carreta LS,19226.2,173635.04
+NF-100651,2025-10-27,107,Rede Super Obra,Varejo,CIF,7,Truck,9214.2,70072.95
+NF-100652,2025-01-20,107,Rede Super Obra,Varejo,CIF,3,Toco,2821.6,22693.96
+NF-100653,2025-11-18,103,Distribuidora Alfa Sul,Atacado,FOB,2,Truck,8766.5,144693.69
+NF-100654,2025-05-02,101,Construtora Horizonte,Construção Civil,CIF,1,Toco,3281.9,51936.24
+NF-100655,2025-02-09,101,Construtora Horizonte,Construção Civil,CIF,3,Toco,4521.2,33718.32
+NF-100656,2025-11-07,101,Construtora Horizonte,Construção Civil,CIF,9,Toco,3070.4,41717.57
+NF-100657,2025-01-21,101,Construtora Horizonte,Construção Civil,CIF,8,Toco,4458.1,39116.8
+NF-100658,2025-01-01,101,Construtora Horizonte,Construção Civil,CIF,5,Carreta 5 Eixos,13364.0,145674.79
+NF-100659,2025-06-22,106,Metalúrgica Brava,Industrial,CIF,2,Carreta LS,14407.1,102914.53
+NF-100660,2025-04-01,105,AgroFertil Norte,Agronegócio,FOB,3,Toco,4400.7,34507.77
+NF-100661,2025-04-11,107,Rede Super Obra,Varejo,CIF,3,Carreta LS,17631.2,151744.28
+NF-100662,2025-06-19,103,Distribuidora Alfa Sul,Atacado,FOB,8,Carreta 5 Eixos,23215.9,238035.34
+NF-100663,2025-12-08,107,Rede Super Obra,Varejo,CIF,6,Toco,4135.1,28929.66
+NF-100664,2025-12-03,102,Indústria Química Delta,Químico,CIF,7,Carreta LS,25464.4,341949.79
+NF-100665,2025-05-25,105,AgroFertil Norte,Agronegócio,FOB,5,Truck,9457.5,169215.34
+NF-100666,2025-01-09,108,Cerâmica Imperial,Construção Civil,FOB,7,Carreta 5 Eixos,21602.7,189711.45
+NF-100667,2025-10-13,101,Construtora Horizonte,Construção Civil,CIF,11,Toco,3319.6,40129.48
+NF-100668,2025-12-24,108,Cerâmica Imperial,Construção Civil,FOB,12,Truck,9997.6,129230.24
+NF-100669,2025-01-29,108,Cerâmica Imperial,Construção Civil,FOB,1,Carreta 5 Eixos,12612.6,190763.13
+NF-100670,2025-08-31,103,Distribuidora Alfa Sul,Atacado,FOB,9,Toco,4087.6,47471.47
+NF-100671,2025-08-27,107,Rede Super Obra,Varejo,CIF,6,Truck,9655.7,110925.82
+NF-100672,2025-02-05,105,AgroFertil Norte,Agronegócio,FOB,6,Carreta 5 Eixos,24144.2,314068.27
+NF-100673,2025-02-22,105,AgroFertil Norte,Agronegócio,FOB,2,Carreta LS,30741.3,417680.78
+NF-100674,2025-04-25,103,Distribuidora Alfa Sul,Atacado,FOB,11,Carreta LS,25439.0,197750.36
+NF-100675,2025-08-29,104,Materiais Prime Ltda,Construção Civil,CIF,9,Truck,12520.7,92130.33
+NF-100676,2025-08-14,107,Rede Super Obra,Varejo,CIF,1,Toco,5012.3,44694.17
+NF-100677,2025-09-12,107,Rede Super Obra,Varejo,CIF,5,Toco,5366.8,69491.37
+NF-100678,2025-07-02,108,Cerâmica Imperial,Construção Civil,FOB,12,Carreta LS,31207.9,250108.93
+NF-100679,2025-10-26,108,Cerâmica Imperial,Construção Civil,FOB,6,Truck,7500.8,111079.96
+NF-100680,2025-01-13,107,Rede Super Obra,Varejo,CIF,2,Carreta 5 Eixos,25773.6,212786.26
+NF-100681,2025-11-18,106,Metalúrgica Brava,Industrial,CIF,8,Truck,9108.5,149837.23
+NF-100682,2025-09-30,103,Distribuidora Alfa Sul,Atacado,FOB,5,Truck,9541.4,167094.17
+NF-100683,2025-04-07,105,AgroFertil Norte,Agronegócio,FOB,5,Toco,4969.9,82201.43
+NF-100684,2025-12-19,104,Materiais Prime Ltda,Construção Civil,CIF,9,Truck,11411.0,175548.95
+NF-100685,2025-05-08,104,Materiais Prime Ltda,Construção Civil,CIF,12,Truck,9802.7,102970.08
+NF-100686,2025-11-26,106,Metalúrgica Brava,Industrial,CIF,6,Truck,10406.2,151656.14
+NF-100687,2025-08-23,103,Distribuidora Alfa Sul,Atacado,FOB,4,Carreta LS,19342.0,228669.69
+NF-100688,2025-08-12,102,Indústria Química Delta,Químico,CIF,11,Truck,7252.6,128565.46
+NF-100689,2025-03-14,104,Materiais Prime Ltda,Construção Civil,CIF,8,Carreta 5 Eixos,23500.7,194783.08
+NF-100690,2025-02-08,101,Construtora Horizonte,Construção Civil,CIF,7,Toco,5003.1,87881.75
+NF-100691,2025-05-25,105,AgroFertil Norte,Agronegócio,FOB,6,Carreta LS,23461.5,194989.77
+NF-100692,2025-02-13,105,AgroFertil Norte,Agronegócio,FOB,7,Carreta 5 Eixos,23352.7,173316.57
+NF-100693,2025-12-05,108,Cerâmica Imperial,Construção Civil,FOB,5,Truck,7109.4,121155.48
+NF-100694,2025-11-15,102,Indústria Química Delta,Químico,CIF,7,Truck,13058.8,210726.81
+NF-100695,2025-01-04,103,Distribuidora Alfa Sul,Atacado,FOB,10,Truck,8412.1,102161.28
+NF-100696,2025-02-06,107,Rede Super Obra,Varejo,CIF,7,Carreta 5 Eixos,15369.3,230488.7
+NF-100697,2025-05-11,107,Rede Super Obra,Varejo,CIF,9,Carreta LS,29091.5,323424.2
+NF-100698,2025-01-03,108,Cerâmica Imperial,Construção Civil,FOB,10,Truck,8131.4,85365.29
+NF-100699,2025-09-26,108,Cerâmica Imperial,Construção Civil,FOB,4,Carreta 5 Eixos,12444.0,222719.32
+NF-100700,2025-04-29,101,Construtora Horizonte,Construção Civil,CIF,1,Truck,9802.5,105887.03
+NF-100701,2025-07-14,108,Cerâmica Imperial,Construção Civil,FOB,10,Toco,5698.1,40094.34
+NF-100702,2025-10-12,102,Indústria Química Delta,Químico,CIF,10,Toco,4192.8,62531.22
+NF-100703,2025-03-30,103,Distribuidora Alfa Sul,Atacado,FOB,1,Truck,8840.9,159084.29
+NF-100704,2025-04-17,104,Materiais Prime Ltda,Construção Civil,CIF,12,Carreta 5 Eixos,12875.0,150121.18
+NF-100705,2025-12-05,103,Distribuidora Alfa Sul,Atacado,FOB,11,Truck,13148.6,163790.87
+NF-100706,2025-01-16,108,Cerâmica Imperial,Construção Civil,FOB,4,Carreta LS,18475.2,298532.52
+NF-100707,2025-09-13,105,AgroFertil Norte,Agronegócio,FOB,11,Truck,9657.6,101949.93
+NF-100708,2025-09-20,107,Rede Super Obra,Varejo,CIF,7,Carreta 5 Eixos,25005.3,363629.38
+NF-100709,2025-03-25,102,Indústria Química Delta,Químico,CIF,6,Carreta 5 Eixos,26015.1,456264.57
+NF-100710,2025-09-29,105,AgroFertil Norte,Agronegócio,FOB,1,Carreta LS,29050.9,360450.03
+NF-100711,2025-12-27,107,Rede Super Obra,Varejo,CIF,5,Truck,8284.0,62738.72
+NF-100712,2025-05-19,107,Rede Super Obra,Varejo,CIF,9,Toco,5453.9,49318.62
+NF-100713,2025-06-04,102,Indústria Química Delta,Químico,CIF,2,Carreta LS,16526.5,185710.73
+NF-100714,2025-04-01,101,Construtora Horizonte,Construção Civil,CIF,6,Toco,5593.1,77636.99
+NF-100715,2025-08-11,106,Metalúrgica Brava,Industrial,CIF,11,Carreta 5 Eixos,23490.2,223709.2
+NF-100716,2025-08-26,106,Metalúrgica Brava,Industrial,CIF,10,Truck,8815.6,120991.08
+NF-100717,2025-03-05,106,Metalúrgica Brava,Industrial,CIF,8,Carreta LS,25753.9,322917.6
+NF-100718,2025-07-17,103,Distribuidora Alfa Sul,Atacado,FOB,6,Truck,12855.8,103637.51
+NF-100719,2025-01-28,108,Cerâmica Imperial,Construção Civil,FOB,11,Truck,8679.4,107322.4
+NF-100720,2025-12-30,106,Metalúrgica Brava,Industrial,CIF,1,Truck,11201.1,187155.57
+NF-100721,2025-01-10,107,Rede Super Obra,Varejo,CIF,11,Carreta 5 Eixos,18954.2,221522.95
+NF-100722,2025-01-10,106,Metalúrgica Brava,Industrial,CIF,5,Toco,4995.3,64447.88
+NF-100723,2025-05-05,108,Cerâmica Imperial,Construção Civil,FOB,6,Toco,4390.4,59133.15
+NF-100724,2025-01-30,101,Construtora Horizonte,Construção Civil,CIF,8,Carreta 5 Eixos,22737.9,367595.19
+NF-100725,2025-05-24,101,Construtora Horizonte,Construção Civil,CIF,2,Truck,9189.7,63386.64
+NF-100726,2025-07-19,107,Rede Super Obra,Varejo,CIF,11,Carreta 5 Eixos,13556.5,240432.3
+NF-100727,2025-04-16,102,Indústria Química Delta,Químico,CIF,5,Toco,2726.9,20699.66
+NF-100728,2025-02-11,102,Indústria Química Delta,Químico,CIF,1,Truck,12068.3,204735.53
+NF-100729,2025-04-14,108,Cerâmica Imperial,Construção Civil,FOB,3,Toco,4579.6,77686.04
+NF-100730,2025-05-12,104,Materiais Prime Ltda,Construção Civil,CIF,10,Truck,8885.9,117332.7
+NF-100731,2025-10-31,101,Construtora Horizonte,Construção Civil,CIF,7,Truck,11664.0,126876.6
+NF-100732,2025-02-01,101,Construtora Horizonte,Construção Civil,CIF,6,Carreta 5 Eixos,23000.6,373345.74
+NF-100733,2025-02-22,102,Indústria Química Delta,Químico,CIF,7,Carreta 5 Eixos,14869.5,191678.11
+NF-100734,2025-11-05,101,Construtora Horizonte,Construção Civil,CIF,11,Carreta 5 Eixos,19681.2,342956.94
+NF-100735,2025-01-29,101,Construtora Horizonte,Construção Civil,CIF,2,Truck,7726.6,106574.06
+NF-100736,2025-12-25,103,Distribuidora Alfa Sul,Atacado,FOB,6,Toco,4526.5,58485.92
+NF-100737,2025-10-01,105,AgroFertil Norte,Agronegócio,FOB,8,Truck,13525.3,150242.82
+NF-100738,2025-11-22,106,Metalúrgica Brava,Industrial,CIF,9,Carreta LS,26659.2,277292.68
+NF-100739,2025-08-01,104,Materiais Prime Ltda,Construção Civil,CIF,12,Carreta LS,20691.1,303251.52
+NF-100740,2025-03-07,105,AgroFertil Norte,Agronegócio,FOB,3,Toco,3391.4,57369.62
+NF-100741,2025-04-14,106,Metalúrgica Brava,Industrial,CIF,1,Carreta 5 Eixos,20213.4,289680.5
+NF-100742,2025-06-03,108,Cerâmica Imperial,Construção Civil,FOB,1,Truck,11329.8,87808.74
+NF-100743,2025-09-23,106,Metalúrgica Brava,Industrial,CIF,12,Truck,8261.3,111519.77
+NF-100744,2025-10-04,102,Indústria Química Delta,Químico,CIF,2,Toco,5645.6,37595.45
+NF-100745,2025-09-19,107,Rede Super Obra,Varejo,CIF,4,Truck,12362.9,186328.56
+NF-100746,2025-07-29,104,Materiais Prime Ltda,Construção Civil,CIF,9,Carreta 5 Eixos,24825.0,261089.47
+NF-100747,2025-03-02,105,AgroFertil Norte,Agronegócio,FOB,6,Truck,8777.2,74113.96
+NF-100748,2025-09-13,104,Materiais Prime Ltda,Construção Civil,CIF,9,Carreta 5 Eixos,22122.2,307620.61
+NF-100749,2025-11-16,103,Distribuidora Alfa Sul,Atacado,FOB,9,Truck,10370.3,138554.21
+NF-100750,2025-12-23,107,Rede Super Obra,Varejo,CIF,11,Carreta 5 Eixos,25988.8,204550.46
+NF-100751,2025-12-20,102,Indústria Química Delta,Químico,CIF,5,Carreta LS,20451.2,174257.12
+NF-100752,2025-03-25,107,Rede Super Obra,Varejo,CIF,3,Carreta 5 Eixos,20268.9,312071.03
+NF-100753,2025-10-28,106,Metalúrgica Brava,Industrial,CIF,10,Toco,5199.6,75962.87
+NF-100754,2025-03-12,107,Rede Super Obra,Varejo,CIF,1,Toco,2883.7,22986.93
+NF-100755,2025-02-25,107,Rede Super Obra,Varejo,CIF,9,Truck,12709.8,191073.7
+NF-100756,2025-10-01,107,Rede Super Obra,Varejo,CIF,10,Toco,2704.1,34005.04
+NF-100757,2025-10-01,107,Rede Super Obra,Varejo,CIF,12,Truck,6502.4,44279.79
+NF-100758,2025-12-05,105,AgroFertil Norte,Agronegócio,FOB,2,Truck,10749.8,100910.62
+NF-100759,2025-04-08,104,Materiais Prime Ltda,Construção Civil,CIF,2,Toco,4690.4,36026.89
+NF-100760,2025-01-07,104,Materiais Prime Ltda,Construção Civil,CIF,2,Truck,13437.7,236059.67
+NF-100761,2025-12-24,103,Distribuidora Alfa Sul,Atacado,FOB,3,Truck,9485.9,75301.32
+NF-100762,2025-04-22,104,Materiais Prime Ltda,Construção Civil,CIF,3,Toco,3569.2,25737.62
+NF-100763,2025-05-08,101,Construtora Horizonte,Construção Civil,CIF,9,Carreta 5 Eixos,15255.9,152424.73
+NF-100764,2025-06-15,104,Materiais Prime Ltda,Construção Civil,CIF,2,Carreta LS,28121.4,454083.99
+NF-100765,2025-03-19,101,Construtora Horizonte,Construção Civil,CIF,3,Truck,9860.4,129156.24
+NF-100766,2025-04-14,101,Construtora Horizonte,Construção Civil,CIF,3,Toco,3779.5,35698.65
+NF-100767,2025-12-15,108,Cerâmica Imperial,Construção Civil,FOB,7,Truck,7393.2,129499.87
+NF-100768,2025-08-06,105,AgroFertil Norte,Agronegócio,FOB,5,Carreta 5 Eixos,15439.7,216099.18
+NF-100769,2025-03-21,108,Cerâmica Imperial,Construção Civil,FOB,12,Truck,9704.6,158082.88
+NF-100770,2025-12-26,101,Construtora Horizonte,Construção Civil,CIF,4,Carreta 5 Eixos,14095.7,129347.95
+NF-100771,2025-04-01,104,Materiais Prime Ltda,Construção Civil,CIF,2,Carreta LS,26678.6,277507.8
+NF-100772,2025-01-11,107,Rede Super Obra,Varejo,CIF,7,Carreta 5 Eixos,22800.6,372602.77
+NF-100773,2025-06-05,101,Construtora Horizonte,Construção Civil,CIF,12,Truck,11627.1,101890.49
+NF-100774,2025-03-01,102,Indústria Química Delta,Químico,CIF,8,Truck,6342.5,49649.65
+NF-100775,2025-05-17,102,Indústria Química Delta,Químico,CIF,1,Truck,8233.6,84284.85
+NF-100776,2025-09-10,101,Construtora Horizonte,Construção Civil,CIF,6,Carreta 5 Eixos,25830.1,206710.82
+NF-100777,2025-11-17,105,AgroFertil Norte,Agronegócio,FOB,12,Carreta 5 Eixos,17907.3,228377.91
+NF-100778,2025-12-24,108,Cerâmica Imperial,Construção Civil,FOB,8,Carreta 5 Eixos,23816.5,173503.81
+NF-100779,2025-04-03,104,Materiais Prime Ltda,Construção Civil,CIF,3,Truck,7306.3,102885.76
+NF-100780,2025-10-13,108,Cerâmica Imperial,Construção Civil,FOB,4,Truck,7760.0,83802.63
+NF-100781,2025-10-28,103,Distribuidora Alfa Sul,Atacado,FOB,11,Carreta 5 Eixos,16298.3,237812.63
+NF-100782,2025-11-06,108,Cerâmica Imperial,Construção Civil,FOB,8,Truck,10113.4,164992.31
+NF-100783,2025-05-24,108,Cerâmica Imperial,Construção Civil,FOB,9,Toco,5511.1,88214.38
+NF-100784,2025-12-20,103,Distribuidora Alfa Sul,Atacado,FOB,8,Carreta LS,20468.2,335479.4
+NF-100785,2025-01-30,103,Distribuidora Alfa Sul,Atacado,FOB,8,Carreta 5 Eixos,22736.2,335690.26
+NF-100786,2025-03-06,103,Distribuidora Alfa Sul,Atacado,FOB,10,Toco,4526.2,39165.9
+NF-100787,2025-07-15,106,Metalúrgica Brava,Industrial,CIF,12,Carreta 5 Eixos,13283.8,225031.15
+NF-100788,2025-12-05,103,Distribuidora Alfa Sul,Atacado,FOB,7,Truck,6838.6,106349.16
+NF-100789,2025-02-15,106,Metalúrgica Brava,Industrial,CIF,8,Truck,7580.0,125052.77
+NF-100790,2025-12-20,107,Rede Super Obra,Varejo,CIF,9,Truck,13482.9,154119.2
+NF-100791,2025-06-07,103,Distribuidora Alfa Sul,Atacado,FOB,8,Truck,12990.8,180408.16
+NF-100792,2025-07-01,106,Metalúrgica Brava,Industrial,CIF,11,Toco,3698.8,46876.84
+NF-100793,2025-01-30,105,AgroFertil Norte,Agronegócio,FOB,2,Carreta LS,24158.8,292878.13
+NF-100794,2025-05-02,105,AgroFertil Norte,Agronegócio,FOB,6,Carreta 5 Eixos,24987.6,399021.61
+NF-100795,2025-06-10,108,Cerâmica Imperial,Construção Civil,FOB,12,Truck,12535.3,158780.99
+NF-100796,2025-06-05,104,Materiais Prime Ltda,Construção Civil,CIF,5,Truck,9111.7,158247.12
+NF-100797,2025-10-11,104,Materiais Prime Ltda,Construção Civil,CIF,1,Truck,8235.2,54874.84
+NF-100798,2025-06-16,106,Metalúrgica Brava,Industrial,CIF,4,Carreta LS,27448.0,348028.26
+NF-100799,2025-10-23,101,Construtora Horizonte,Construção Civil,CIF,12,Carreta 5 Eixos,20580.9,183826.91
+NF-100800,2025-05-17,104,Materiais Prime Ltda,Construção Civil,CIF,3,Carreta LS,22226.7,169145.67
+NF-100801,2025-02-26,104,Materiais Prime Ltda,Construção Civil,CIF,3,Carreta LS,17139.4,229545.36
+NF-100802,2025-11-18,104,Materiais Prime Ltda,Construção Civil,CIF,6,Toco,3837.7,34819.61
+NF-100803,2025-09-19,106,Metalúrgica Brava,Industrial,CIF,8,Carreta 5 Eixos,17436.5,208120.26
+NF-100804,2025-02-07,106,Metalúrgica Brava,Industrial,CIF,12,Truck,11725.2,185029.67
+NF-100805,2025-09-28,105,AgroFertil Norte,Agronegócio,FOB,11,Carreta LS,14459.1,129367.06
+NF-100806,2025-12-27,103,Distribuidora Alfa Sul,Atacado,FOB,5,Truck,9173.8,114634.63
+NF-100807,2025-07-12,103,Distribuidora Alfa Sul,Atacado,FOB,11,Carreta 5 Eixos,23151.8,228654.12
+NF-100808,2025-03-10,104,Materiais Prime Ltda,Construção Civil,CIF,12,Carreta 5 Eixos,13697.3,230633.4
+NF-100809,2025-01-28,105,AgroFertil Norte,Agronegócio,FOB,9,Toco,4111.3,51901.45
+NF-100810,2025-01-12,102,Indústria Química Delta,Químico,CIF,8,Truck,6740.5,97942.22
+NF-100811,2025-11-29,105,AgroFertil Norte,Agronegócio,FOB,1,Toco,3818.7,45114.93
+NF-100812,2025-09-09,106,Metalúrgica Brava,Industrial,CIF,5,Toco,3052.7,22901.32
+NF-100813,2025-08-13,103,Distribuidora Alfa Sul,Atacado,FOB,10,Toco,3552.5,61761.22
+NF-100814,2025-11-26,104,Materiais Prime Ltda,Construção Civil,CIF,7,Toco,3057.3,20124.58
+NF-100815,2025-11-16,101,Construtora Horizonte,Construção Civil,CIF,4,Truck,12638.5,211995.95
+NF-100816,2025-12-25,108,Cerâmica Imperial,Construção Civil,FOB,1,Carreta 5 Eixos,25117.5,445376.21
+NF-100817,2025-01-05,108,Cerâmica Imperial,Construção Civil,FOB,12,Carreta LS,14875.8,99794.68
+NF-100818,2025-11-25,104,Materiais Prime Ltda,Construção Civil,CIF,7,Truck,7381.2,132665.63
+NF-100819,2025-12-03,101,Construtora Horizonte,Construção Civil,CIF,10,Carreta 5 Eixos,24856.7,247117.89
+NF-100820,2025-02-07,101,Construtora Horizonte,Construção Civil,CIF,7,Carreta 5 Eixos,24990.7,445704.4
+NF-100821,2025-01-22,101,Construtora Horizonte,Construção Civil,CIF,9,Truck,9292.1,146840.49
+NF-100822,2025-07-20,103,Distribuidora Alfa Sul,Atacado,FOB,9,Toco,3139.0,35468.71
+NF-100823,2025-05-19,104,Materiais Prime Ltda,Construção Civil,CIF,7,Carreta 5 Eixos,24842.0,326304.8
+NF-100824,2025-07-21,104,Materiais Prime Ltda,Construção Civil,CIF,5,Toco,5609.6,57567.41
+NF-100825,2025-05-06,108,Cerâmica Imperial,Construção Civil,FOB,4,Carreta 5 Eixos,23881.1,216317.92
+NF-100826,2025-03-15,108,Cerâmica Imperial,Construção Civil,FOB,10,Toco,4452.3,50583.23
+NF-100827,2025-06-22,104,Materiais Prime Ltda,Construção Civil,CIF,8,Truck,13660.1,116104.49
+NF-100828,2025-07-24,102,Indústria Química Delta,Químico,CIF,11,Carreta LS,31307.8,444655.33
+NF-100829,2025-09-29,103,Distribuidora Alfa Sul,Atacado,FOB,9,Truck,9035.2,62024.36
+NF-100830,2025-04-20,103,Distribuidora Alfa Sul,Atacado,FOB,4,Carreta 5 Eixos,13743.9,180634.94
+NF-100831,2025-01-12,107,Rede Super Obra,Varejo,CIF,7,Toco,4172.4,45019.57
+NF-100832,2025-04-06,102,Indústria Química Delta,Químico,CIF,4,Toco,4416.9,70913.9
+NF-100833,2025-07-26,107,Rede Super Obra,Varejo,CIF,11,Truck,7174.6,68577.83
+NF-100834,2025-02-24,105,AgroFertil Norte,Agronegócio,FOB,3,Carreta 5 Eixos,17826.4,267262.51
+NF-100835,2025-10-13,105,AgroFertil Norte,Agronegócio,FOB,10,Carreta LS,27743.8,366273.42
+NF-100836,2025-06-12,107,Rede Super Obra,Varejo,CIF,4,Carreta LS,28794.5,327727.42
+NF-100837,2025-11-03,106,Metalúrgica Brava,Industrial,CIF,12,Truck,8386.6,115739.42
+NF-100838,2025-12-10,104,Materiais Prime Ltda,Construção Civil,CIF,1,Toco,2980.4,52023.35
+NF-100839,2025-08-31,105,AgroFertil Norte,Agronegócio,FOB,9,Carreta 5 Eixos,16366.5,201414.65
+NF-100840,2025-12-01,106,Metalúrgica Brava,Industrial,CIF,7,Truck,11589.6,142048.3
+NF-100841,2025-01-21,108,Cerâmica Imperial,Construção Civil,FOB,11,Truck,8311.8,72677.39
+NF-100842,2025-07-10,106,Metalúrgica Brava,Industrial,CIF,5,Carreta LS,14919.2,119783.95
+NF-100843,2025-07-18,101,Construtora Horizonte,Construção Civil,CIF,7,Carreta 5 Eixos,26070.9,306085.76
+NF-100844,2025-07-27,105,AgroFertil Norte,Agronegócio,FOB,3,Carreta 5 Eixos,14247.7,224401.84
+NF-100845,2025-05-31,103,Distribuidora Alfa Sul,Atacado,FOB,8,Truck,8234.7,121591.51
+NF-100846,2025-06-16,106,Metalúrgica Brava,Industrial,CIF,2,Truck,10063.3,98551.26
+NF-100847,2025-03-09,108,Cerâmica Imperial,Construção Civil,FOB,6,Truck,12177.1,106720.31
+NF-100848,2025-11-15,106,Metalúrgica Brava,Industrial,CIF,2,Truck,11837.8,140125.93
+NF-100849,2025-11-10,108,Cerâmica Imperial,Construção Civil,FOB,1,Truck,6919.6,88102.99
+NF-100850,2025-07-14,102,Indústria Química Delta,Químico,CIF,4,Toco,3747.5,54891.59
+NF-100851,2025-04-08,104,Materiais Prime Ltda,Construção Civil,CIF,8,Truck,13057.9,100364.28
+NF-100852,2025-03-08,107,Rede Super Obra,Varejo,CIF,12,Truck,8963.6,122548.03
+NF-100853,2025-01-07,102,Indústria Química Delta,Químico,CIF,5,Carreta LS,16791.1,188491.68
+NF-100854,2025-10-26,103,Distribuidora Alfa Sul,Atacado,FOB,6,Carreta 5 Eixos,17792.1,282132.58
+NF-100855,2025-09-22,102,Indústria Química Delta,Químico,CIF,1,Carreta 5 Eixos,16386.5,211532.39
+NF-100856,2025-02-20,107,Rede Super Obra,Varejo,CIF,3,Truck,10921.6,92052.15
+NF-100857,2025-02-19,106,Metalúrgica Brava,Industrial,CIF,12,Truck,8429.3,142453.07
+NF-100858,2025-08-08,107,Rede Super Obra,Varejo,CIF,9,Truck,8202.1,63199.38
+NF-100859,2025-02-22,106,Metalúrgica Brava,Industrial,CIF,7,Carreta 5 Eixos,13399.1,93693.81
+NF-100860,2025-04-01,106,Metalúrgica Brava,Industrial,CIF,11,Carreta 5 Eixos,25864.0,436729.19
+NF-100861,2025-05-26,105,AgroFertil Norte,Agronegócio,FOB,10,Truck,13311.6,231517.04
+NF-100862,2025-04-08,103,Distribuidora Alfa Sul,Atacado,FOB,11,Toco,3778.4,30439.72
+NF-100863,2025-01-15,108,Cerâmica Imperial,Construção Civil,FOB,4,Toco,5166.6,75315.3
+NF-100864,2025-04-24,105,AgroFertil Norte,Agronegócio,FOB,9,Carreta 5 Eixos,17321.9,113042.26
+NF-100865,2025-07-30,106,Metalúrgica Brava,Industrial,CIF,3,Truck,13329.8,149981.27
+NF-100866,2025-05-02,107,Rede Super Obra,Varejo,CIF,8,Carreta 5 Eixos,17370.8,225703.25
+NF-100867,2025-01-17,108,Cerâmica Imperial,Construção Civil,FOB,2,Carreta 5 Eixos,14587.5,163703.02
+NF-100868,2025-03-27,103,Distribuidora Alfa Sul,Atacado,FOB,7,Carreta 5 Eixos,17777.1,269152.04
+NF-100869,2025-05-25,108,Cerâmica Imperial,Construção Civil,FOB,9,Carreta LS,25361.5,232817.33
+NF-100870,2025-01-14,104,Materiais Prime Ltda,Construção Civil,CIF,5,Toco,5817.8,66203.66
+NF-100871,2025-02-05,107,Rede Super Obra,Varejo,CIF,1,Truck,13560.1,242376.98
+NF-100872,2025-10-10,105,AgroFertil Norte,Agronegócio,FOB,10,Carreta LS,17333.9,204907.32
+NF-100873,2025-11-15,104,Materiais Prime Ltda,Construção Civil,CIF,1,Carreta LS,15713.6,197731.53
+NF-100874,2025-06-15,101,Construtora Horizonte,Construção Civil,CIF,9,Carreta 5 Eixos,12523.9,118846.0
+NF-100875,2025-11-28,102,Indústria Química Delta,Químico,CIF,9,Toco,5681.9,74985.49
+NF-100876,2025-12-11,108,Cerâmica Imperial,Construção Civil,FOB,9,Toco,5702.7,60425.73
+NF-100877,2025-12-05,108,Cerâmica Imperial,Construção Civil,FOB,11,Carreta 5 Eixos,23945.1,226800.72
+NF-100878,2025-04-25,102,Indústria Química Delta,Químico,CIF,4,Truck,8402.7,87280.28
+NF-100879,2025-02-20,108,Cerâmica Imperial,Construção Civil,FOB,2,Truck,10162.6,133156.21
+NF-100880,2025-10-04,103,Distribuidora Alfa Sul,Atacado,FOB,5,Truck,10403.2,95437.87
+NF-100881,2025-07-21,108,Cerâmica Imperial,Construção Civil,FOB,3,Truck,13457.9,194266.14
+NF-100882,2025-09-08,102,Indústria Química Delta,Químico,CIF,7,Truck,9208.0,86818.95
+NF-100883,2025-12-21,106,Metalúrgica Brava,Industrial,CIF,5,Carreta 5 Eixos,23622.0,335132.47
+NF-100884,2025-09-22,107,Rede Super Obra,Varejo,CIF,3,Truck,7804.1,52698.99
+NF-100885,2025-09-03,107,Rede Super Obra,Varejo,CIF,8,Carreta LS,21669.6,383405.81
+NF-100886,2025-09-23,102,Indústria Química Delta,Químico,CIF,7,Truck,12324.8,124131.37
+NF-100887,2025-10-22,102,Indústria Química Delta,Químico,CIF,2,Carreta LS,25518.2,233616.51
+NF-100888,2025-01-03,108,Cerâmica Imperial,Construção Civil,FOB,12,Truck,11259.7,121470.41
+NF-100889,2025-01-11,103,Distribuidora Alfa Sul,Atacado,FOB,3,Toco,2932.5,32256.32
+NF-100890,2025-08-10,101,Construtora Horizonte,Construção Civil,CIF,9,Truck,11990.0,112337.33
+NF-100891,2025-06-03,108,Cerâmica Imperial,Construção Civil,FOB,8,Carreta LS,30242.5,264258.86
+NF-100892,2025-04-28,106,Metalúrgica Brava,Industrial,CIF,9,Truck,9056.3,102866.47
+NF-100893,2025-06-09,101,Construtora Horizonte,Construção Civil,CIF,7,Toco,3233.2,35929.47
+NF-100894,2025-02-09,106,Metalúrgica Brava,Industrial,CIF,1,Carreta 5 Eixos,18089.5,257719.73
+NF-100895,2025-02-23,108,Cerâmica Imperial,Construção Civil,FOB,3,Truck,11882.4,93555.84
+NF-100896,2025-10-29,103,Distribuidora Alfa Sul,Atacado,FOB,4,Toco,3680.4,32587.37
+NF-100897,2025-10-08,108,Cerâmica Imperial,Construção Civil,FOB,1,Truck,6770.2,117083.64
+NF-100898,2025-10-09,103,Distribuidora Alfa Sul,Atacado,FOB,3,Carreta 5 Eixos,13298.8,175846.87
+NF-100899,2025-02-04,104,Materiais Prime Ltda,Construção Civil,CIF,9,Toco,4501.5,64039.01
+NF-100900,2025-09-29,102,Indústria Química Delta,Químico,CIF,1,Toco,5574.5,92817.58
+NF-100901,2025-11-01,104,Materiais Prime Ltda,Construção Civil,CIF,11,Toco,3246.3,54737.81
+NF-100902,2025-11-13,103,Distribuidora Alfa Sul,Atacado,FOB,10,Truck,7168.5,81378.49
+NF-100903,2025-07-17,102,Indústria Química Delta,Químico,CIF,9,Carreta 5 Eixos,18004.8,204608.77
+NF-100904,2025-08-06,103,Distribuidora Alfa Sul,Atacado,FOB,5,Carreta LS,24283.1,277747.37
+NF-100905,2025-01-27,104,Materiais Prime Ltda,Construção Civil,CIF,1,Truck,10361.2,157517.71
+NF-100906,2025-09-08,108,Cerâmica Imperial,Construção Civil,FOB,10,Toco,4966.0,82543.77
+NF-100907,2025-08-21,103,Distribuidora Alfa Sul,Atacado,FOB,2,Carreta 5 Eixos,25646.4,419407.3
+NF-100908,2025-07-12,106,Metalúrgica Brava,Industrial,CIF,12,Truck,10391.9,161962.33
+NF-100909,2025-03-18,104,Materiais Prime Ltda,Construção Civil,CIF,11,Carreta 5 Eixos,23069.6,357952.16
+NF-100910,2025-09-19,106,Metalúrgica Brava,Industrial,CIF,4,Truck,9362.6,153853.49
+NF-100911,2025-04-30,108,Cerâmica Imperial,Construção Civil,FOB,12,Toco,3186.4,56406.03
+NF-100912,2025-07-18,106,Metalúrgica Brava,Industrial,CIF,7,Carreta LS,25517.6,359072.48
+NF-100913,2025-09-09,107,Rede Super Obra,Varejo,CIF,5,Truck,12249.9,138300.19
+NF-100914,2025-06-16,101,Construtora Horizonte,Construção Civil,CIF,4,Carreta 5 Eixos,12425.0,105660.77
+NF-100915,2025-10-08,103,Distribuidora Alfa Sul,Atacado,FOB,10,Carreta 5 Eixos,15112.5,260155.28
+NF-100916,2025-01-05,102,Indústria Química Delta,Químico,CIF,11,Carreta 5 Eixos,12237.2,82114.94
+NF-100917,2025-04-16,105,AgroFertil Norte,Agronegócio,FOB,3,Carreta LS,28988.5,284449.43
+NF-100918,2025-01-04,105,AgroFertil Norte,Agronegócio,FOB,12,Toco,4450.5,34336.67
+NF-100919,2025-05-12,101,Construtora Horizonte,Construção Civil,CIF,11,Carreta 5 Eixos,22093.4,333860.78
+NF-100920,2025-12-22,101,Construtora Horizonte,Construção Civil,CIF,9,Truck,7126.5,124090.71
+NF-100921,2025-04-15,108,Cerâmica Imperial,Construção Civil,FOB,12,Truck,10041.9,151414.39
+NF-100922,2025-05-11,103,Distribuidora Alfa Sul,Atacado,FOB,10,Carreta 5 Eixos,23480.3,191936.73
+NF-100923,2025-11-24,104,Materiais Prime Ltda,Construção Civil,CIF,3,Carreta LS,18589.5,209657.55
+NF-100924,2025-03-13,103,Distribuidora Alfa Sul,Atacado,FOB,8,Carreta LS,28010.5,310983.11
+NF-100925,2025-06-16,101,Construtora Horizonte,Construção Civil,CIF,5,Truck,6313.9,102644.1
+NF-100926,2025-12-18,101,Construtora Horizonte,Construção Civil,CIF,7,Toco,5471.4,64288.14
+NF-100927,2025-08-29,101,Construtora Horizonte,Construção Civil,CIF,5,Truck,6675.4,66340.22
+NF-100928,2025-11-13,103,Distribuidora Alfa Sul,Atacado,FOB,2,Carreta 5 Eixos,21348.6,155903.92
+NF-100929,2025-11-02,107,Rede Super Obra,Varejo,CIF,9,Carreta LS,24593.8,215330.9
+NF-100930,2025-08-15,103,Distribuidora Alfa Sul,Atacado,FOB,5,Carreta LS,23026.9,286575.46
+NF-100931,2025-08-25,106,Metalúrgica Brava,Industrial,CIF,5,Truck,6407.3,62616.69
+NF-100932,2025-02-17,104,Materiais Prime Ltda,Construção Civil,CIF,6,Carreta 5 Eixos,16762.4,291848.21
+NF-100933,2025-01-14,107,Rede Super Obra,Varejo,CIF,6,Truck,8367.4,149855.73
+NF-100934,2025-04-18,102,Indústria Química Delta,Químico,CIF,11,Toco,3811.7,67974.74
+NF-100935,2025-03-25,107,Rede Super Obra,Varejo,CIF,10,Carreta 5 Eixos,14092.9,190177.37
+NF-100936,2025-10-09,102,Indústria Química Delta,Químico,CIF,1,Carreta 5 Eixos,19390.7,198876.47
+NF-100937,2025-03-21,104,Materiais Prime Ltda,Construção Civil,CIF,5,Toco,3059.0,29603.59
+NF-100938,2025-02-20,105,AgroFertil Norte,Agronegócio,FOB,2,Toco,2812.8,29610.51
+NF-100939,2025-05-21,106,Metalúrgica Brava,Industrial,CIF,1,Toco,2878.5,36299.17
+NF-100940,2025-04-18,106,Metalúrgica Brava,Industrial,CIF,7,Carreta LS,31194.5,331627.76
+NF-100941,2025-08-04,106,Metalúrgica Brava,Industrial,CIF,6,Carreta 5 Eixos,16071.2,203798.23
+NF-100942,2025-09-23,106,Metalúrgica Brava,Industrial,CIF,3,Carreta 5 Eixos,20268.6,225327.06
+NF-100943,2025-07-09,104,Materiais Prime Ltda,Construção Civil,CIF,5,Carreta 5 Eixos,24013.7,194003.78
+NF-100944,2025-03-21,108,Cerâmica Imperial,Construção Civil,FOB,8,Toco,3558.3,50362.35
+NF-100945,2025-02-06,105,AgroFertil Norte,Agronegócio,FOB,1,Toco,5779.8,82715.88
+NF-100946,2025-04-21,101,Construtora Horizonte,Construção Civil,CIF,3,Carreta 5 Eixos,14398.1,252257.36
+NF-100947,2025-01-31,104,Materiais Prime Ltda,Construção Civil,CIF,4,Carreta 5 Eixos,24819.7,405387.71
+NF-100948,2025-06-23,105,AgroFertil Norte,Agronegócio,FOB,8,Toco,4000.1,34173.76
+NF-100949,2025-03-15,107,Rede Super Obra,Varejo,CIF,1,Carreta 5 Eixos,25164.5,418358.22
+NF-100950,2025-05-09,105,AgroFertil Norte,Agronegócio,FOB,11,Carreta 5 Eixos,23251.7,390796.64
+NF-100951,2025-12-29,105,AgroFertil Norte,Agronegócio,FOB,11,Carreta 5 Eixos,25843.1,221067.8
+NF-100952,2025-05-07,105,AgroFertil Norte,Agronegócio,FOB,8,Carreta 5 Eixos,14642.6,212113.03
+NF-100953,2025-05-01,101,Construtora Horizonte,Construção Civil,CIF,8,Carreta 5 Eixos,20614.0,323004.77
+NF-100954,2025-08-09,103,Distribuidora Alfa Sul,Atacado,FOB,11,Carreta LS,18694.5,165991.34
+NF-100955,2025-01-09,105,AgroFertil Norte,Agronegócio,FOB,6,Toco,3991.8,44470.57
+NF-100956,2025-01-15,104,Materiais Prime Ltda,Construção Civil,CIF,1,Truck,12827.1,185220.28
+NF-100957,2025-10-20,101,Construtora Horizonte,Construção Civil,CIF,1,Truck,7435.0,52412.77
+NF-100958,2025-01-30,106,Metalúrgica Brava,Industrial,CIF,10,Truck,9220.5,72631.12
+NF-100959,2025-01-31,104,Materiais Prime Ltda,Construção Civil,CIF,11,Carreta 5 Eixos,17079.5,297147.45
+NF-100960,2025-09-14,107,Rede Super Obra,Varejo,CIF,5,Truck,10905.2,121750.83
+NF-100961,2025-03-13,108,Cerâmica Imperial,Construção Civil,FOB,9,Truck,11844.4,77941.52
+NF-100962,2025-09-22,107,Rede Super Obra,Varejo,CIF,5,Truck,10830.0,105423.73
+NF-100963,2025-12-10,107,Rede Super Obra,Varejo,CIF,1,Truck,13227.4,107019.47
+NF-100964,2025-07-01,108,Cerâmica Imperial,Construção Civil,FOB,1,Carreta 5 Eixos,18569.9,154423.31
+NF-100965,2025-09-05,106,Metalúrgica Brava,Industrial,CIF,5,Carreta 5 Eixos,21459.3,140087.42
+NF-100966,2025-06-25,106,Metalúrgica Brava,Industrial,CIF,5,Toco,4307.4,43817.93
+NF-100967,2025-11-05,102,Indústria Química Delta,Químico,CIF,4,Toco,2800.6,47797.6
+NF-100968,2025-04-29,108,Cerâmica Imperial,Construção Civil,FOB,10,Carreta 5 Eixos,22862.2,222477.73
+NF-100969,2025-10-15,101,Construtora Horizonte,Construção Civil,CIF,6,Carreta LS,28580.6,338309.44
+NF-100970,2025-08-30,107,Rede Super Obra,Varejo,CIF,9,Toco,4442.0,64427.15
+NF-100971,2025-01-23,102,Indústria Química Delta,Químico,CIF,12,Carreta 5 Eixos,21460.6,236219.9
+NF-100972,2025-08-11,104,Materiais Prime Ltda,Construção Civil,CIF,6,Carreta 5 Eixos,19648.6,299654.93
+NF-100973,2025-06-18,101,Construtora Horizonte,Construção Civil,CIF,11,Truck,8443.3,142332.25
+NF-100974,2025-03-20,106,Metalúrgica Brava,Industrial,CIF,5,Carreta 5 Eixos,16551.6,120058.15
+NF-100975,2025-06-22,104,Materiais Prime Ltda,Construção Civil,CIF,7,Carreta LS,27742.4,447110.68
+NF-100976,2025-12-03,105,AgroFertil Norte,Agronegócio,FOB,12,Truck,12145.1,106189.77
+NF-100977,2025-02-21,106,Metalúrgica Brava,Industrial,CIF,3,Truck,11226.6,160361.36
+NF-100978,2025-12-06,107,Rede Super Obra,Varejo,CIF,6,Truck,7171.2,63712.4
+NF-100979,2025-01-10,106,Metalúrgica Brava,Industrial,CIF,6,Carreta 5 Eixos,19899.0,159438.95
+NF-100980,2025-02-12,102,Indústria Química Delta,Químico,CIF,7,Carreta LS,19728.7,246258.52
+NF-100981,2025-05-05,105,AgroFertil Norte,Agronegócio,FOB,6,Carreta 5 Eixos,17609.7,313786.08
+NF-100982,2025-05-28,102,Indústria Química Delta,Químico,CIF,2,Carreta 5 Eixos,21002.2,342105.78
+NF-100983,2025-02-22,104,Materiais Prime Ltda,Construção Civil,CIF,12,Truck,10827.7,105469.86
+NF-100984,2025-02-14,101,Construtora Horizonte,Construção Civil,CIF,1,Carreta 5 Eixos,19247.6,263507.08
+NF-100985,2025-09-14,101,Construtora Horizonte,Construção Civil,CIF,9,Toco,4983.6,46058.57
+NF-100986,2025-05-20,106,Metalúrgica Brava,Industrial,CIF,7,Carreta LS,22371.5,380671.22
+NF-100987,2025-01-18,107,Rede Super Obra,Varejo,CIF,11,Carreta 5 Eixos,20425.6,248153.47
+NF-100988,2025-09-21,103,Distribuidora Alfa Sul,Atacado,FOB,3,Carreta 5 Eixos,12504.4,104312.22
+NF-100989,2025-05-03,104,Materiais Prime Ltda,Construção Civil,CIF,6,Toco,3974.9,70808.67
+NF-100990,2025-06-23,105,AgroFertil Norte,Agronegócio,FOB,6,Truck,10159.7,96239.54
+NF-100991,2025-04-09,106,Metalúrgica Brava,Industrial,CIF,6,Toco,5760.4,67050.25
+NF-100992,2025-12-06,103,Distribuidora Alfa Sul,Atacado,FOB,3,Carreta 5 Eixos,25679.7,279377.46
+NF-100993,2025-11-22,108,Cerâmica Imperial,Construção Civil,FOB,12,Carreta 5 Eixos,14470.8,256764.94
+NF-100994,2025-12-24,108,Cerâmica Imperial,Construção Civil,FOB,12,Carreta 5 Eixos,23335.8,256427.94
+NF-100995,2025-10-07,102,Indústria Química Delta,Químico,CIF,4,Truck,11369.9,176905.06
+NF-100996,2025-03-10,104,Materiais Prime Ltda,Construção Civil,CIF,6,Truck,10930.7,175209.07
+NF-100997,2025-04-28,102,Indústria Química Delta,Químico,CIF,3,Truck,12978.1,142855.53
+NF-100998,2025-03-21,104,Materiais Prime Ltda,Construção Civil,CIF,2,Carreta 5 Eixos,18872.0,307769.2
+NF-100999,2025-02-07,106,Metalúrgica Brava,Industrial,CIF,8,Toco,5422.2,38137.81
+NF-101000,2025-06-13,101,Construtora Horizonte,Construção Civil,CIF,3,Truck,7059.2,116717.98
+NF-101001,2025-02-08,107,Rede Super Obra,Varejo,CIF,9,Toco,3208.5,35330.55
+NF-101002,2025-04-17,107,Rede Super Obra,Varejo,CIF,5,Truck,10529.3,70059.64
+NF-101003,2025-12-03,107,Rede Super Obra,Varejo,CIF,3,Carreta 5 Eixos,15785.1,206320.73
+NF-101004,2025-12-13,102,Indústria Química Delta,Químico,CIF,2,Carreta 5 Eixos,16192.0,130505.58
+NF-101005,2025-12-16,105,AgroFertil Norte,Agronegócio,FOB,1,Carreta 5 Eixos,21077.5,148438.45
+NF-101006,2025-06-03,107,Rede Super Obra,Varejo,CIF,7,Carreta 5 Eixos,16615.4,118284.9
+NF-101007,2025-01-06,101,Construtora Horizonte,Construção Civil,CIF,5,Carreta 5 Eixos,22144.1,149727.93
+NF-101008,2025-03-03,107,Rede Super Obra,Varejo,CIF,12,Carreta 5 Eixos,20818.7,152051.96
+NF-101009,2025-01-12,101,Construtora Horizonte,Construção Civil,CIF,4,Carreta 5 Eixos,23835.5,364637.26
+NF-101010,2025-07-17,107,Rede Super Obra,Varejo,CIF,3,Carreta LS,17362.5,179856.64
+NF-101011,2025-06-21,101,Construtora Horizonte,Construção Civil,CIF,6,Truck,12879.2,204833.59
+NF-101012,2025-04-02,102,Indústria Química Delta,Químico,CIF,3,Carreta 5 Eixos,21731.1,282458.1
+NF-101013,2025-06-06,106,Metalúrgica Brava,Industrial,CIF,6,Carreta 5 Eixos,20886.2,253449.37
+NF-101014,2025-09-13,101,Construtora Horizonte,Construção Civil,CIF,3,Carreta LS,28989.0,375467.38
+NF-101015,2025-01-24,104,Materiais Prime Ltda,Construção Civil,CIF,1,Carreta 5 Eixos,15058.9,202534.64
+NF-101016,2025-04-09,106,Metalúrgica Brava,Industrial,CIF,3,Carreta 5 Eixos,18654.1,286846.75
+NF-101017,2025-07-21,102,Indústria Química Delta,Químico,CIF,7,Carreta LS,26365.6,261974.89
+NF-101018,2025-04-04,104,Materiais Prime Ltda,Construção Civil,CIF,5,Carreta LS,18650.2,293028.42
+NF-101019,2025-01-14,107,Rede Super Obra,Varejo,CIF,8,Carreta LS,29278.0,198809.23
+NF-101020,2025-12-30,107,Rede Super Obra,Varejo,CIF,8,Carreta 5 Eixos,15381.9,218564.43
+NF-101021,2025-04-16,106,Metalúrgica Brava,Industrial,CIF,7,Carreta 5 Eixos,16750.6,247446.55
+NF-101022,2025-12-23,101,Construtora Horizonte,Construção Civil,CIF,7,Carreta LS,29743.3,329012.5
+NF-101023,2025-08-11,107,Rede Super Obra,Varejo,CIF,12,Truck,11426.1,157909.56
+NF-101024,2025-06-16,106,Metalúrgica Brava,Industrial,CIF,3,Carreta 5 Eixos,13198.1,175518.89
+NF-101025,2025-07-12,107,Rede Super Obra,Varejo,CIF,11,Truck,8564.2,69208.13
+NF-101026,2025-12-06,101,Construtora Horizonte,Construção Civil,CIF,7,Toco,5294.4,50384.94
+NF-101027,2025-01-30,107,Rede Super Obra,Varejo,CIF,5,Carreta LS,18399.6,269296.86
+NF-101028,2025-06-29,101,Construtora Horizonte,Construção Civil,CIF,8,Truck,11304.6,164294.98
+NF-101029,2025-03-02,101,Construtora Horizonte,Construção Civil,CIF,2,Toco,2765.3,29529.77
+NF-101030,2025-03-19,105,AgroFertil Norte,Agronegócio,FOB,1,Carreta 5 Eixos,21497.6,277364.03
+NF-101031,2025-08-31,101,Construtora Horizonte,Construção Civil,CIF,8,Truck,11628.3,82563.38
+NF-101032,2025-08-11,102,Indústria Química Delta,Químico,CIF,9,Toco,3414.0,54570.93
+NF-101033,2025-12-31,107,Rede Super Obra,Varejo,CIF,9,Toco,5604.1,77499.47
+NF-101034,2025-09-07,105,AgroFertil Norte,Agronegócio,FOB,7,Truck,7748.7,111884.77
+NF-101035,2025-02-26,105,AgroFertil Norte,Agronegócio,FOB,12,Truck,13297.2,192698.26
+NF-101036,2025-02-21,106,Metalúrgica Brava,Industrial,CIF,1,Carreta 5 Eixos,22517.2,189851.65
+NF-101037,2025-02-24,108,Cerâmica Imperial,Construção Civil,FOB,3,Truck,13343.6,188197.09
+NF-101038,2025-04-26,108,Cerâmica Imperial,Construção Civil,FOB,7,Carreta 5 Eixos,20885.4,206703.28
+NF-101039,2025-11-23,107,Rede Super Obra,Varejo,CIF,6,Truck,10014.9,88154.88
+NF-101040,2025-07-04,101,Construtora Horizonte,Construção Civil,CIF,11,Carreta 5 Eixos,18240.8,128653.6
+NF-101041,2025-05-29,105,AgroFertil Norte,Agronegócio,FOB,1,Carreta 5 Eixos,25970.4,466203.51
+NF-101042,2025-07-22,101,Construtora Horizonte,Construção Civil,CIF,5,Toco,4578.2,66641.55
+NF-101043,2025-12-08,108,Cerâmica Imperial,Construção Civil,FOB,4,Toco,2717.5,44442.68
+NF-101044,2025-06-03,106,Metalúrgica Brava,Industrial,CIF,1,Truck,9140.3,108284.08
+NF-101045,2025-08-11,102,Indústria Química Delta,Químico,CIF,12,Truck,8578.1,68296.45
+NF-101046,2025-07-02,101,Construtora Horizonte,Construção Civil,CIF,11,Carreta 5 Eixos,12174.7,147431.14
+NF-101047,2025-01-23,107,Rede Super Obra,Varejo,CIF,12,Truck,9054.6,121939.01
+NF-101048,2025-09-14,102,Indústria Química Delta,Químico,CIF,5,Carreta LS,17388.7,128417.88
+NF-101049,2025-04-11,103,Distribuidora Alfa Sul,Atacado,FOB,7,Truck,10575.4,146986.81
+NF-101050,2025-08-14,102,Indústria Química Delta,Químico,CIF,12,Carreta LS,19842.9,133584.8
+NF-101051,2025-11-10,106,Metalúrgica Brava,Industrial,CIF,3,Carreta LS,15039.2,225162.41
+NF-101052,2025-12-17,104,Materiais Prime Ltda,Construção Civil,CIF,9,Toco,3889.1,58571.16
+NF-101053,2025-05-30,102,Indústria Química Delta,Químico,CIF,8,Carreta 5 Eixos,23805.9,204300.43
+NF-101054,2025-01-19,104,Materiais Prime Ltda,Construção Civil,CIF,3,Truck,7905.2,133470.16
+NF-101055,2025-07-19,102,Indústria Química Delta,Químico,CIF,8,Toco,3611.8,25892.7
+NF-101056,2025-01-21,103,Distribuidora Alfa Sul,Atacado,FOB,3,Carreta LS,26107.3,186705.77
+NF-101057,2025-09-04,106,Metalúrgica Brava,Industrial,CIF,1,Carreta LS,17359.2,118159.35
+NF-101058,2025-12-08,106,Metalúrgica Brava,Industrial,CIF,7,Truck,9163.1,64451.48
+NF-101059,2025-03-12,106,Metalúrgica Brava,Industrial,CIF,9,Carreta 5 Eixos,24307.1,160423.49
+NF-101060,2025-06-19,107,Rede Super Obra,Varejo,CIF,3,Toco,4733.4,42202.02
+NF-101061,2025-01-05,107,Rede Super Obra,Varejo,CIF,4,Carreta 5 Eixos,17307.2,144003.48
+NF-101062,2025-05-08,102,Indústria Química Delta,Químico,CIF,7,Toco,4291.9,30855.69
+NF-101063,2025-05-01,101,Construtora Horizonte,Construção Civil,CIF,12,Toco,5310.1,74613.99
+NF-101064,2025-09-03,105,AgroFertil Norte,Agronegócio,FOB,3,Truck,8062.2,63775.17
+NF-101065,2025-03-30,105,AgroFertil Norte,Agronegócio,FOB,10,Toco,5610.1,73545.56
+NF-101066,2025-12-07,105,AgroFertil Norte,Agronegócio,FOB,8,Carreta 5 Eixos,22065.9,377130.17
+NF-101067,2025-08-15,101,Construtora Horizonte,Construção Civil,CIF,9,Truck,12144.7,123474.86
+NF-101068,2025-12-30,104,Materiais Prime Ltda,Construção Civil,CIF,4,Carreta 5 Eixos,18058.2,139798.13
+NF-101069,2025-02-06,102,Indústria Química Delta,Químico,CIF,12,Carreta 5 Eixos,12630.3,197453.16
+NF-101070,2025-01-28,102,Indústria Química Delta,Químico,CIF,11,Truck,8411.4,81059.79
+NF-101071,2025-04-22,104,Materiais Prime Ltda,Construção Civil,CIF,4,Toco,5304.3,49183.17
+NF-101072,2025-05-03,107,Rede Super Obra,Varejo,CIF,6,Carreta 5 Eixos,18970.1,285741.72
+NF-101073,2025-10-11,105,AgroFertil Norte,Agronegócio,FOB,2,Carreta LS,14662.7,97006.06
+NF-101074,2025-11-14,106,Metalúrgica Brava,Industrial,CIF,2,Carreta LS,20110.4,279288.76
+NF-101075,2025-10-16,104,Materiais Prime Ltda,Construção Civil,CIF,4,Toco,5835.6,78088.6
+NF-101076,2025-08-23,105,AgroFertil Norte,Agronegócio,FOB,5,Truck,8872.5,95373.61
+NF-101077,2025-09-24,102,Indústria Química Delta,Químico,CIF,5,Truck,11647.8,170980.78
+NF-101078,2025-05-14,102,Indústria Química Delta,Químico,CIF,12,Toco,3714.0,55111.36
+NF-101079,2025-11-27,108,Cerâmica Imperial,Construção Civil,FOB,8,Carreta 5 Eixos,15948.4,236648.69
+NF-101080,2025-08-03,101,Construtora Horizonte,Construção Civil,CIF,2,Carreta LS,17146.3,284829.52
+NF-101081,2025-11-26,106,Metalúrgica Brava,Industrial,CIF,12,Carreta LS,29606.2,404311.89
+NF-101082,2025-05-04,103,Distribuidora Alfa Sul,Atacado,FOB,8,Truck,9796.9,135369.37
+NF-101083,2025-08-20,103,Distribuidora Alfa Sul,Atacado,FOB,9,Truck,12528.9,106366.32
+NF-101084,2025-10-18,101,Construtora Horizonte,Construção Civil,CIF,6,Carreta 5 Eixos,13156.4,172100.61
+NF-101085,2025-08-23,105,AgroFertil Norte,Agronegócio,FOB,11,Truck,12237.2,103352.56
+NF-101086,2025-05-18,108,Cerâmica Imperial,Construção Civil,FOB,3,Toco,5744.1,80657.76
+NF-101087,2025-08-29,107,Rede Super Obra,Varejo,CIF,2,Toco,4716.1,77769.04
+NF-101088,2025-05-24,104,Materiais Prime Ltda,Construção Civil,CIF,12,Carreta 5 Eixos,25552.4,403117.89
+NF-101089,2025-06-28,103,Distribuidora Alfa Sul,Atacado,FOB,5,Truck,8508.9,87220.45
+NF-101090,2025-04-16,104,Materiais Prime Ltda,Construção Civil,CIF,4,Toco,3413.9,25741.73
+NF-101091,2025-02-12,106,Metalúrgica Brava,Industrial,CIF,2,Truck,12826.1,99088.44
+NF-101092,2025-04-25,104,Materiais Prime Ltda,Construção Civil,CIF,9,Truck,6643.5,43783.61
+NF-101093,2025-10-07,101,Construtora Horizonte,Construção Civil,CIF,1,Truck,11315.7,135507.26
+NF-101094,2025-04-16,101,Construtora Horizonte,Construção Civil,CIF,10,Truck,11824.1,96772.61
+NF-101095,2025-10-16,107,Rede Super Obra,Varejo,CIF,11,Carreta 5 Eixos,24925.7,204064.48
+NF-101096,2025-03-30,106,Metalúrgica Brava,Industrial,CIF,9,Toco,5028.9,48194.28
+NF-101097,2025-04-13,103,Distribuidora Alfa Sul,Atacado,FOB,1,Toco,4543.8,47730.37
+NF-101098,2025-08-14,102,Indústria Química Delta,Químico,CIF,6,Toco,5628.6,43000.44
+NF-101099,2025-11-24,102,Indústria Química Delta,Químico,CIF,6,Truck,11506.3,150006.57
+NF-101100,2025-10-04,104,Materiais Prime Ltda,Construção Civil,CIF,6,Toco,4496.7,65635.32
+NF-101101,2025-01-17,104,Materiais Prime Ltda,Construção Civil,CIF,10,Carreta 5 Eixos,21637.7,316665.59
+NF-101102,2025-06-09,101,Construtora Horizonte,Construção Civil,CIF,5,Truck,11958.6,123761.22
+NF-101103,2025-01-27,105,AgroFertil Norte,Agronegócio,FOB,5,Truck,8522.4,55724.6
+NF-101104,2025-12-24,107,Rede Super Obra,Varejo,CIF,5,Toco,5659.5,88216.94
+NF-101105,2025-04-01,104,Materiais Prime Ltda,Construção Civil,CIF,5,Carreta LS,28591.1,503596.66
+NF-101106,2025-02-07,102,Indústria Química Delta,Químico,CIF,4,Carreta 5 Eixos,15344.6,222649.37
+NF-101107,2025-02-26,102,Indústria Química Delta,Químico,CIF,6,Toco,5828.6,82882.61
+NF-101108,2025-05-02,102,Indústria Química Delta,Químico,CIF,11,Truck,7233.3,72405.26
+NF-101109,2025-06-20,107,Rede Super Obra,Varejo,CIF,6,Carreta 5 Eixos,26279.3,244856.95
+NF-101110,2025-06-10,102,Indústria Química Delta,Químico,CIF,7,Toco,4936.2,39584.55
+NF-101111,2025-04-02,101,Construtora Horizonte,Construção Civil,CIF,11,Truck,10076.1,178388.22
+NF-101112,2025-10-23,103,Distribuidora Alfa Sul,Atacado,FOB,3,Toco,3450.1,30088.85
+NF-101113,2025-09-12,105,AgroFertil Norte,Agronegócio,FOB,1,Toco,5661.5,76135.82
+NF-101114,2025-10-07,108,Cerâmica Imperial,Construção Civil,FOB,12,Truck,12517.9,159780.96
+NF-101115,2025-05-17,103,Distribuidora Alfa Sul,Atacado,FOB,7,Carreta 5 Eixos,18899.1,270696.6
+NF-101116,2025-06-08,105,AgroFertil Norte,Agronegócio,FOB,7,Toco,4861.3,35909.73
+NF-101117,2025-01-22,106,Metalúrgica Brava,Industrial,CIF,3,Toco,3054.2,28440.01
+NF-101118,2025-12-12,105,AgroFertil Norte,Agronegócio,FOB,1,Carreta 5 Eixos,20940.6,141362.88
+NF-101119,2025-09-17,108,Cerâmica Imperial,Construção Civil,FOB,3,Carreta 5 Eixos,25509.1,334864.84
+NF-101120,2025-06-03,105,AgroFertil Norte,Agronegócio,FOB,11,Carreta 5 Eixos,25421.4,209918.82
+NF-101121,2025-02-04,104,Materiais Prime Ltda,Construção Civil,CIF,9,Carreta 5 Eixos,15970.6,196883.14
+NF-101122,2025-08-10,108,Cerâmica Imperial,Construção Civil,FOB,6,Toco,2756.7,40910.71
+NF-101123,2025-12-22,104,Materiais Prime Ltda,Construção Civil,CIF,6,Toco,5195.5,59215.07
+NF-101124,2025-03-09,107,Rede Super Obra,Varejo,CIF,4,Carreta LS,18315.1,311317.97
+NF-101125,2025-04-21,108,Cerâmica Imperial,Construção Civil,FOB,7,Toco,5396.1,40275.21
+NF-101126,2025-04-29,103,Distribuidora Alfa Sul,Atacado,FOB,3,Truck,12089.4,151861.76
+NF-101127,2025-09-15,102,Indústria Química Delta,Químico,CIF,1,Carreta 5 Eixos,15739.9,258367.74
+NF-101128,2025-10-17,103,Distribuidora Alfa Sul,Atacado,FOB,7,Carreta 5 Eixos,24098.2,266844.27
+NF-101129,2025-11-22,102,Indústria Química Delta,Químico,CIF,12,Toco,5230.5,72838.59
+NF-101130,2025-04-14,102,Indústria Química Delta,Químico,CIF,8,Truck,9639.3,167974.58
+NF-101131,2025-03-26,107,Rede Super Obra,Varejo,CIF,8,Carreta 5 Eixos,17386.4,123455.95
+NF-101132,2025-05-07,108,Cerâmica Imperial,Construção Civil,FOB,2,Toco,5187.2,66488.64
+NF-101133,2025-09-13,103,Distribuidora Alfa Sul,Atacado,FOB,8,Carreta 5 Eixos,25773.6,436202.38
+NF-101134,2025-09-22,108,Cerâmica Imperial,Construção Civil,FOB,8,Toco,4319.5,62631.01
+NF-101135,2025-12-18,102,Indústria Química Delta,Químico,CIF,9,Carreta 5 Eixos,19569.9,342548.82
+NF-101136,2025-10-26,103,Distribuidora Alfa Sul,Atacado,FOB,8,Truck,10428.4,131682.54
+NF-101137,2025-07-31,102,Indústria Química Delta,Químico,CIF,5,Toco,5258.8,85155.46
+NF-101138,2025-09-05,103,Distribuidora Alfa Sul,Atacado,FOB,6,Toco,5344.0,54689.59
+NF-101139,2025-08-28,105,AgroFertil Norte,Agronegócio,FOB,9,Carreta 5 Eixos,18175.7,172787.8
+NF-101140,2025-10-09,102,Indústria Química Delta,Químico,CIF,6,Carreta 5 Eixos,20861.0,368793.66
+NF-101141,2025-06-20,108,Cerâmica Imperial,Construção Civil,FOB,6,Carreta 5 Eixos,18661.1,170180.65
+NF-101142,2025-06-05,103,Distribuidora Alfa Sul,Atacado,FOB,11,Carreta 5 Eixos,18329.8,144151.39
+NF-101143,2025-08-05,107,Rede Super Obra,Varejo,CIF,3,Carreta LS,16806.9,222146.56
+NF-101144,2025-01-04,108,Cerâmica Imperial,Construção Civil,FOB,6,Truck,13034.9,171385.88
+NF-101145,2025-04-27,105,AgroFertil Norte,Agronegócio,FOB,8,Toco,3647.8,65238.11
+NF-101146,2025-01-31,107,Rede Super Obra,Varejo,CIF,7,Truck,11479.6,184635.65
+NF-101147,2025-07-06,103,Distribuidora Alfa Sul,Atacado,FOB,4,Truck,11678.3,135595.75
+NF-101148,2025-02-19,106,Metalúrgica Brava,Industrial,CIF,6,Truck,7279.7,106072.68
+NF-101149,2025-02-12,106,Metalúrgica Brava,Industrial,CIF,2,Toco,5230.0,51607.39
+NF-101150,2025-08-09,104,Materiais Prime Ltda,Construção Civil,CIF,6,Truck,12466.4,197760.77
+NF-101151,2025-09-14,103,Distribuidora Alfa Sul,Atacado,FOB,12,Carreta LS,23057.6,168246.87
+NF-101152,2025-01-02,104,Materiais Prime Ltda,Construção Civil,CIF,11,Carreta 5 Eixos,23086.8,258306.29
+NF-101153,2025-07-31,107,Rede Super Obra,Varejo,CIF,7,Carreta 5 Eixos,21846.1,350618.24
+NF-101154,2025-09-11,101,Construtora Horizonte,Construção Civil,CIF,7,Carreta 5 Eixos,12401.4,161032.53
+NF-101155,2025-06-10,106,Metalúrgica Brava,Industrial,CIF,12,Carreta 5 Eixos,20905.7,322691.6
+NF-101156,2025-07-15,104,Materiais Prime Ltda,Construção Civil,CIF,6,Truck,9197.3,136084.17
+NF-101157,2025-07-06,107,Rede Super Obra,Varejo,CIF,10,Truck,9986.4,160866.52
+NF-101158,2025-12-31,105,AgroFertil Norte,Agronegócio,FOB,3,Carreta 5 Eixos,18818.0,304025.5
+NF-101159,2025-12-19,104,Materiais Prime Ltda,Construção Civil,CIF,3,Carreta 5 Eixos,21247.2,209972.34
+NF-101160,2025-03-23,104,Materiais Prime Ltda,Construção Civil,CIF,4,Truck,10645.0,87497.22
+NF-101161,2025-03-17,107,Rede Super Obra,Varejo,CIF,6,Carreta 5 Eixos,15861.5,148665.46
+NF-101162,2025-01-03,103,Distribuidora Alfa Sul,Atacado,FOB,10,Truck,13488.4,110411.92
+NF-101163,2025-05-25,101,Construtora Horizonte,Construção Civil,CIF,2,Truck,10711.2,77180.16
+NF-101164,2025-07-24,106,Metalúrgica Brava,Industrial,CIF,12,Truck,10642.7,106087.58
+NF-101165,2025-01-06,101,Construtora Horizonte,Construção Civil,CIF,4,Truck,13402.9,103199.63
+NF-101166,2025-08-14,103,Distribuidora Alfa Sul,Atacado,FOB,7,Carreta 5 Eixos,18352.3,279770.78
+NF-101167,2025-01-31,108,Cerâmica Imperial,Construção Civil,FOB,5,Carreta 5 Eixos,13895.6,206117.06
+NF-101168,2025-08-10,106,Metalúrgica Brava,Industrial,CIF,9,Toco,5241.7,64598.64
+NF-101169,2025-07-08,102,Indústria Química Delta,Químico,CIF,4,Carreta 5 Eixos,21971.6,313318.69
+NF-101170,2025-05-01,104,Materiais Prime Ltda,Construção Civil,CIF,7,Truck,6546.6,46435.83
+NF-101171,2025-08-19,105,AgroFertil Norte,Agronegócio,FOB,4,Carreta LS,23953.0,219775.35
+NF-101172,2025-03-28,108,Cerâmica Imperial,Construção Civil,FOB,10,Carreta LS,29579.1,270425.29
+NF-101173,2025-09-21,101,Construtora Horizonte,Construção Civil,CIF,3,Carreta LS,22266.8,319768.14
+NF-101174,2025-07-16,106,Metalúrgica Brava,Industrial,CIF,5,Truck,8120.4,58966.09
+NF-101175,2025-04-07,104,Materiais Prime Ltda,Construção Civil,CIF,8,Carreta 5 Eixos,21483.3,369826.61
+NF-101176,2025-11-06,102,Indústria Química Delta,Químico,CIF,9,Truck,8493.7,73000.29
+NF-101177,2025-02-21,106,Metalúrgica Brava,Industrial,CIF,10,Carreta 5 Eixos,19381.4,212688.54
+NF-101178,2025-03-02,101,Construtora Horizonte,Construção Civil,CIF,8,Carreta LS,22446.0,263249.04
+NF-101179,2025-04-04,101,Construtora Horizonte,Construção Civil,CIF,5,Carreta LS,20565.9,312647.96
+NF-101180,2025-05-13,103,Distribuidora Alfa Sul,Atacado,FOB,3,Toco,5762.9,83134.1
+NF-101181,2025-10-29,104,Materiais Prime Ltda,Construção Civil,CIF,5,Carreta 5 Eixos,24830.7,422066.27
+NF-101182,2025-12-10,104,Materiais Prime Ltda,Construção Civil,CIF,7,Carreta 5 Eixos,16984.4,163548.91
+NF-101183,2025-05-02,104,Materiais Prime Ltda,Construção Civil,CIF,12,Truck,12948.7,174880.46
+NF-101184,2025-01-15,105,AgroFertil Norte,Agronegócio,FOB,5,Carreta 5 Eixos,19920.9,337740.24
+NF-101185,2025-05-03,104,Materiais Prime Ltda,Construção Civil,CIF,10,Carreta 5 Eixos,16998.6,283304.64
+NF-101186,2025-09-17,102,Indústria Química Delta,Químico,CIF,7,Truck,9294.0,74983.6
+NF-101187,2025-10-20,105,AgroFertil Norte,Agronegócio,FOB,3,Carreta 5 Eixos,12442.2,199120.06
+NF-101188,2025-08-20,107,Rede Super Obra,Varejo,CIF,7,Carreta LS,29851.5,372021.04
+NF-101189,2025-04-19,101,Construtora Horizonte,Construção Civil,CIF,9,Truck,10833.3,170679.51
+NF-101190,2025-01-23,102,Indústria Química Delta,Químico,CIF,11,Truck,8654.3,129814.68
+NF-101191,2025-01-18,103,Distribuidora Alfa Sul,Atacado,FOB,7,Truck,8385.1,75895.4
+NF-101192,2025-08-10,107,Rede Super Obra,Varejo,CIF,12,Toco,5472.6,56161.75
+NF-101193,2025-03-13,108,Cerâmica Imperial,Construção Civil,FOB,9,Toco,4953.4,49931.79
+NF-101194,2025-11-18,108,Cerâmica Imperial,Construção Civil,FOB,9,Truck,6619.7,105152.02
+NF-101195,2025-09-22,105,AgroFertil Norte,Agronegócio,FOB,2,Carreta 5 Eixos,20916.6,344634.29
+NF-101196,2025-01-23,101,Construtora Horizonte,Construção Civil,CIF,5,Truck,7092.5,80771.22
+NF-101197,2025-01-15,108,Cerâmica Imperial,Construção Civil,FOB,9,Carreta LS,23734.4,338885.3
+NF-101198,2025-01-02,102,Indústria Química Delta,Químico,CIF,2,Carreta 5 Eixos,15591.4,152030.32
+NF-101199,2025-09-11,105,AgroFertil Norte,Agronegócio,FOB,11,Truck,7565.4,77614.38
+NF-101200,2025-06-03,105,AgroFertil Norte,Agronegócio,FOB,2,Toco,3047.3,44011.4
+NF-101201,2025-10-26,101,Construtora Horizonte,Construção Civil,CIF,1,Carreta LS,29262.4,252400.45
+NF-101202,2025-10-22,105,AgroFertil Norte,Agronegócio,FOB,10,Carreta 5 Eixos,12277.9,204576.8
+NF-101203,2025-12-03,108,Cerâmica Imperial,Construção Civil,FOB,12,Carreta 5 Eixos,19420.1,221235.0
+NF-101204,2025-11-03,104,Materiais Prime Ltda,Construção Civil,CIF,8,Carreta LS,15518.9,171826.33
+NF-101205,2025-10-12,103,Distribuidora Alfa Sul,Atacado,FOB,8,Carreta 5 Eixos,20890.4,139792.89
+NF-101206,2025-03-21,107,Rede Super Obra,Varejo,CIF,9,Toco,3076.2,25745.01
+NF-101207,2025-04-02,107,Rede Super Obra,Varejo,CIF,10,Truck,6891.5,57153.82
+NF-101208,2025-10-28,105,AgroFertil Norte,Agronegócio,FOB,5,Carreta 5 Eixos,13247.3,159370.52
+NF-101209,2025-03-18,104,Materiais Prime Ltda,Construção Civil,CIF,9,Toco,5860.6,41761.64
+NF-101210,2025-09-24,106,Metalúrgica Brava,Industrial,CIF,2,Carreta 5 Eixos,13274.2,162692.32
+NF-101211,2025-11-08,105,AgroFertil Norte,Agronegócio,FOB,4,Truck,9731.8,150607.41
+NF-101212,2025-10-10,107,Rede Super Obra,Varejo,CIF,5,Truck,8299.2,107452.4
+NF-101213,2025-11-09,106,Metalúrgica Brava,Industrial,CIF,9,Toco,3290.0,33457.44
+NF-101214,2025-11-25,107,Rede Super Obra,Varejo,CIF,2,Toco,3995.7,40050.89
+NF-101215,2025-09-11,107,Rede Super Obra,Varejo,CIF,4,Carreta LS,30198.9,347049.12
+NF-101216,2025-08-31,108,Cerâmica Imperial,Construção Civil,FOB,6,Carreta LS,26768.6,443705.72
+NF-101217,2025-07-22,107,Rede Super Obra,Varejo,CIF,11,Carreta 5 Eixos,20414.9,193679.5
+NF-101218,2025-12-13,104,Materiais Prime Ltda,Construção Civil,CIF,3,Toco,3407.0,35808.08
+NF-101219,2025-06-08,108,Cerâmica Imperial,Construção Civil,FOB,7,Carreta LS,16933.7,176421.41
+NF-101220,2025-12-03,108,Cerâmica Imperial,Construção Civil,FOB,12,Truck,9379.5,72427.21
+NF-101221,2025-12-29,104,Materiais Prime Ltda,Construção Civil,CIF,8,Toco,3737.4,32704.71
+NF-101222,2025-07-27,103,Distribuidora Alfa Sul,Atacado,FOB,12,Toco,4030.4,28070.04
+NF-101223,2025-06-25,103,Distribuidora Alfa Sul,Atacado,FOB,3,Toco,5324.4,62791.2
+NF-101224,2025-03-11,104,Materiais Prime Ltda,Construção Civil,CIF,8,Carreta 5 Eixos,14592.6,167698.08
+NF-101225,2025-02-13,102,Indústria Química Delta,Químico,CIF,4,Carreta 5 Eixos,16263.8,227054.38
+NF-101226,2025-10-13,103,Distribuidora Alfa Sul,Atacado,FOB,2,Carreta 5 Eixos,14558.1,143534.91
+NF-101227,2025-10-27,105,AgroFertil Norte,Agronegócio,FOB,9,Carreta 5 Eixos,22401.0,183895.76
+NF-101228,2025-12-07,104,Materiais Prime Ltda,Construção Civil,CIF,9,Truck,10105.3,87527.23
+NF-101229,2025-02-05,102,Indústria Química Delta,Químico,CIF,9,Carreta 5 Eixos,19434.6,308577.14
+NF-101230,2025-05-11,103,Distribuidora Alfa Sul,Atacado,FOB,11,Toco,2935.8,49013.22
+NF-101231,2025-04-03,106,Metalúrgica Brava,Industrial,CIF,7,Truck,8069.4,122535.2
+NF-101232,2025-05-31,104,Materiais Prime Ltda,Construção Civil,CIF,1,Carreta 5 Eixos,15812.3,228278.77
+NF-101233,2025-04-30,105,AgroFertil Norte,Agronegócio,FOB,9,Toco,3409.0,24246.11
+NF-101234,2025-08-13,106,Metalúrgica Brava,Industrial,CIF,11,Carreta 5 Eixos,18336.1,194679.91
+NF-101235,2025-01-05,103,Distribuidora Alfa Sul,Atacado,FOB,1,Toco,3186.1,52115.45
+NF-101236,2025-12-06,106,Metalúrgica Brava,Industrial,CIF,4,Truck,13384.0,220997.64
+NF-101237,2025-10-11,108,Cerâmica Imperial,Construção Civil,FOB,3,Carreta 5 Eixos,17348.9,115948.56
+NF-101238,2025-10-18,107,Rede Super Obra,Varejo,CIF,11,Truck,9913.3,64851.88
+NF-101239,2025-03-03,108,Cerâmica Imperial,Construção Civil,FOB,4,Truck,13616.6,155939.34
+NF-101240,2025-12-23,106,Metalúrgica Brava,Industrial,CIF,1,Carreta LS,27829.9,205161.1
+NF-101241,2025-10-09,102,Indústria Química Delta,Químico,CIF,1,Carreta 5 Eixos,13660.6,126786.86
+NF-101242,2025-11-30,106,Metalúrgica Brava,Industrial,CIF,1,Truck,12584.1,134360.72
+NF-101243,2025-04-04,104,Materiais Prime Ltda,Construção Civil,CIF,2,Carreta LS,24176.5,188148.54
+NF-101244,2025-04-11,108,Cerâmica Imperial,Construção Civil,FOB,8,Carreta 5 Eixos,19932.8,230760.27
+NF-101245,2025-09-18,102,Indústria Química Delta,Químico,CIF,6,Carreta 5 Eixos,24063.3,431294.92
+NF-101246,2025-09-07,108,Cerâmica Imperial,Construção Civil,FOB,3,Carreta 5 Eixos,20096.3,244989.71
+NF-101247,2025-08-10,105,AgroFertil Norte,Agronegócio,FOB,3,Toco,3365.3,38235.72
+NF-101248,2025-11-26,108,Cerâmica Imperial,Construção Civil,FOB,5,Truck,11596.6,87292.57
+NF-101249,2025-10-15,103,Distribuidora Alfa Sul,Atacado,FOB,8,Truck,6981.4,45679.56
+NF-101250,2025-01-30,104,Materiais Prime Ltda,Construção Civil,CIF,2,Truck,7387.6,72376.07
+NF-101251,2025-12-10,101,Construtora Horizonte,Construção Civil,CIF,10,Truck,7852.4,139397.48
+NF-101252,2025-03-18,107,Rede Super Obra,Varejo,CIF,2,Truck,10091.1,155339.54
+NF-101253,2025-07-03,101,Construtora Horizonte,Construção Civil,CIF,5,Carreta 5 Eixos,20595.7,176847.11
+NF-101254,2025-07-30,106,Metalúrgica Brava,Industrial,CIF,7,Carreta 5 Eixos,20206.5,180866.31
+NF-101255,2025-05-25,108,Cerâmica Imperial,Construção Civil,FOB,10,Truck,8536.0,93552.2
+NF-101256,2025-04-29,105,AgroFertil Norte,Agronegócio,FOB,9,Truck,11034.7,131980.22
+NF-101257,2025-04-03,107,Rede Super Obra,Varejo,CIF,5,Truck,9652.5,159073.68
+NF-101258,2025-05-31,106,Metalúrgica Brava,Industrial,CIF,3,Carreta 5 Eixos,15011.5,142978.87
+NF-101259,2025-05-30,103,Distribuidora Alfa Sul,Atacado,FOB,10,Truck,12098.3,107333.6
+NF-101260,2025-08-07,103,Distribuidora Alfa Sul,Atacado,FOB,6,Carreta 5 Eixos,20937.6,149181.86
+NF-101261,2025-10-25,104,Materiais Prime Ltda,Construção Civil,CIF,9,Carreta 5 Eixos,26222.8,198989.23
+NF-101262,2025-10-02,106,Metalúrgica Brava,Industrial,CIF,6,Carreta 5 Eixos,22169.5,190239.88
+NF-101263,2025-11-24,101,Construtora Horizonte,Construção Civil,CIF,10,Carreta 5 Eixos,17320.3,254668.09
+NF-101264,2025-11-01,102,Indústria Química Delta,Químico,CIF,11,Truck,7432.9,74812.12
+NF-101265,2025-06-02,107,Rede Super Obra,Varejo,CIF,9,Carreta LS,20277.1,201702.79
+NF-101266,2025-11-26,102,Indústria Química Delta,Químico,CIF,12,Toco,4576.7,69463.38
+NF-101267,2025-06-11,108,Cerâmica Imperial,Construção Civil,FOB,8,Truck,6489.1,42296.39
+NF-101268,2025-01-12,108,Cerâmica Imperial,Construção Civil,FOB,7,Carreta 5 Eixos,21290.3,140379.81
+NF-101269,2025-06-15,108,Cerâmica Imperial,Construção Civil,FOB,8,Carreta 5 Eixos,14667.8,208216.77
+NF-101270,2025-06-25,104,Materiais Prime Ltda,Construção Civil,CIF,10,Truck,11514.1,172838.73
+NF-101271,2025-09-17,107,Rede Super Obra,Varejo,CIF,11,Carreta LS,22311.6,384478.97
+NF-101272,2025-12-18,101,Construtora Horizonte,Construção Civil,CIF,10,Truck,12120.5,170053.27
+NF-101273,2025-12-07,106,Metalúrgica Brava,Industrial,CIF,2,Toco,3369.4,44384.07
+NF-101274,2025-11-23,101,Construtora Horizonte,Construção Civil,CIF,8,Toco,5604.9,91700.81
+NF-101275,2025-10-29,103,Distribuidora Alfa Sul,Atacado,FOB,7,Toco,2885.0,22939.05
+NF-101276,2025-06-21,107,Rede Super Obra,Varejo,CIF,3,Truck,10878.8,137284.65
+NF-101277,2025-10-31,106,Metalúrgica Brava,Industrial,CIF,10,Toco,3389.0,23536.54
+NF-101278,2025-07-05,108,Cerâmica Imperial,Construção Civil,FOB,10,Toco,2854.4,38912.34
+NF-101279,2025-10-05,108,Cerâmica Imperial,Construção Civil,FOB,5,Carreta LS,16223.6,253946.48
+NF-101280,2025-07-18,108,Cerâmica Imperial,Construção Civil,FOB,1,Toco,3789.5,35779.28
+NF-101281,2025-05-04,103,Distribuidora Alfa Sul,Atacado,FOB,4,Truck,11603.5,157867.99
+NF-101282,2025-05-05,102,Indústria Química Delta,Químico,CIF,4,Carreta LS,28246.0,441775.62
+NF-101283,2025-12-27,108,Cerâmica Imperial,Construção Civil,FOB,9,Carreta 5 Eixos,14879.7,156446.53
+NF-101284,2025-05-30,103,Distribuidora Alfa Sul,Atacado,FOB,8,Toco,4720.7,78841.27
+NF-101285,2025-10-04,102,Indústria Química Delta,Químico,CIF,7,Truck,8079.8,75368.52
+NF-101286,2025-08-02,105,AgroFertil Norte,Agronegócio,FOB,6,Carreta LS,21916.2,163331.99
+NF-101287,2025-06-07,101,Construtora Horizonte,Construção Civil,CIF,6,Toco,5097.0,47546.04
+NF-101288,2025-11-15,102,Indústria Química Delta,Químico,CIF,4,Carreta 5 Eixos,15391.0,266565.91
+NF-101289,2025-12-25,107,Rede Super Obra,Varejo,CIF,4,Carreta LS,23170.5,212791.78
+NF-101290,2025-04-17,105,AgroFertil Norte,Agronegócio,FOB,3,Carreta LS,25709.0,439435.73
+NF-101291,2025-05-18,105,AgroFertil Norte,Agronegócio,FOB,1,Truck,12379.3,168329.1
+NF-101292,2025-06-26,104,Materiais Prime Ltda,Construção Civil,CIF,4,Truck,13036.9,199235.34
+NF-101293,2025-07-26,105,AgroFertil Norte,Agronegócio,FOB,5,Toco,5876.7,99994.87
+NF-101294,2025-08-08,107,Rede Super Obra,Varejo,CIF,1,Carreta 5 Eixos,20928.2,353677.65
+NF-101295,2025-06-01,104,Materiais Prime Ltda,Construção Civil,CIF,10,Toco,3712.5,61180.93
+NF-101296,2025-05-05,106,Metalúrgica Brava,Industrial,CIF,10,Carreta LS,15303.6,120812.31
+NF-101297,2025-07-31,104,Materiais Prime Ltda,Construção Civil,CIF,7,Toco,2984.4,34460.5
+NF-101298,2025-06-27,101,Construtora Horizonte,Construção Civil,CIF,2,Carreta 5 Eixos,22171.3,346621.8
+NF-101299,2025-01-16,108,Cerâmica Imperial,Construção Civil,FOB,8,Carreta 5 Eixos,14407.2,154174.57
+NF-101300,2025-04-10,102,Indústria Química Delta,Químico,CIF,2,Truck,12992.6,215443.27
+NF-101301,2025-02-21,106,Metalúrgica Brava,Industrial,CIF,2,Toco,4654.5,57032.38
+NF-101302,2025-03-16,105,AgroFertil Norte,Agronegócio,FOB,5,Toco,5452.6,73638.85
+NF-101303,2025-03-11,108,Cerâmica Imperial,Construção Civil,FOB,8,Carreta 5 Eixos,13629.0,136380.02
+NF-101304,2025-04-16,108,Cerâmica Imperial,Construção Civil,FOB,8,Truck,9133.8,134922.66
+NF-101305,2025-04-18,106,Metalúrgica Brava,Industrial,CIF,12,Carreta LS,28288.7,281379.04
+NF-101306,2025-01-29,104,Materiais Prime Ltda,Construção Civil,CIF,4,Carreta 5 Eixos,24602.9,306963.1
+NF-101307,2025-06-03,105,AgroFertil Norte,Agronegócio,FOB,8,Carreta LS,16973.9,186094.57
+NF-101308,2025-03-15,105,AgroFertil Norte,Agronegócio,FOB,1,Carreta LS,28307.3,354710.45
+NF-101309,2025-07-09,101,Construtora Horizonte,Construção Civil,CIF,12,Toco,4698.7,39822.34
+NF-101310,2025-10-25,106,Metalúrgica Brava,Industrial,CIF,4,Carreta 5 Eixos,19571.2,316747.65
+NF-101311,2025-05-29,101,Construtora Horizonte,Construção Civil,CIF,11,Truck,9124.6,91221.97
+NF-101312,2025-02-21,104,Materiais Prime Ltda,Construção Civil,CIF,3,Toco,3068.5,43025.11
+NF-101313,2025-04-14,105,AgroFertil Norte,Agronegócio,FOB,2,Truck,10283.4,156493.8
+NF-101314,2025-03-02,101,Construtora Horizonte,Construção Civil,CIF,5,Truck,8761.3,71892.15
+NF-101315,2025-03-01,107,Rede Super Obra,Varejo,CIF,6,Truck,13612.7,196697.39
+NF-101316,2025-08-09,105,AgroFertil Norte,Agronegócio,FOB,3,Toco,4321.2,71609.62
+NF-101317,2025-09-05,103,Distribuidora Alfa Sul,Atacado,FOB,12,Carreta LS,25983.2,242391.05
+NF-101318,2025-04-11,103,Distribuidora Alfa Sul,Atacado,FOB,7,Truck,11476.8,144319.17
+NF-101319,2025-12-12,102,Indústria Química Delta,Químico,CIF,1,Carreta LS,26339.8,172484.77
+NF-101320,2025-08-18,104,Materiais Prime Ltda,Construção Civil,CIF,3,Carreta 5 Eixos,13624.0,168030.07
+NF-101321,2025-07-02,108,Cerâmica Imperial,Construção Civil,FOB,4,Toco,5039.0,58566.61
+NF-101322,2025-09-01,105,AgroFertil Norte,Agronegócio,FOB,4,Carreta 5 Eixos,15039.4,192443.04
+NF-101323,2025-07-21,108,Cerâmica Imperial,Construção Civil,FOB,8,Carreta 5 Eixos,23083.9,415496.2
+NF-101324,2025-08-16,108,Cerâmica Imperial,Construção Civil,FOB,11,Truck,11260.1,121943.96
+NF-101325,2025-05-12,107,Rede Super Obra,Varejo,CIF,6,Toco,4236.6,60409.86
+NF-101326,2025-08-15,105,AgroFertil Norte,Agronegócio,FOB,6,Truck,7069.6,75423.13
+NF-101327,2025-07-03,106,Metalúrgica Brava,Industrial,CIF,7,Truck,11046.3,159518.53
+NF-101328,2025-11-17,106,Metalúrgica Brava,Industrial,CIF,9,Carreta 5 Eixos,18564.7,322605.72
+NF-101329,2025-12-12,104,Materiais Prime Ltda,Construção Civil,CIF,2,Carreta LS,18363.6,303960.38
+NF-101330,2025-08-26,104,Materiais Prime Ltda,Construção Civil,CIF,12,Truck,13138.2,235612.75
+NF-101331,2025-08-09,102,Indústria Química Delta,Químico,CIF,11,Carreta LS,18018.4,229494.51
+NF-101332,2025-06-12,106,Metalúrgica Brava,Industrial,CIF,3,Toco,2946.4,48553.79
+NF-101333,2025-12-28,103,Distribuidora Alfa Sul,Atacado,FOB,7,Truck,7692.6,101809.85
+NF-101334,2025-03-09,104,Materiais Prime Ltda,Construção Civil,CIF,1,Truck,7958.2,86015.64
+NF-101335,2025-05-01,103,Distribuidora Alfa Sul,Atacado,FOB,5,Carreta LS,26718.6,335808.3
+NF-101336,2025-02-04,106,Metalúrgica Brava,Industrial,CIF,11,Carreta LS,25087.9,441760.15
+NF-101337,2025-06-02,108,Cerâmica Imperial,Construção Civil,FOB,6,Toco,3449.8,23579.01
+NF-101338,2025-01-22,101,Construtora Horizonte,Construção Civil,CIF,11,Toco,5798.1,85351.69
+NF-101339,2025-11-21,107,Rede Super Obra,Varejo,CIF,11,Carreta 5 Eixos,18330.4,166789.8
+NF-101340,2025-07-12,108,Cerâmica Imperial,Construção Civil,FOB,6,Truck,12506.1,180668.95
+NF-101341,2025-12-15,103,Distribuidora Alfa Sul,Atacado,FOB,10,Toco,5269.8,55621.92
+NF-101342,2025-05-06,103,Distribuidora Alfa Sul,Atacado,FOB,2,Truck,7880.4,117655.48
+NF-101343,2025-05-17,104,Materiais Prime Ltda,Construção Civil,CIF,8,Carreta 5 Eixos,25974.5,310044.43
+NF-101344,2025-11-25,107,Rede Super Obra,Varejo,CIF,3,Truck,12833.9,115215.81
+NF-101345,2025-10-11,101,Construtora Horizonte,Construção Civil,CIF,12,Truck,9199.8,84282.22
+NF-101346,2025-05-29,101,Construtora Horizonte,Construção Civil,CIF,7,Toco,4939.5,60888.46
+NF-101347,2025-02-22,104,Materiais Prime Ltda,Construção Civil,CIF,7,Carreta 5 Eixos,19489.1,200054.11
+NF-101348,2025-07-04,106,Metalúrgica Brava,Industrial,CIF,3,Carreta 5 Eixos,14332.9,210810.6
+NF-101349,2025-07-28,102,Indústria Química Delta,Químico,CIF,5,Truck,8592.0,150058.17
+NF-101350,2025-03-11,102,Indústria Química Delta,Químico,CIF,7,Toco,4435.3,50832.86
+NF-101351,2025-05-14,101,Construtora Horizonte,Construção Civil,CIF,5,Carreta 5 Eixos,19385.9,334817.74
+NF-101352,2025-06-22,105,AgroFertil Norte,Agronegócio,FOB,4,Truck,11836.4,204906.22
+NF-101353,2025-05-21,108,Cerâmica Imperial,Construção Civil,FOB,6,Carreta 5 Eixos,25226.3,346463.25
+NF-101354,2025-02-26,103,Distribuidora Alfa Sul,Atacado,FOB,4,Truck,7486.2,64031.4
+NF-101355,2025-06-01,104,Materiais Prime Ltda,Construção Civil,CIF,6,Truck,12018.2,166612.27
+NF-101356,2025-10-13,107,Rede Super Obra,Varejo,CIF,6,Carreta 5 Eixos,17769.0,266268.89
+NF-101357,2025-07-29,104,Materiais Prime Ltda,Construção Civil,CIF,11,Truck,12592.3,180868.52
+NF-101358,2025-12-17,101,Construtora Horizonte,Construção Civil,CIF,7,Truck,8344.4,148649.01
+NF-101359,2025-04-21,106,Metalúrgica Brava,Industrial,CIF,8,Truck,8330.9,81142.66
+NF-101360,2025-11-08,102,Indústria Química Delta,Químico,CIF,2,Carreta 5 Eixos,12286.3,191058.61
+NF-101361,2025-07-21,105,AgroFertil Norte,Agronegócio,FOB,4,Truck,12940.2,104256.09
+NF-101362,2025-08-26,103,Distribuidora Alfa Sul,Atacado,FOB,2,Carreta 5 Eixos,15980.9,190655.09
+NF-101363,2025-03-16,105,AgroFertil Norte,Agronegócio,FOB,4,Carreta 5 Eixos,22189.8,195083.6
+NF-101364,2025-05-06,107,Rede Super Obra,Varejo,CIF,4,Carreta LS,16792.0,226358.08
+NF-101365,2025-10-28,105,AgroFertil Norte,Agronegócio,FOB,7,Carreta LS,19758.7,136371.77
+NF-101366,2025-01-06,102,Indústria Química Delta,Químico,CIF,2,Carreta 5 Eixos,16459.9,215862.68
+NF-101367,2025-05-03,108,Cerâmica Imperial,Construção Civil,FOB,10,Truck,10277.6,151771.68
+NF-101368,2025-01-26,104,Materiais Prime Ltda,Construção Civil,CIF,2,Truck,8183.4,115603.61
+NF-101369,2025-10-23,101,Construtora Horizonte,Construção Civil,CIF,7,Carreta 5 Eixos,17849.0,163810.54
+NF-101370,2025-02-10,108,Cerâmica Imperial,Construção Civil,FOB,2,Carreta LS,25653.0,295390.04
+NF-101371,2025-08-23,101,Construtora Horizonte,Construção Civil,CIF,10,Carreta LS,19723.9,342529.07
+NF-101372,2025-03-03,106,Metalúrgica Brava,Industrial,CIF,7,Carreta 5 Eixos,13279.8,216263.26
+NF-101373,2025-03-06,105,AgroFertil Norte,Agronegócio,FOB,7,Toco,5652.9,88616.05
+NF-101374,2025-06-11,105,AgroFertil Norte,Agronegócio,FOB,7,Truck,11638.3,136929.79
+NF-101375,2025-05-26,105,AgroFertil Norte,Agronegócio,FOB,7,Truck,11460.0,78214.74
+NF-101376,2025-04-11,106,Metalúrgica Brava,Industrial,CIF,10,Toco,5038.0,66593.52
+NF-101377,2025-11-10,106,Metalúrgica Brava,Industrial,CIF,10,Truck,11152.0,91480.98
+NF-101378,2025-09-24,101,Construtora Horizonte,Construção Civil,CIF,1,Carreta 5 Eixos,21262.3,366189.88
+NF-101379,2025-01-27,103,Distribuidora Alfa Sul,Atacado,FOB,12,Carreta LS,30489.2,300896.54
+NF-101380,2025-11-16,105,AgroFertil Norte,Agronegócio,FOB,5,Carreta LS,28741.4,283803.59
+NF-101381,2025-08-20,105,AgroFertil Norte,Agronegócio,FOB,8,Carreta 5 Eixos,24621.9,205363.46
+NF-101382,2025-04-15,108,Cerâmica Imperial,Construção Civil,FOB,4,Toco,5670.4,55658.78
+NF-101383,2025-07-07,106,Metalúrgica Brava,Industrial,CIF,3,Toco,4402.5,50250.0
+NF-101384,2025-12-28,102,Indústria Química Delta,Químico,CIF,3,Carreta LS,25095.5,174101.63
+NF-101385,2025-11-24,107,Rede Super Obra,Varejo,CIF,3,Toco,4651.9,77444.21
+NF-101386,2025-07-15,102,Indústria Química Delta,Químico,CIF,2,Toco,5164.3,55097.19
+NF-101387,2025-09-23,104,Materiais Prime Ltda,Construção Civil,CIF,2,Carreta 5 Eixos,16710.1,275147.62
+NF-101388,2025-07-28,107,Rede Super Obra,Varejo,CIF,9,Carreta 5 Eixos,16123.7,126887.4
+NF-101389,2025-02-21,104,Materiais Prime Ltda,Construção Civil,CIF,5,Truck,11679.5,181470.56
+NF-101390,2025-07-22,103,Distribuidora Alfa Sul,Atacado,FOB,7,Truck,8450.5,145028.27
+NF-101391,2025-11-23,105,AgroFertil Norte,Agronegócio,FOB,8,Carreta 5 Eixos,25374.8,217257.31
+NF-101392,2025-07-28,108,Cerâmica Imperial,Construção Civil,FOB,1,Carreta 5 Eixos,20040.1,262320.93
+NF-101393,2025-05-07,103,Distribuidora Alfa Sul,Atacado,FOB,4,Carreta 5 Eixos,17130.1,244660.25
+NF-101394,2025-07-28,104,Materiais Prime Ltda,Construção Civil,CIF,4,Truck,8247.1,133611.74
+NF-101395,2025-03-22,107,Rede Super Obra,Varejo,CIF,4,Truck,9316.7,164245.75
+NF-101396,2025-11-19,106,Metalúrgica Brava,Industrial,CIF,9,Carreta 5 Eixos,15032.7,107402.88
+NF-101397,2025-08-07,107,Rede Super Obra,Varejo,CIF,1,Toco,4830.2,59169.88
+NF-101398,2025-04-05,108,Cerâmica Imperial,Construção Civil,FOB,8,Truck,11440.0,194261.24
+NF-101399,2025-09-04,104,Materiais Prime Ltda,Construção Civil,CIF,5,Toco,5252.4,57064.63
+NF-101400,2025-01-11,108,Cerâmica Imperial,Construção Civil,FOB,10,Truck,9456.6,124262.73
+NF-101401,2025-10-28,108,Cerâmica Imperial,Construção Civil,FOB,8,Carreta LS,18821.2,172542.55
+NF-101402,2025-05-26,102,Indústria Química Delta,Químico,CIF,11,Truck,10809.1,84247.1
+NF-101403,2025-03-15,108,Cerâmica Imperial,Construção Civil,FOB,5,Toco,3816.5,30037.65
+NF-101404,2025-11-01,107,Rede Super Obra,Varejo,CIF,2,Carreta LS,30945.9,367782.65
+NF-101405,2025-06-15,101,Construtora Horizonte,Construção Civil,CIF,8,Carreta LS,15640.1,128559.97
+NF-101406,2025-10-20,102,Indústria Química Delta,Químico,CIF,7,Truck,10392.8,103947.17
+NF-101407,2025-09-28,102,Indústria Química Delta,Químico,CIF,1,Carreta 5 Eixos,21609.2,176675.51
+NF-101408,2025-01-07,106,Metalúrgica Brava,Industrial,CIF,10,Carreta 5 Eixos,26369.9,304215.41
+NF-101409,2025-03-13,104,Materiais Prime Ltda,Construção Civil,CIF,5,Toco,5442.5,87202.67
+NF-101410,2025-07-11,104,Materiais Prime Ltda,Construção Civil,CIF,7,Toco,3256.2,50439.53
+NF-101411,2025-01-03,102,Indústria Química Delta,Químico,CIF,5,Carreta 5 Eixos,24428.8,254623.12
+NF-101412,2025-12-30,105,AgroFertil Norte,Agronegócio,FOB,2,Carreta 5 Eixos,19930.0,346681.64
+NF-101413,2025-03-06,107,Rede Super Obra,Varejo,CIF,12,Carreta LS,17766.5,242184.13
+NF-101414,2025-06-19,102,Indústria Química Delta,Químico,CIF,5,Truck,7163.2,123227.96
+NF-101415,2025-04-22,107,Rede Super Obra,Varejo,CIF,1,Toco,5085.5,56673.3
+NF-101416,2025-06-16,102,Indústria Química Delta,Químico,CIF,9,Carreta 5 Eixos,17834.2,250965.91
+NF-101417,2025-09-14,101,Construtora Horizonte,Construção Civil,CIF,1,Truck,12441.0,102786.94
+NF-101418,2025-01-30,106,Metalúrgica Brava,Industrial,CIF,3,Carreta LS,17172.0,279461.88
+NF-101419,2025-12-08,103,Distribuidora Alfa Sul,Atacado,FOB,3,Carreta LS,22258.9,382437.42
+NF-101420,2025-08-23,107,Rede Super Obra,Varejo,CIF,2,Toco,5095.1,49651.12
+NF-101421,2025-06-22,104,Materiais Prime Ltda,Construção Civil,CIF,1,Truck,12443.3,80909.76
+NF-101422,2025-12-11,105,AgroFertil Norte,Agronegócio,FOB,11,Truck,13005.8,193234.16
+NF-101423,2025-03-21,108,Cerâmica Imperial,Construção Civil,FOB,12,Carreta 5 Eixos,20904.3,260116.72
+NF-101424,2025-10-29,101,Construtora Horizonte,Construção Civil,CIF,5,Carreta 5 Eixos,19989.5,171236.44
+NF-101425,2025-06-16,103,Distribuidora Alfa Sul,Atacado,FOB,9,Truck,7119.1,101059.65
+NF-101426,2025-12-20,101,Construtora Horizonte,Construção Civil,CIF,2,Truck,13131.8,230831.34
+NF-101427,2025-07-24,105,AgroFertil Norte,Agronegócio,FOB,5,Truck,11523.7,77031.85
+NF-101428,2025-03-03,106,Metalúrgica Brava,Industrial,CIF,2,Truck,8814.7,77404.65
+NF-101429,2025-12-27,106,Metalúrgica Brava,Industrial,CIF,4,Carreta 5 Eixos,24927.7,225531.25
+NF-101430,2025-01-11,103,Distribuidora Alfa Sul,Atacado,FOB,7,Truck,6327.6,113700.92
+NF-101431,2025-03-13,108,Cerâmica Imperial,Construção Civil,FOB,7,Carreta LS,27413.9,343328.05
+NF-101432,2025-10-19,103,Distribuidora Alfa Sul,Atacado,FOB,3,Truck,11181.9,157012.09
+NF-101433,2025-01-03,108,Cerâmica Imperial,Construção Civil,FOB,3,Toco,3709.9,48586.57
+NF-101434,2025-01-03,107,Rede Super Obra,Varejo,CIF,4,Truck,11941.9,83245.32
+NF-101435,2025-03-22,102,Indústria Química Delta,Químico,CIF,8,Carreta LS,18724.0,136017.06
+NF-101436,2025-04-19,102,Indústria Química Delta,Químico,CIF,6,Truck,7138.9,117558.73
+NF-101437,2025-02-21,107,Rede Super Obra,Varejo,CIF,1,Toco,5396.2,86472.39
+NF-101438,2025-09-27,107,Rede Super Obra,Varejo,CIF,9,Carreta 5 Eixos,20111.4,179993.63
+NF-101439,2025-11-09,101,Construtora Horizonte,Construção Civil,CIF,4,Carreta LS,20826.7,193069.03
+NF-101440,2025-08-26,108,Cerâmica Imperial,Construção Civil,FOB,7,Toco,4854.0,83788.76
+NF-101441,2025-03-05,103,Distribuidora Alfa Sul,Atacado,FOB,6,Truck,6480.4,91235.25
+NF-101442,2025-05-06,106,Metalúrgica Brava,Industrial,CIF,10,Carreta LS,27515.7,212369.92
+NF-101443,2025-02-07,108,Cerâmica Imperial,Construção Civil,FOB,3,Truck,9759.5,103941.54
+NF-101444,2025-04-29,104,Materiais Prime Ltda,Construção Civil,CIF,2,Toco,5256.4,48382.12
+NF-101445,2025-02-05,108,Cerâmica Imperial,Construção Civil,FOB,5,Truck,10281.9,112431.3
+NF-101446,2025-01-12,102,Indústria Química Delta,Químico,CIF,6,Toco,5782.1,101476.69
+NF-101447,2025-03-01,106,Metalúrgica Brava,Industrial,CIF,4,Truck,8723.4,68543.06
+NF-101448,2025-03-15,101,Construtora Horizonte,Construção Civil,CIF,12,Toco,5513.8,39775.91
+NF-101449,2025-04-28,107,Rede Super Obra,Varejo,CIF,7,Toco,5231.6,69128.19
+NF-101450,2025-09-11,103,Distribuidora Alfa Sul,Atacado,FOB,9,Toco,3363.6,50392.81
+NF-101451,2025-09-14,108,Cerâmica Imperial,Construção Civil,FOB,2,Truck,10698.5,125370.2
+NF-101452,2025-07-20,107,Rede Super Obra,Varejo,CIF,4,Toco,3953.7,65372.55
+NF-101453,2025-11-26,102,Indústria Química Delta,Químico,CIF,10,Carreta 5 Eixos,17893.2,243792.01
+NF-101454,2025-11-18,108,Cerâmica Imperial,Construção Civil,FOB,10,Truck,10503.3,96312.2
+NF-101455,2025-06-04,103,Distribuidora Alfa Sul,Atacado,FOB,10,Truck,9036.8,136741.12
+NF-101456,2025-08-04,101,Construtora Horizonte,Construção Civil,CIF,5,Carreta 5 Eixos,20877.5,336325.88
+NF-101457,2025-08-08,105,AgroFertil Norte,Agronegócio,FOB,2,Carreta 5 Eixos,20692.3,321419.52
+NF-101458,2025-01-03,102,Indústria Química Delta,Químico,CIF,9,Carreta LS,18860.6,318121.17
+NF-101459,2025-09-08,106,Metalúrgica Brava,Industrial,CIF,10,Carreta LS,19436.7,199120.0
+NF-101460,2025-04-21,107,Rede Super Obra,Varejo,CIF,12,Toco,4383.9,78549.8
+NF-101461,2025-07-01,103,Distribuidora Alfa Sul,Atacado,FOB,9,Carreta 5 Eixos,18191.5,148240.53
+NF-101462,2025-05-17,102,Indústria Química Delta,Químico,CIF,9,Truck,12452.0,139815.39
+NF-101463,2025-03-23,106,Metalúrgica Brava,Industrial,CIF,7,Carreta LS,22409.8,347638.91
+NF-101464,2025-07-15,108,Cerâmica Imperial,Construção Civil,FOB,2,Carreta 5 Eixos,18832.7,192614.81
+NF-101465,2025-12-20,102,Indústria Química Delta,Químico,CIF,3,Toco,4782.8,31715.77
+NF-101466,2025-04-17,108,Cerâmica Imperial,Construção Civil,FOB,11,Toco,2959.7,53060.54
+NF-101467,2025-12-17,103,Distribuidora Alfa Sul,Atacado,FOB,12,Toco,4654.2,68616.61
+NF-101468,2025-04-03,103,Distribuidora Alfa Sul,Atacado,FOB,12,Toco,5090.3,45673.55
+NF-101469,2025-01-31,103,Distribuidora Alfa Sul,Atacado,FOB,9,Truck,7401.8,67689.49
+NF-101470,2025-07-18,104,Materiais Prime Ltda,Construção Civil,CIF,4,Toco,3914.1,40447.8
+NF-101471,2025-05-26,108,Cerâmica Imperial,Construção Civil,FOB,8,Carreta 5 Eixos,25485.9,286503.39
+NF-101472,2025-01-16,105,AgroFertil Norte,Agronegócio,FOB,11,Carreta LS,17932.3,156945.95
+NF-101473,2025-03-31,107,Rede Super Obra,Varejo,CIF,1,Toco,3173.6,21647.22
+NF-101474,2025-09-22,103,Distribuidora Alfa Sul,Atacado,FOB,5,Truck,6329.6,91246.13
+NF-101475,2025-05-02,106,Metalúrgica Brava,Industrial,CIF,5,Truck,6754.2,111521.8
+NF-101476,2025-01-07,103,Distribuidora Alfa Sul,Atacado,FOB,1,Truck,13303.2,110790.97
+NF-101477,2025-03-10,103,Distribuidora Alfa Sul,Atacado,FOB,2,Carreta 5 Eixos,15765.6,213668.14
+NF-101478,2025-08-31,101,Construtora Horizonte,Construção Civil,CIF,11,Carreta LS,22190.7,315370.58
+NF-101479,2025-05-24,106,Metalúrgica Brava,Industrial,CIF,10,Carreta 5 Eixos,23711.1,293347.17
+NF-101480,2025-08-22,105,AgroFertil Norte,Agronegócio,FOB,8,Carreta 5 Eixos,20066.1,332426.78
+NF-101481,2025-07-11,105,AgroFertil Norte,Agronegócio,FOB,11,Toco,3614.0,59474.09
+NF-101482,2025-03-19,108,Cerâmica Imperial,Construção Civil,FOB,4,Truck,11164.5,152402.49
+NF-101483,2025-11-26,108,Cerâmica Imperial,Construção Civil,FOB,5,Carreta 5 Eixos,19631.9,325429.19
+NF-101484,2025-04-26,102,Indústria Química Delta,Químico,CIF,5,Carreta LS,26634.7,176358.92
+NF-101485,2025-04-19,108,Cerâmica Imperial,Construção Civil,FOB,6,Carreta LS,18849.9,260722.01
+NF-101486,2025-08-20,103,Distribuidora Alfa Sul,Atacado,FOB,8,Truck,12024.8,94007.9
+NF-101487,2025-06-18,101,Construtora Horizonte,Construção Civil,CIF,8,Carreta LS,15939.7,232502.39
+NF-101488,2025-10-03,104,Materiais Prime Ltda,Construção Civil,CIF,11,Truck,12282.8,220602.48
+NF-101489,2025-02-16,106,Metalúrgica Brava,Industrial,CIF,8,Truck,6367.0,58319.68
+NF-101490,2025-05-02,108,Cerâmica Imperial,Construção Civil,FOB,10,Truck,10054.7,124147.28
+NF-101491,2025-07-05,104,Materiais Prime Ltda,Construção Civil,CIF,2,Carreta 5 Eixos,15128.5,250883.61
+NF-101492,2025-09-25,105,AgroFertil Norte,Agronegócio,FOB,3,Carreta 5 Eixos,25215.4,255709.05
+NF-101493,2025-02-22,107,Rede Super Obra,Varejo,CIF,6,Toco,3097.4,41914.68
+NF-101494,2025-06-19,106,Metalúrgica Brava,Industrial,CIF,11,Truck,8353.6,70816.01
+NF-101495,2025-11-04,104,Materiais Prime Ltda,Construção Civil,CIF,6,Truck,10036.8,131024.11
+NF-101496,2025-06-03,106,Metalúrgica Brava,Industrial,CIF,6,Toco,5099.0,55925.44
+NF-101497,2025-01-27,105,AgroFertil Norte,Agronegócio,FOB,8,Truck,6700.5,115719.25
+NF-101498,2025-05-20,104,Materiais Prime Ltda,Construção Civil,CIF,1,Carreta LS,16137.4,290420.06
+NF-101499,2025-01-01,105,AgroFertil Norte,Agronegócio,FOB,10,Truck,9488.9,170349.4
+NF-101500,2025-03-11,103,Distribuidora Alfa Sul,Atacado,FOB,8,Carreta 5 Eixos,20071.5,264879.79

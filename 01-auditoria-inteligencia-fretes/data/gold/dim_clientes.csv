@@ -1,0 +1,9 @@
+cliente_id,nome_cliente,segmento,tipo_frete_padrao
+101,Construtora Horizonte,Construção Civil,CIF
+102,Indústria Química Delta,Químico,CIF
+103,Distribuidora Alfa Sul,Atacado,FOB
+104,Materiais Prime Ltda,Construção Civil,CIF
+105,AgroFertil Norte,Agronegócio,FOB
+106,Metalúrgica Brava,Industrial,CIF
+107,Rede Super Obra,Varejo,CIF
+108,Cerâmica Imperial,Construção Civil,FOB

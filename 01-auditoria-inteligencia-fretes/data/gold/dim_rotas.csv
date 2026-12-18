@@ -1,0 +1,13 @@
+rota_id,origem_cidade,origem_uf,destino_cidade,destino_uf,distancia_km,regiao_destino
+1,Camaçari,BA,Salvador,BA,52,Nordeste
+2,Camaçari,BA,Feira de Santana,BA,115,Nordeste
+3,Camaçari,BA,Aracaju,SE,310,Nordeste
+4,Camaçari,BA,Recife,PE,785,Nordeste
+5,Camaçari,BA,Fortaleza,CE,1180,Nordeste
+6,Camaçari,BA,Belo Horizonte,MG,1380,Sudeste
+7,Camaçari,BA,São Paulo,SP,1960,Sudeste
+8,Camaçari,BA,Curitiba,PR,2380,Sul
+9,São Paulo,SP,Rio de Janeiro,RJ,435,Sudeste
+10,São Paulo,SP,Goiânia,GO,925,Centro-Oeste
+11,Belo Horizonte,MG,Vitória,ES,525,Sudeste
+12,Curitiba,PR,Porto Alegre,RS,710,Sul
