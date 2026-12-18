@@ -4,7 +4,7 @@ Montei esse projeto para automatizar a conferência de CT-e contra tabela de fre
 
 A ideia aqui foi criar uma base simulada parecida com uma operação rodoviária real (CIF/FOB), cruzar os arquivos em Python, gravar tudo num modelo dimensional (Star Schema) em SQLite e deixar as tabelas prontas para puxar no Power BI.
 
-![Resumo da auditoria](docs/dashboard_preview.png)
+<img width="2025" height="1230" alt="dashboard_preview" src="https://github.com/user-attachments/assets/f200a43b-07aa-4657-a35f-cf0976aaecb9" />
 
 ## O que o pipeline faz
 
